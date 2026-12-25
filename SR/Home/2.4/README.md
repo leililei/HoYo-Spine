@@ -1,2 +1,2 @@
-# Honkai: Star Rail official site — The brand-new Version 2.4 "Finest Duel Under the Pristine Blue" is now online!
-https://act.hoyoverse.com/puzzle/hkrpg/pz_soRAVPGgSO/index.html
+# 《崩坏：星穹铁道》官方网站-2.4全新版本「明霄竞武试锋芒」正式上线！
+https://act.mihoyo.com/puzzle/hkrpg/pz_soRAVPGgSO/index.html

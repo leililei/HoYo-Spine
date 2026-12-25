@@ -28,11 +28,31 @@ google: ```site:act.hoyoverse.com/sr/event```
 - 4.2 https://act.mihoyo.com/puzzle/hkrpg/e20260410version_1370/index.html
 
 ## Home
-https://hsr.hoyoverse.com/en-us/
-- 2.2 https://act.hoyoverse.com/puzzle/hkrpg/pz_Vq98gciF1p/index.html
-- 2.3 https://act.hoyoverse.com/puzzle/hkrpg/pz_KQJOCs9s8O/index.html
-- 2.4 https://act.hoyoverse.com/puzzle/hkrpg/pz_soRAVPGgSO/index.html
-- 2.5 https://act.hoyoverse.com/puzzle/hkrpg/pz_u2_p82S3PT/index.html wip
+https://sr.mihoyo.com/
+- 2.2 https://act.mihoyo.com/puzzle/hkrpg/pz_Vq98gciF1p/index.html
+- 2.3 https://act.mihoyo.com/puzzle/hkrpg/pz_KQJOCs9s8O/index.html
+- 2.4 https://act.mihoyo.com/puzzle/hkrpg/pz_soRAVPGgSO/index.html
+- 2.5 https://act.mihoyo.com/puzzle/hkrpg/pz_u2_p82S3PT/index.html
+- 2.6 https://act.mihoyo.com/puzzle/hkrpg/pz_Zi1woiyylB/index.html
+- 2.7 https://act.mihoyo.com/puzzle/hkrpg/pz_j2RvUui7w9/index.html
+- 3.0 https://act.mihoyo.com/puzzle/hkrpg/pz_MFwriXcgwd/index.html
+- 3.1 https://act.mihoyo.com/puzzle/hkrpg/pz_wtJLw1INFO/index.html
+- 3.2 https://act.mihoyo.com/puzzle/hkrpg/pz_SbNtGiZNa2/index.html
+- 3.3 https://act.mihoyo.com/puzzle/hkrpg/pz_127WXww3Uc/index.html
+- 3.4 https://act.mihoyo.com/puzzle/hkrpg/pz_JP4q8GkTcG/index.html
+- 3.5 https://act.mihoyo.com/puzzle/hkrpg/pz_2Mmoz7kMdq/index.html
+- 3.6 https://act.mihoyo.com/puzzle/hkrpg/pz_acyOXI3piV/index.html
+- 3.7 https://act.mihoyo.com/puzzle/hkrpg/pz_5Pho3vPZz4/index.html
+- 3.8 https://act.mihoyo.com/puzzle/hkrpg/pz_Hse3Q5Sb8j/index.html
+- 4.0 https://act.mihoyo.com/puzzle/hkrpg/pz_XOX38O7_2l/index.html
+- 4.1 https://act.mihoyo.com/puzzle/hkrpg/pz_m_gHUEqYs4/index.html
+- 4.2 https://act.mihoyo.com/puzzle/hkrpg/pz_ZwpAnmD7bm/index.html
+- 4.3 https://act.mihoyo.com/puzzle/hkrpg/pz_Z1nD6naN3q/index.html
+- 4.4 https://act.mihoyo.com/puzzle/hkrpg/pz_Devp46QZiu/index.html
+- 4.5 https://act.mihoyo.com/puzzle/hkrpg/pz_0gxSMfsWEq/index.html
+- 4.6 https://act.mihoyo.com/puzzle/hkrpg/pz_sEswxe8sSg/index.html
+- 4.7 https://act.mihoyo.com/puzzle/hkrpg/pz_b0MGFJ97Vb/index.html
+- 4.8 https://act.mihoyo.com/puzzle/hkrpg/pz_aRJfBdxni0/index.html
 
 ## Others
 - https://act.hoyoverse.com/sr/event/march7thARinvitation/index.html

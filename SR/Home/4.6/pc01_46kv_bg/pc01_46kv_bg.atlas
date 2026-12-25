@@ -1,0 +1,13 @@
+pc01_46kv_bg.png
+size:1638,1192
+filter:Linear,Linear
+scale:0.305
+bg_C
+bounds:0,0,601,1192
+bg_D
+bounds:1325,809,383,313
+offsets:15,0,405,313
+rotate:90
+bg_E
+bounds:605,192,1000,716
+rotate:90
