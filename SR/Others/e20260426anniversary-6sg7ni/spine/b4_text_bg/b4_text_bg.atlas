@@ -1,0 +1,16 @@
+b4_text_bg.png
+size:1778,357
+filter:Linear,Linear
+a
+bounds:358,5,48,352
+offsets:2,2,52,356
+rotate:90
+b
+bounds:0,5,48,352
+offsets:2,2,52,356
+rotate:90
+bg
+bounds:0,59,1778,298
+下一步
+bounds:716,0,58,53
+offsets:2,2,62,57

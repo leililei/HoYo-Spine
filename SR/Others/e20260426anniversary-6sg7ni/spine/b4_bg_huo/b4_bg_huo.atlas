@@ -1,0 +1,18 @@
+b4_bg_huo.png
+size:160,334
+filter:Linear,Linear
+a
+bounds:70,11,8,9
+offsets:2,2,12,13
+b
+bounds:0,0,20,28
+offsets:2,2,24,32
+rotate:90
+c
+bounds:34,4,14,16
+offsets:2,2,18,20
+d
+bounds:54,9,10,11
+offsets:2,2,14,15
+图层 1
+bounds:0,26,160,308

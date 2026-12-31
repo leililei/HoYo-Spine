@@ -1,0 +1,17 @@
+b4_qml_b.png
+size:336,220
+filter:Linear,Linear
+a
+bounds:286,63,28,30
+offsets:5,5,38,40
+body
+bounds:0,0,228,220
+offsets:0,1,228,222
+ea
+bounds:230,32,123,50
+offsets:5,5,133,60
+rotate:90
+eb
+bounds:286,99,121,50
+offsets:5,5,131,60
+rotate:90

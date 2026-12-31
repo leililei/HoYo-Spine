@@ -1,0 +1,142 @@
+avatar_xing.png
+	size: 1024, 256
+	filter: MipMapLinearLinear, Linear
+	scale: 0.15
+1/1 di pi
+	bounds: 746, 93, 17, 14
+	rotate: 90
+BIZI
+	bounds: 2, 2, 1, 1
+DL-Ytui
+	bounds: 463, 23, 31, 34
+	offsets: 0, 19, 31, 53
+DL-ZDbi
+	bounds: 824, 101, 31, 33
+	offsets: 5, 10, 42, 47
+FA-H-1
+	bounds: 418, 80, 82, 58
+	offsets: 5, 5, 87, 63
+FA-H-2
+	bounds: 762, 115, 19, 60
+	rotate: 90
+FA-H-3
+	bounds: 596, 85, 27, 67
+FA-H-4
+	bounds: 2, 73, 147, 181
+FA1
+	bounds: 338, 55, 78, 83
+	offsets: 0, 0, 79, 83
+FA2
+	bounds: 151, 109, 100, 145
+FA3
+	bounds: 2, 5, 66, 101
+	rotate: 90
+FA4
+	bounds: 881, 178, 76, 119
+	rotate: 90
+FA5
+	bounds: 881, 128, 48, 96
+	offsets: 0, 0, 48, 97
+	rotate: 90
+FA6
+	bounds: 765, 153, 114, 101
+	offsets: 0, 10, 114, 111
+FA7
+	bounds: 418, 59, 19, 74
+	rotate: 90
+FA8
+	bounds: 505, 154, 100, 133
+	rotate: 90
+FA9
+	bounds: 151, 17, 101, 90
+FACE
+	bounds: 379, 140, 124, 114
+FACE-1
+	bounds: 253, 140, 124, 114
+LINA-YINYING
+	bounds: 640, 148, 123, 106
+	offsets: 0, 4, 123, 110
+MEI
+	bounds: 625, 123, 83, 6
+QUN
+	bounds: 481, 2, 19, 12
+	rotate: 90
+SHEN-DAI
+	bounds: 139, 45, 7, 26
+SHEN-DK
+	bounds: 710, 112, 50, 34
+SHEN-WT-1
+	bounds: 254, 50, 82, 88
+	offsets: 0, 0, 82, 96
+SHEN-WT-2
+	bounds: 625, 86, 35, 52
+	rotate: 90
+SHEN-YI
+	bounds: 502, 78, 58, 61
+	rotate: 90
+SHEN-YL
+	bounds: 405, 27, 26, 20
+	rotate: 90
+YAN-BAI
+	bounds: 1002, 176, 78, 20
+	rotate: 90
+YAN-GAOGUANG
+	bounds: 133, 15, 56, 4
+	rotate: 90
+YAN-HONG
+	bounds: 625, 131, 83, 15
+YAN-JIEMAO1
+	bounds: 505, 138, 89, 14
+YAN-JIEMAO2
+	bounds: 765, 136, 84, 15
+YAN-OO
+	bounds: 338, 27, 65, 26
+YAN-QIU
+	bounds: 325, 2, 69, 23
+YAN-QIU-1
+	bounds: 254, 2, 69, 23
+YAN-QUAN
+	bounds: 105, 2, 69, 26
+	rotate: 90
+YAN-XX
+	bounds: 254, 27, 77, 21
+YB
+	bounds: 679, 86, 25, 35
+YDB
+	bounds: 706, 88, 22, 38
+	offsets: 0, 9, 22, 47
+	rotate: 90
+YS
+	bounds: 851, 136, 25, 15
+YT-1
+	bounds: 565, 77, 29, 59
+YT-2
+	bounds: 427, 34, 34, 23
+	offsets: 0, 36, 34, 59
+ZB
+	bounds: 455, 2, 19, 24
+	rotate: 90
+ZDB
+	bounds: 1002, 136, 19, 38
+ZS
+	bounds: 857, 118, 18, 16
+ZT-1
+	bounds: 396, 2, 23, 57
+	rotate: 90
+ZT-2
+	bounds: 979, 140, 36, 21
+	offsets: 0, 7, 50, 28
+	rotate: 90
+ZUI-1
+	bounds: 877, 121, 13, 2
+	rotate: 90
+ZUI-2
+	bounds: 427, 27, 16, 5
+	offsets: 0, 1, 16, 7
+ZUI-3
+	bounds: 625, 148, 9, 4
+ZUI-4
+	bounds: 139, 41, 10, 2
+ZUI-5
+	bounds: 445, 27, 14, 5
+	offsets: 0, 0, 14, 6

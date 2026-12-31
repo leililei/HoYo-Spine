@@ -1,0 +1,18 @@
+cd_hua.png
+size:420,105
+filter:Linear,Linear
+scale:0.5
+ca
+bounds:393,6,28,24
+offsets:1,1,30,26
+rotate:90
+h
+bounds:281,7,129,95
+offsets:0,0,130,95
+rotate:180
+图层 331
+bounds:3,15,153,87
+offsets:1,1,155,90
+图层 336
+bounds:162,3,131,99
+offsets:2,1,133,100

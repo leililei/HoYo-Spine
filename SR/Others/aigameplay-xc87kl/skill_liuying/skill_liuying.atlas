@@ -1,0 +1,10 @@
+skill_liuying.png
+size:145,112
+filter:Linear,Linear
+scale:0.32
+翅膀_A
+bounds:102,9,103,43
+offsets:0,1,103,46
+rotate:90
+翅膀_B
+bounds:0,0,120,112

@@ -1,0 +1,94 @@
+role_boy.png
+	size: 1464, 486
+	filter: Linear, Linear
+	scale: 0.35
+刘海
+	bounds: 916, 86, 149, 219
+	rotate: 90
+前发
+	bounds: 375, 61, 423, 301
+	rotate: 270
+发影
+	bounds: 1043, 230, 195, 165
+	offsets: 80, 72, 277, 237
+	rotate: 270
+后发
+	bounds: 2, 73, 386, 377
+	rotate: 90
+嘴巴
+	bounds: 65, 447, 44, 12
+嘴巴_失败
+	bounds: 2, 383, 36, 24
+嘴巴_胜利
+	bounds: 79, 15, 47, 29
+外套a
+	bounds: 134, 2, 139, 244
+	rotate: 90
+外套b
+	bounds: 1236, 79, 141, 276
+	offsets: 0, 1, 141, 277
+	rotate: 180
+外套后
+	bounds: 848, 230, 247, 254
+怀表
+	bounds: 296, 429, 55, 128
+	rotate: 90
+手a
+	bounds: 983, 23, 58, 62
+手b
+	bounds: 319, 9, 91, 87
+手b飘带
+	bounds: 1294, 21, 73, 163
+眉毛a
+	bounds: 1103, 30, 84, 35
+眉毛b
+	bounds: 129, 60, 64, 26
+眼珠a
+	bounds: 1189, 14, 51, 51
+眼珠b
+	bounds: 1242, 33, 40, 50
+眼白a
+	bounds: 737, 14, 72, 50
+眼白b
+	bounds: 1043, 34, 58, 51
+眼眶a
+	bounds: 408, 5, 96, 48
+眼眶b
+	bounds: 2, 5, 75, 50
+眼睛a_失败
+	bounds: 430, 310, 72, 52
+	offsets: 0, 0, 72, 53
+眼睛a_胜利
+	bounds: 663, 9, 72, 55
+眼睛b_失败
+	bounds: 270, 5, 61, 42
+眼睛b_胜利
+	bounds: 2, 409, 61, 50
+眼睛b_闭眼B
+	bounds: 2, 461, 211, 23
+胳膊a
+	bounds: 546, 34, 92, 130
+	rotate: 90
+胳膊b
+	bounds: 2, 46, 126, 90
+	rotate: 180
+脸
+	bounds: 677, 66, 277, 237
+	rotate: 90
+脸描边
+	bounds: 381, 239, 47, 159
+	offsets: 17, 8, 72, 177
+腿a
+	bounds: 1378, 66, 82, 253
+腿b
+	bounds: 1127, 67, 163, 260
+衣领
+	bounds: 851, 3, 62, 130
+	rotate: 90
+身体
+	bounds: 1320, 321, 142, 163
+领口挂坠
+	bounds: 506, 14, 25, 74
+	rotate: 90
+鼻子
+	bounds: 65, 440, 4, 5

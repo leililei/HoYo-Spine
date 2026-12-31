@@ -1,0 +1,12 @@
+c5_qqer.png
+size:496,714
+filter:Linear,Linear
+a
+bounds:0,0,496,211
+rotate:180
+b
+bounds:262,224,490,205
+rotate:270
+c5_qqer
+bounds:0,143,327,571
+offsets:0,27,327,598

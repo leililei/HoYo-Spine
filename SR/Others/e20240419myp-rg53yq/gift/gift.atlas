@@ -1,0 +1,86 @@
+gift.png
+	size: 1002, 557
+	filter: Linear, Linear
+1
+	bounds: 256, 520, 35, 35
+	offsets: 5, 6, 45, 46
+2
+	bounds: 256, 520, 35, 35
+	offsets: 5, 6, 45, 46
+4
+	bounds: 256, 520, 35, 35
+	offsets: 5, 6, 45, 46
+6
+	bounds: 256, 520, 35, 35
+	offsets: 5, 6, 45, 46
+3
+	bounds: 285, 2, 29, 28
+	offsets: 4, 5, 37, 38
+5
+	bounds: 318, 34, 27, 27
+	offsets: 4, 5, 35, 36
+光线1
+	bounds: 69, 541, 19, 14
+	offsets: 2, 2, 24, 18
+光线2
+	bounds: 37, 523, 28, 32
+	offsets: 2, 2, 33, 36
+光线3
+	bounds: 2, 414, 20, 32
+	offsets: 2, 2, 24, 36
+光线4
+	bounds: 2, 450, 15, 57
+	offsets: 2, 2, 19, 61
+光线5
+	bounds: 2, 376, 17, 34
+	offsets: 2, 2, 21, 39
+光线6
+	bounds: 2, 511, 31, 44
+	offsets: 2, 2, 36, 48
+光线7
+	bounds: 195, 82, 26, 24
+	offsets: 2, 2, 30, 28
+整体光
+	bounds: 2, 110, 323, 445
+星星1
+	bounds: 479, 461, 45, 78
+	offsets: 2, 2, 49, 82
+星星2
+	bounds: 324, 157, 35, 48
+	offsets: 2, 2, 39, 53
+星星3
+	bounds: 363, 156, 31, 50
+	offsets: 2, 2, 35, 54
+白光1
+	bounds: 304, 208, 172, 347
+	offsets: 0, 1, 185, 348
+	rotate: 180
+白光1 - 副本
+	bounds: 404, 110, 172, 347
+	offsets: 0, 1, 185, 348
+白光2
+	bounds: 859, 255, 124, 300
+	offsets: 51, 9, 175, 309
+	rotate: 180
+白光2 - 副本
+	bounds: 876, 78, 124, 300
+	offsets: 51, 9, 175, 309
+白光3
+	bounds: 328, 14, 104, 279
+	rotate: 270
+白光3 - 副本
+	bounds: 2, 2, 104, 279
+	rotate: 90
+礼盒上
+	bounds: 744, 258, 297, 144
+	offsets: 0, 0, 298, 144
+	rotate: 270
+礼盒下前
+	bounds: 567, 261, 294, 219
+	rotate: 270
+礼盒下后
+	bounds: 576, 81, 293, 181
+	offsets: 1, 0, 294, 181
+	rotate: 180
+蝴蝶结
+	bounds: 661, 3, 229, 111

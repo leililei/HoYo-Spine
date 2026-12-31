@@ -1,0 +1,11 @@
+a4_icon_g.png
+size:93,145
+filter:Linear,Linear
+scale:0.5
+a
+bounds:0,34,93,111
+offsets:2,2,97,115
+b
+bounds:0,0,28,39
+offsets:2,2,32,43
+rotate:90

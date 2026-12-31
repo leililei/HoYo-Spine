@@ -1,0 +1,24 @@
+list_0.png
+size:418,784
+filter:Linear,Linear
+scale:0.78
+body _ya
+bounds:246,100,192,172
+rotate:90
+body_b
+bounds:0,315,452,404
+rotate:90
+eye_b
+bounds:0,0,94,143
+rotate:90
+eyea
+bounds:149,2,92,143
+rotate:90
+帽_ya
+bounds:298,14,93,80
+offsets:7,7,107,94
+帽b
+bounds:0,100,240,209
+闭眼
+bounds:0,773,104,11
+offsets:7,8,119,27

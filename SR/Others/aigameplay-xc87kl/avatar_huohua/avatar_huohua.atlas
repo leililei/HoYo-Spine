@@ -1,0 +1,269 @@
+avatar_huohua.png
+	size: 2048, 256
+	filter: MipMapLinearLinear, Linear
+	scale: 0.15
+01_L_正常_手_2
+	bounds: 865, 65, 48, 38
+	offsets: 13, 14, 74, 65
+01_L_正常_袖子_前
+	bounds: 587, 67, 41, 83
+	offsets: 14, 14, 69, 112
+	rotate: 90
+01_L_正常_袖子_后_2
+	bounds: 1018, 22, 32, 59
+	offsets: 14, 14, 60, 87
+	rotate: 90
+01_R_正常_手
+	bounds: 2004, 222, 41, 32
+	offsets: 0, 14, 56, 47
+01_R_正常_袖子_前
+	bounds: 673, 130, 42, 86
+	offsets: 14, 14, 69, 114
+	rotate: 90
+01_R_正常_袖子_后_2
+	bounds: 169, 20, 26, 62
+	offsets: 14, 14, 53, 89
+	rotate: 90
+1/2 mouth
+	bounds: 1693, 165, 10, 6
+F_红晕
+	bounds: 1026, 119, 108, 42
+	offsets: 25, 19, 147, 80
+H_头
+	bounds: 163, 48, 126, 96
+	offsets: 15, 15, 156, 127
+H_眉毛
+	bounds: 1026, 110, 91, 7
+	offsets: 14, 15, 119, 37
+H_眼影
+	bounds: 1693, 173, 103, 17
+	offsets: 15, 14, 132, 45
+H_眼泪汪汪
+	bounds: 673, 108, 71, 20
+	offsets: 14, 14, 98, 48
+H_眼珠
+	bounds: 1363, 147, 80, 26
+	offsets: 14, 15, 108, 55
+H_眼白
+	bounds: 291, 34, 93, 28
+	offsets: 14, 15, 122, 57
+H_眼皮
+	bounds: 915, 44, 59, 8
+	offsets: 15, 14, 89, 36
+	rotate: 90
+H_眼角
+	bounds: 1586, 165, 105, 21
+	offsets: 15, 14, 134, 50
+H_睫毛
+	bounds: 1693, 192, 114, 21
+	offsets: 14, 15, 143, 51
+H_面部装饰
+	bounds: 169, 8, 61, 10
+	offsets: 14, 14, 89, 38
+M_嘲讽
+	bounds: 420, 38, 19, 8
+	offsets: 15, 15, 48, 37
+M_坏笑
+	bounds: 1480, 155, 18, 7
+	offsets: 14, 15, 47, 36
+	rotate: 90
+M_正常
+	bounds: 1073, 2, 18, 5
+	offsets: 14, 15, 46, 34
+	rotate: 90
+M_疑惑
+	bounds: 180, 2, 8, 4
+	offsets: 15, 15, 37, 34
+M_笑
+	bounds: 1034, 2, 18, 10
+	offsets: 14, 15, 47, 40
+	rotate: 90
+M_说话
+	bounds: 374, 2, 11, 7
+	offsets: 15, 15, 41, 37
+发 _99
+	bounds: 1803, 215, 39, 107
+	rotate: 90
+发01
+	bounds: 1809, 190, 96, 23
+	offsets: 12, 14, 121, 50
+发02
+	bounds: 1912, 216, 38, 90
+	offsets: 14, 15, 66, 116
+	rotate: 90
+发03
+	bounds: 1175, 140, 33, 92
+	offsets: 14, 14, 62, 117
+	rotate: 90
+发04
+	bounds: 1269, 146, 27, 92
+	offsets: 14, 14, 55, 116
+	rotate: 90
+发05
+	bounds: 540, 71, 45, 91
+	offsets: 15, 14, 74, 115
+发06
+	bounds: 1175, 175, 79, 155
+	offsets: 14, 14, 108, 188
+	rotate: 90
+发066
+	bounds: 1332, 175, 79, 155
+	offsets: 14, 14, 108, 188
+	rotate: 90
+发07
+	bounds: 925, 2, 106, 91
+	offsets: 10, 14, 128, 115
+	rotate: 90
+发08
+	bounds: 2, 40, 104, 159
+	offsets: 9, 9, 127, 182
+	rotate: 90
+发09
+	bounds: 1026, 163, 91, 147
+	offsets: 12, 8, 118, 168
+	rotate: 90
+发10
+	bounds: 586, 174, 80, 173
+	offsets: 14, 14, 108, 202
+	rotate: 90
+发11
+	bounds: 925, 110, 99, 144
+	offsets: 14, 13, 127, 171
+发12
+	bounds: 417, 69, 121, 93
+	offsets: 2, 14, 138, 118
+发13
+	bounds: 291, 64, 98, 124
+	offsets: 13, 21, 127, 154
+	rotate: 90
+发13-1
+	bounds: 233, 21, 25, 51
+	offsets: 13, 13, 51, 77
+	rotate: 90
+发14
+	bounds: 291, 164, 90, 293
+	offsets: 8, 11, 111, 316
+	rotate: 90
+发15
+	bounds: 2, 146, 108, 287
+	offsets: 12, 13, 132, 312
+	rotate: 90
+发16
+	bounds: 761, 105, 162, 149
+	offsets: 14, 13, 192, 170
+发影子
+	bounds: 1586, 188, 105, 66
+	offsets: 15, 19, 136, 104
+右_绳
+	bounds: 484, 53, 14, 25
+	offsets: 15, 14, 44, 54
+	rotate: 90
+右_铃铛
+	bounds: 1018, 2, 14, 18
+	offsets: 14, 14, 42, 46
+左_铃铛
+	bounds: 1018, 2, 14, 18
+	offsets: 14, 14, 42, 46
+右大臂
+	bounds: 117, 5, 33, 50
+	offsets: 14, 14, 61, 79
+	rotate: 90
+右腿
+	bounds: 1693, 215, 39, 108
+	offsets: 14, 14, 67, 136
+	rotate: 90
+右臂蝴蝶结
+	bounds: 374, 11, 21, 15
+	offsets: 14, 14, 49, 44
+	rotate: 90
+嘴-耶
+	bounds: 169, 2, 4, 9
+	rotate: 90
+左_带子装饰01
+	bounds: 386, 37, 25, 32
+	offsets: 14, 14, 54, 60
+	rotate: 90
+左_带子装饰02
+	bounds: 459, 48, 19, 23
+	offsets: 14, 14, 48, 51
+	rotate: 90
+左_带子装饰03
+	bounds: 1136, 119, 27, 12
+	offsets: 14, 14, 55, 42
+左_绳
+	bounds: 1046, 6, 14, 25
+	offsets: 15, 14, 44, 54
+	rotate: 90
+左大臂
+	bounds: 322, 4, 28, 50
+	offsets: 14, 14, 56, 78
+	rotate: 90
+左腿
+	bounds: 2, 2, 36, 113
+	offsets: 14, 15, 63, 142
+	rotate: 90
+帽子01
+	bounds: 441, 34, 12, 13
+	offsets: 14, 15, 41, 42
+	rotate: 90
+帽子03
+	bounds: 1445, 142, 33, 31
+	offsets: 13, 13, 60, 57
+帽子04
+	bounds: 865, 37, 26, 46
+	offsets: 14, 14, 54, 74
+	rotate: 90
+帽子05
+	bounds: 233, 2, 17, 57
+	offsets: 15, 14, 47, 85
+	rotate: 90
+帽子06
+	bounds: 292, 2, 28, 30
+	offsets: 11, 10, 49, 50
+帽子07
+	bounds: 804, 45, 59, 58
+	offsets: 13, 14, 89, 85
+帽饰_后
+	bounds: 1079, 25, 11, 29
+	offsets: 15, 15, 41, 59
+改_帽子_前
+	bounds: 587, 110, 84, 62
+	offsets: 0, 0, 85, 62
+改_帽子_后
+	bounds: 1018, 56, 79, 52
+耳饰
+	bounds: 511, 53, 14, 24
+	offsets: 14, 14, 42, 53
+	rotate: 90
+脖子蝴蝶结
+	bounds: 391, 18, 19, 17
+	offsets: 14, 15, 47, 46
+腰饰01
+	bounds: 1136, 133, 28, 37
+	offsets: 14, 14, 56, 65
+	rotate: 90
+腰饰02
+	bounds: 1099, 59, 49, 27
+	offsets: 14, 14, 77, 56
+	rotate: 90
+腰饰03
+	bounds: 746, 109, 19, 13
+	offsets: 14, 15, 47, 42
+	rotate: 90
+腰饰04
+	bounds: 913, 15, 10, 27
+	offsets: 14, 14, 38, 55
+腰饰06
+	bounds: 420, 48, 19, 37
+	offsets: 14, 14, 46, 65
+	rotate: 90
+裙摆
+	bounds: 1489, 164, 95, 90
+	offsets: 8, 14, 117, 104
+身体
+	bounds: 672, 49, 57, 64
+	offsets: 14, 11, 86, 89
+	rotate: 90
+领子
+	bounds: 738, 46, 64, 57
+	offsets: 14, 0, 100, 71

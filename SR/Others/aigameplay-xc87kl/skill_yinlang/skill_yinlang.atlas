@@ -1,0 +1,10 @@
+skill_yinlang.png
+size:178,90
+filter:Linear,Linear
+scale:0.5
+牌
+bounds:114,0,64,90
+牌light
+bounds:0,3,87,112
+offsets:1,1,89,114
+rotate:90

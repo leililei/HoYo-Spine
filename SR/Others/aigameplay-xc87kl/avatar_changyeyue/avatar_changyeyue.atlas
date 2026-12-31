@@ -1,0 +1,248 @@
+avatar_changyeyue.png
+	size: 2048, 128
+	filter: MipMapLinearLinear, Linear
+	scale: 0.15
+00_L_待机_大臂
+	bounds: 1258, 25, 24, 44
+	offsets: 14, 14, 52, 72
+00_L_待机_小臂
+	bounds: 1074, 2, 38, 46
+	offsets: 14, 14, 66, 75
+	rotate: 90
+00_R_待机_大臂
+	bounds: 1231, 2, 21, 35
+	offsets: 14, 14, 49, 64
+	rotate: 90
+00_R_待机_小臂
+	bounds: 574, 15, 25, 19
+	offsets: 14, 15, 54, 49
+00_R_待机_小臂后
+	bounds: 1425, 10, 18, 16
+	offsets: 14, 14, 46, 47
+A_正常眼珠
+	bounds: 436, 17, 67, 17
+	offsets: 14, 15, 96, 47
+A_眉毛
+	bounds: 989, 2, 82, 6
+	offsets: 15, 15, 111, 35
+A_眼白
+	bounds: 989, 10, 83, 23
+	offsets: 14, 15, 112, 53
+A_眼皮
+	bounds: 2039, 77, 49, 7
+	offsets: 16, 14, 81, 35
+	rotate: 90
+A_眼角
+	bounds: 482, 36, 87, 16
+	offsets: 14, 15, 115, 45
+A_睫毛
+	bounds: 236, 23, 94, 15
+	offsets: 14, 15, 122, 44
+A_鼻子
+	bounds: 735, 46, 115, 80
+	offsets: 15, 15, 145, 114
+A_鼻子2
+	bounds: 852, 46, 115, 80
+	offsets: 15, 15, 145, 114
+M坏笑
+	bounds: 919, 39, 16, 5
+	offsets: 15, 15, 45, 34
+M微笑待机
+	bounds: 133, 11, 16, 3
+	offsets: 14, 15, 44, 33
+M搞笑
+	bounds: 1268, 3, 14, 7
+	offsets: 16, 15, 45, 37
+M疑惑
+	bounds: 601, 44, 8, 3
+	offsets: 15, 15, 37, 33
+	rotate: 90
+M说话
+	bounds: 362, 2, 12, 8
+	offsets: 15, 15, 41, 38
+丝带
+	bounds: 332, 2, 36, 28
+	offsets: 14, 14, 64, 56
+	rotate: 90
+侧摆
+	bounds: 1888, 73, 53, 74
+	offsets: 14, 14, 83, 103
+	rotate: 90
+发1
+	bounds: 735, 2, 42, 103
+	offsets: 17, 14, 74, 128
+	rotate: 90
+发10
+	bounds: 362, 12, 22, 72
+	offsets: 14, 14, 50, 101
+	rotate: 90
+发11
+	bounds: 614, 44, 82, 119
+	offsets: 14, 14, 111, 147
+	rotate: 90
+发12
+	bounds: 1797, 47, 26, 26
+	offsets: 14, 14, 55, 52
+发13
+	bounds: 1284, 28, 27, 71
+	offsets: 14, 14, 56, 101
+	rotate: 90
+发14
+	bounds: 840, 5, 39, 77
+	offsets: 14, 14, 68, 105
+	rotate: 90
+发15
+	bounds: 1175, 25, 44, 81
+	offsets: 14, 15, 72, 110
+	rotate: 90
+发16
+	bounds: 1122, 2, 21, 56
+	offsets: 14, 14, 50, 84
+	rotate: 90
+发17
+	bounds: 1284, 2, 24, 50
+	offsets: 15, 17, 56, 82
+	rotate: 90
+发18
+	bounds: 1445, 16, 30, 36
+	offsets: 15, 21, 69, 72
+	rotate: 90
+发19
+	bounds: 1604, 2, 25, 45
+	offsets: 15, 14, 54, 74
+	rotate: 90
+发2
+	bounds: 1175, 71, 55, 118
+	offsets: 13, 15, 82, 147
+	rotate: 90
+发20
+	bounds: 919, 2, 31, 68
+	offsets: 14, 18, 59, 101
+	rotate: 90
+发21
+	bounds: 1604, 29, 39, 68
+	offsets: 14, 14, 67, 97
+	rotate: 90
+发22
+	bounds: 133, 16, 101, 110
+	offsets: 12, 13, 126, 136
+发23
+	bounds: 1073, 42, 84, 100
+	offsets: 14, 13, 111, 126
+	rotate: 90
+发24
+	bounds: 1706, 71, 89, 55
+	offsets: 0, 10, 89, 77
+发3
+	bounds: 1295, 57, 69, 104
+	offsets: 16, 14, 85, 131
+	rotate: 90
+发4
+	bounds: 482, 54, 72, 130
+	offsets: 14, 14, 98, 159
+	rotate: 90
+发5
+	bounds: 1401, 48, 94, 78
+	offsets: 15, 15, 109, 107
+发6
+	bounds: 1390, 28, 18, 53
+	offsets: 16, 16, 48, 83
+	rotate: 90
+发7
+	bounds: 969, 35, 102, 91
+	offsets: 14, 14, 131, 119
+发8
+	bounds: 2, 5, 121, 129
+	offsets: 14, 14, 147, 156
+	rotate: 90
+发9
+	bounds: 362, 36, 90, 118
+	offsets: 14, 14, 120, 146
+	rotate: 90
+发影子
+	bounds: 1497, 66, 101, 60
+	offsets: 14, 14, 131, 88
+右大腿
+	bounds: 1573, 9, 55, 29
+	offsets: 14, 14, 82, 57
+	rotate: 90
+右小腿
+	bounds: 638, 12, 34, 30
+	offsets: 14, 14, 62, 58
+右肩装饰
+	bounds: 1268, 12, 11, 14
+	offsets: 14, 14, 39, 42
+	rotate: 90
+右脚
+	bounds: 674, 13, 29, 29
+	offsets: 14, 14, 57, 57
+右臂水母飘带
+	bounds: 705, 17, 28, 25
+	offsets: 22, 8, 64, 47
+头花
+	bounds: 1600, 70, 56, 104
+	offsets: 25, 18, 142, 140
+	rotate: 90
+尾裙
+	bounds: 1797, 75, 89, 51
+	offsets: 14, 14, 117, 79
+左侧衣摆
+	bounds: 601, 14, 28, 35
+	offsets: 13, 14, 55, 62
+	rotate: 90
+左大腿
+	bounds: 1674, 29, 39, 26
+	offsets: 14, 14, 67, 54
+	rotate: 90
+左小腿
+	bounds: 1357, 28, 27, 31
+	offsets: 14, 14, 55, 59
+	rotate: 90
+左脚
+	bounds: 1696, 2, 25, 37
+	offsets: 14, 14, 53, 65
+	rotate: 90
+左臂水母飘带1
+	bounds: 1180, 2, 49, 21
+	offsets: 14, 14, 77, 49
+左臂水母飘带后
+	bounds: 1336, 2, 35, 24
+	offsets: 14, 14, 59, 50
+无语眼珠
+	bounds: 505, 17, 67, 17
+	offsets: 14, 15, 96, 47
+水母丝带胸口
+	bounds: 1651, 2, 25, 43
+	offsets: 14, 14, 53, 73
+	rotate: 90
+水母飘带大
+	bounds: 236, 40, 86, 124
+	offsets: 23, 0, 121, 137
+	rotate: 90
+耳饰
+	bounds: 571, 36, 16, 28
+	offsets: 14, 14, 44, 56
+	rotate: 90
+胸口花
+	bounds: 1373, 2, 23, 24
+	offsets: 14, 14, 51, 53
+腰饰
+	bounds: 1122, 25, 11, 15
+	offsets: 14, 14, 39, 43
+花瓣
+	bounds: 306, 4, 21, 17
+	offsets: 14, 14, 50, 45
+蝴蝶结
+	bounds: 1398, 5, 21, 25
+	offsets: 14, 14, 49, 53
+	rotate: 90
+起来
+	bounds: 1964, 70, 73, 56
+	offsets: 14, 14, 100, 70
+身体
+	bounds: 1497, 13, 51, 74
+	offsets: 14, 14, 79, 102
+	rotate: 90
+黑化眼珠
+	bounds: 236, 2, 68, 19
+	offsets: 14, 14, 96, 47

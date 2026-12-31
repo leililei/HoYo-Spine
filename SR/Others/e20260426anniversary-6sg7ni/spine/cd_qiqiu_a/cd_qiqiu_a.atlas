@@ -1,0 +1,10 @@
+cd_qiqiu_a.png
+size:136,656
+filter:Linear,Linear
+scale:0.5
+a
+bounds:3,3,130,304
+offsets:0,2,130,306
+b
+bounds:3,302,129,351
+offsets:0,3,129,354

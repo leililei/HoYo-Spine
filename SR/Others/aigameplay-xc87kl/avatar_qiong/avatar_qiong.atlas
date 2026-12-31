@@ -1,0 +1,132 @@
+avatar_qiong.png
+	size: 1024, 256
+	filter: MipMapLinearLinear, Linear
+	scale: 0.15
+BIZI
+	bounds: 106, 23, 1, 1
+FA-H-1
+	bounds: 788, 157, 97, 110
+	rotate: 90
+FA-H-2
+	bounds: 2, 98, 152, 156
+FA1
+	bounds: 308, 72, 74, 67
+FA2
+	bounds: 900, 127, 59, 100
+	rotate: 90
+FA3
+	bounds: 156, 86, 60, 104
+	rotate: 90
+FA4
+	bounds: 233, 8, 73, 76
+FA5
+	bounds: 2, 26, 70, 105
+	rotate: 90
+FA6
+	bounds: 312, 141, 123, 113
+	offsets: 0, 0, 123, 142
+FA7
+	bounds: 154, 9, 77, 75
+FA8
+	bounds: 156, 148, 154, 106
+FA9
+	bounds: 823, 140, 15, 30
+	rotate: 90
+FACE
+	bounds: 554, 156, 115, 98
+FACE-1
+	bounds: 437, 156, 115, 98
+FACE_KJ
+	bounds: 671, 156, 115, 98
+FA阴影
+	bounds: 699, 119, 27, 35
+LIAN-YINYING-1
+	bounds: 900, 188, 101, 66
+	offsets: 0, 26, 101, 92
+MEI
+	bounds: 531, 143, 89, 11
+SHEN-DAI-1
+	bounds: 762, 126, 30, 28
+SHEN-DAI-2
+	bounds: 670, 99, 8, 27
+	rotate: 90
+SHEN-YI
+	bounds: 384, 69, 56, 70
+SHEN-YT-1
+	bounds: 262, 94, 52, 44
+	rotate: 90
+SHEN-YT-2
+	bounds: 308, 5, 72, 65
+	offsets: 0, 8, 86, 73
+SHEN-YT-3
+	bounds: 1003, 205, 49, 18
+	rotate: 90
+SHEN-YT-4
+	bounds: 72, 3, 21, 32
+	offsets: 0, 0, 22, 32
+	rotate: 90
+TE-SQ
+	bounds: 581, 100, 41, 41
+YAN-BAI
+	bounds: 1002, 108, 78, 20
+	rotate: 90
+YAN-GUANG
+	bounds: 622, 150, 54, 4
+YAN-JIEMAO1
+	bounds: 437, 143, 92, 11
+YAN-JIEMAO2
+	bounds: 442, 123, 84, 18
+YAN-OO
+	bounds: 382, 2, 65, 25
+	rotate: 90
+YAN-QIU
+	bounds: 2, 2, 68, 22
+YAN-QUAN
+	bounds: 442, 72, 69, 26
+YAN-XX
+	bounds: 442, 100, 76, 21
+YB
+	bounds: 728, 127, 32, 27
+YDB
+	bounds: 528, 115, 26, 51
+	rotate: 90
+YDT
+	bounds: 670, 109, 39, 27
+	rotate: 90
+YS
+	bounds: 794, 135, 27, 20
+YT
+	bounds: 109, 30, 43, 66
+ZB
+	bounds: 109, 2, 29, 26
+	offsets: 3, 0, 32, 29
+ZDB
+	bounds: 624, 95, 24, 44
+	offsets: 0, 2, 24, 46
+	rotate: 90
+ZDT
+	bounds: 624, 121, 44, 27
+ZS
+	bounds: 855, 135, 23, 20
+ZT
+	bounds: 409, 3, 30, 64
+ZUI-1
+	bounds: 140, 15, 13, 2
+	rotate: 90
+ZUI-2
+	bounds: 140, 2, 11, 2
+	rotate: 90
+ZUI-3
+	bounds: 520, 110, 11, 5
+	offsets: 0, 0, 11, 7
+	rotate: 90
+ZUI-4
+	bounds: 262, 86, 14, 6
+ZUI-5
+	bounds: 144, 2, 9, 5
+ZUI-6
+	bounds: 1010, 188, 15, 3
+	rotate: 90
+ZUI_KJ
+	bounds: 1003, 188, 15, 5
+	rotate: 90

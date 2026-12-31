@@ -1,0 +1,132 @@
+1504.png
+size:1905,378
+filter:Linear,Linear
+scale:0.18
+1/1 mao
+bounds:0,51,420,243
+1/1L hair
+bounds:1625,117,109,165
+offsets:0,0,109,167
+1/1L hair2
+bounds:1595,3,67,97
+1/1L hair3
+bounds:331,7,105,107
+1/1L x hair
+bounds:1711,19,91,172
+offsets:0,0,93,172
+1/1R hair2
+bounds:929,92,210,197
+1/1R hair3
+bounds:526,3,114,80
+offsets:0,0,114,83
+1/1R hair4
+bounds:1185,29,202,208
+1/1R x hair
+bounds:1729,248,102,130
+1/1h hair
+bounds:373,89,384,289
+2mouth
+bounds:0,309,38,8
+7 mouth
+bounds:90,370,19,8
+8L lid
+bounds:119,308,53,13
+offsets:20,2,73,20
+8R lid
+bounds:138,299,47,10
+offsets:23,2,102,20
+L ball
+bounds:205,11,32,34
+L ball 2
+bounds:0,324,14,16
+L brow
+bounds:696,0,66,23
+L lid
+bounds:258,271,42,12
+L lid2
+bounds:646,6,70,30
+L lid3
+bounds:49,341,38,13
+L low
+bounds:55,288,40,17
+R ball
+bounds:313,259,41,35
+R ball2
+bounds:190,295,16,18
+R brow
+bounds:243,4,98,31
+R lid
+bounds:33,310,68,14
+R lid2
+bounds:30,320,102,26
+R lid3
+bounds:0,1,47,19
+R low
+bounds:0,80,64,27
+offsets:0,0,64,28
+face
+bounds:678,29,244,182
+face s
+bounds:175,319,14,59
+face s2
+bounds:905,14,27,71
+face sd
+bounds:780,207,243,171
+offsets:0,5,243,176
+hair
+bounds:1373,20,94,170
+hairsd
+bounds:274,317,91,61
+offsets:0,2,91,64
+mao s
+bounds:1802,104,73,137
+mao s2
+bounds:1502,5,87,172
+mouth
+bounds:49,372,36,6
+nose
+bounds:20,333,3,6
+white
+bounds:0,342,171,36
+坐姿_下半身08
+bounds:1427,166,76,166
+offsets:17,16,109,199
+坐姿_右手02
+bounds:0,18,131,51
+offsets:17,17,165,85
+坐姿_右手05
+bounds:443,0,104,91
+offsets:17,15,138,123
+坐姿_右腿12
+bounds:945,5,213,144
+offsets:17,17,248,178
+坐姿_右衣服07
+bounds:1113,119,143,259
+offsets:16,17,175,292
+坐姿_图层 7414
+bounds:1822,3,83,124
+offsets:17,17,117,157
+坐姿_大臂11
+bounds:605,1,62,74
+offsets:17,16,94,108
+坐姿_小臂10
+bounds:136,1,64,48
+offsets:17,17,96,82
+坐姿_左手01
+bounds:0,267,51,36
+offsets:16,17,84,69
+坐姿_左腿13
+bounds:195,281,118,97
+offsets:16,16,149,129
+坐姿_披风04
+bounds:1620,192,175,186
+offsets:17,17,208,217
+坐姿_拐杖 副本 203
+bounds:1515,33,227,182
+offsets:16,17,260,215
+坐姿_衣服后摆15
+bounds:1436,217,129,161
+offsets:18,17,164,196
+坐姿_躯体09
+bounds:1292,221,141,157
+offsets:16,17,172,192

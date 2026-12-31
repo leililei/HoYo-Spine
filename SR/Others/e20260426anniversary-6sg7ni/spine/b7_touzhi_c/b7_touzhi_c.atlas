@@ -1,0 +1,13 @@
+b7_touzhi_c.png
+size:224,85
+filter:Linear,Linear
+2_a
+bounds:154,8,70,77
+offsets:5,5,80,87
+2_b
+bounds:0,7,78,78
+offsets:5,5,88,88
+2_y
+bounds:84,0,85,64
+offsets:5,5,95,74
+rotate:90

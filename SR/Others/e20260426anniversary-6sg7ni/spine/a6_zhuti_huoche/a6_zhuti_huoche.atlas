@@ -1,0 +1,14 @@
+a6_zhuti_huoche.png
+size:355,99
+filter:Linear,Linear
+yb
+bounds:308,20,47,47
+offsets:2,2,51,51
+地轨
+bounds:0,73,323,26
+火星旋转动效
+bounds:240,11,62,56
+offsets:2,2,66,60
+火车
+bounds:0,0,234,67
+offsets:2,2,238,71

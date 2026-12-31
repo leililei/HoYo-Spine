@@ -1,0 +1,17 @@
+b7_chengling_f.png
+size:118,54
+filter:Linear,Linear
+eye
+bounds:103,38,15,16
+offsets:5,5,25,26
+eyeb
+bounds:103,16,16,9
+offsets:5,5,26,19
+rotate:90
+st
+bounds:0,1,63,53
+offsets:5,5,73,63
+y
+bounds:69,0,54,28
+offsets:5,5,64,38
+rotate:90

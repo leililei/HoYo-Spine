@@ -1,0 +1,9 @@
+skill_kafuka.png
+size:31,435
+filter:Linear,Linear
+a_A
+bounds:0,0,21,435
+offsets:3,5,26,444
+a_B
+bounds:23,4,8,431
+offsets:2,3,12,437

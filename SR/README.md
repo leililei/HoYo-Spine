@@ -66,12 +66,14 @@ https://sr.mihoyo.com/
 - https://webstatic.mihoyo.com/sr/event/e20221102exam/index.html
 - https://webstatic.mihoyo.com/sr/event/e20230105openingh5-qlg2th/index.html
 - https://act.hoyoverse.com/sr/event/e20230115draw-wtn7k1/index.html
+- https://webstatic.mihoyo.com/sr/event/e20230428ai-0x2qd1/index.html
 - https://act.hoyoverse.com/sr/event/e20230625luocha-fki8ca/index.html
 - https://act.hoyoverse.com/sr/event/20230802action/index.html
 - https://act.hoyoverse.com/sr/event/e20231025topaz/index.html
 - https://act.hoyoverse.com/sr/event/e20231230card-d0a2c0/index.html <BlackSwan>
 - https://act.hoyoverse.com/sr/event/e20240206relow-lxxr53/index.html
 - https://act.hoyoverse.com/sr/event/xianzhoucruise/index.html
+- https://act.mihoyo.com/sr/event/e20240419myp-rg53yq/index.html
 - https://act.hoyoverse.com/sr/event/e20240426anniversary-so6swc/index.html
 - https://act.hoyoverse.com/sr/event/e20240509robin-z0ps5s/index.html <Robin>
 - https://act.hoyoverse.com/sr/event/e20240531shoot-8j34gx/index.html
@@ -83,7 +85,15 @@ https://sr.mihoyo.com/
 - https://act.mihoyo.com/sr/event/e20241204reflow-o7nnlf/index.html
 - https://act.mihoyo.com/sr/event/e20250115reflow-634x03/index.html
 - https://act.mihoyo.com/sr/event/e20250409reflow-eor2gd/index.html
+- https://act.mihoyo.com/sr/event/e20250426anniversary-ab5xre/index.html
+- https://act.mihoyo.com/sr/event/e20250702reflow-5fua4n/index.html
+- https://act.mihoyo.com/sr/event/e20251105return-tb31ya/index.html
+- https://act.mihoyo.com/sr/event/e20260213return-91d06o/index.html
+- https://act.mihoyo.com/sr/event/e20260422return-r744pv/index.html
 - https://act.mihoyo.com/sr/event/e20260422album-en1jh8/index.html <纪念册>
+- https://act.mihoyo.com/sr/event/e20260426anniversary-6sg7ni/index.html
+- https://act.mihoyo.com/sr/event/e20261111return-6b6fv1/index.html
+- https://act.mihoyo.com/sr/event/aigameplay-xc87kl/index.html
 
 ## Puzzle
 - https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/index.html

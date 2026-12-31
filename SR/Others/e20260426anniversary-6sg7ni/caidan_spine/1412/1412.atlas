@@ -1,0 +1,308 @@
+1412.png
+size:2040,363
+filter:Linear,Linear
+scale:0.18
+00_L_正常_大臂
+bounds:943,22,42,58
+offsets:17,17,76,92
+00_L_正常_小臂
+bounds:873,108,48,55
+offsets:17,17,82,89
+00_L_正常_手
+bounds:1383,79,39,30
+offsets:19,17,76,64
+00_L_正常_袖口
+bounds:1548,130,47,25
+offsets:17,17,81,59
+00_R_正常_大臂
+bounds:292,25,45,45
+offsets:17,17,79,78
+00_R_正常_小臂
+bounds:549,148,41,25
+offsets:17,18,75,60
+00_R_正常_手
+bounds:2011,334,24,29
+offsets:17,18,58,64
+00_R_正常_袖口
+bounds:1654,216,39,19
+offsets:18,18,75,54
+E眉毛
+bounds:434,349,128,14
+offsets:18,18,164,50
+rotate:180
+E眼珠1
+bounds:1220,46,106,33
+offsets:17,17,140,65
+E眼白
+bounds:560,338,122,25
+offsets:17,18,156,64
+E眼皮
+bounds:682,354,93,9
+offsets:18,17,129,44
+rotate:180
+E眼角
+bounds:298,342,134,21
+offsets:16,17,166,53
+E睫毛
+bounds:0,336,149,27
+offsets:15,17,179,59
+E脸
+bounds:927,211,152,126
+offsets:18,17,188,161
+rotate:270
+E闭眼
+bounds:152,345,144,18
+offsets:16,17,176,52
+M待机 微笑 嘴巴
+bounds:211,360,18,3
+offsets:17,18,52,38
+M惊讶
+bounds:855,354,15,9
+offsets:18,18,51,44
+M笑
+bounds:382,346,23,9
+offsets:18,18,58,44
+发1
+bounds:1148,8,45,139
+offsets:17,17,79,166
+发10
+bounds:694,50,92,138
+offsets:16,16,124,169
+发11
+bounds:102,77,100,191
+offsets:16,16,131,223
+rotate:90
+发12
+bounds:755,40,129,193
+offsets:15,15,159,223
+rotate:90
+发13
+bounds:162,32,35,107
+offsets:16,17,68,140
+rotate:90
+发14
+bounds:1739,24,52,84
+offsets:16,17,84,118
+rotate:90
+发15
+bounds:1000,9,72,155
+offsets:16,16,104,188
+发16
+bounds:632,3,124,134
+offsets:16,15,156,164
+发17
+bounds:1852,13,71,54
+offsets:17,17,103,87
+发18
+bounds:1475,5,38,83
+offsets:16,16,113,111
+发19
+bounds:0,19,88,94
+offsets:17,16,120,127
+发2
+bounds:532,50,38,137
+offsets:17,17,71,164
+rotate:90
+发20
+bounds:816,79,64,86
+offsets:18,17,98,119
+发21
+bounds:681,270,40,80
+offsets:17,17,74,114
+发3
+bounds:1907,11,50,139
+offsets:0,16,66,164
+发4
+bounds:48,44,51,134
+offsets:0,16,67,153
+rotate:90
+发5
+bounds:380,28,38,130
+offsets:16,17,78,165
+rotate:90
+发6
+bounds:497,68,171,206
+offsets:15,16,201,237
+rotate:270
+发7
+bounds:1494,0,187,223
+offsets:15,15,214,254
+发8
+bounds:1203,61,94,193
+offsets:16,16,110,223
+rotate:90
+发9
+bounds:1494,3,67,133
+offsets:16,16,92,164
+发影子
+bounds:1759,206,157,98
+offsets:15,16,188,130
+rotate:270
+右大腿
+bounds:1962,50,71,67
+offsets:16,16,103,99
+右小腿
+bounds:273,49,76,68
+offsets:16,16,109,100
+后脑勺
+bounds:707,164,221,199
+offsets:15,16,250,229
+rotate:180
+后裙瓣
+bounds:276,119,159,64
+offsets:16,14,190,92
+左大腿
+bounds:885,324,42,39
+offsets:17,16,75,71
+左脚
+bounds:1690,38,65,88
+offsets:16,16,97,120
+左臂影子
+bounds:1076,26,59,37
+offsets:17,17,92,71
+星星花纹
+bounds:1843,51,82,99
+offsets:16,15,115,131
+皇冠
+bounds:408,71,92,112
+offsets:14,16,121,143
+皇冠 背面
+bounds:342,40,67,77
+offsets:14,13,94,102
+翅膀
+bounds:1305,25,192,90
+offsets:14,14,220,118
+胸饰
+bounds:726,328,27,22
+offsets:17,16,60,55
+蓝火/Fire 018 Torch Fireball Up Loop_00000
+bounds:1038,154,74,113
+offsets:52,33,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00001
+bounds:561,256,77,114
+offsets:51,32,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00002
+bounds:146,262,78,114
+offsets:51,33,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00003
+bounds:1844,156,73,115
+offsets:56,32,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00004
+bounds:1534,161,74,114
+offsets:55,33,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00005
+bounds:395,189,74,117
+offsets:55,32,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00006
+bounds:926,86,68,120
+offsets:62,32,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00007
+bounds:1770,80,67,121
+offsets:62,32,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00008
+bounds:1938,239,67,124
+offsets:61,32,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00009
+bounds:0,262,69,126
+offsets:59,32,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00010
+bounds:1862,235,70,128
+offsets:58,32,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00011
+bounds:1457,234,71,129
+offsets:57,32,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00012
+bounds:1218,234,72,129
+offsets:56,32,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00013
+bounds:1140,234,72,129
+offsets:55,33,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00014
+bounds:1296,161,72,117
+offsets:55,32,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00015
+bounds:0,183,73,118
+offsets:54,32,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00016
+bounds:124,183,73,117
+offsets:54,33,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00017
+bounds:1419,109,69,119
+offsets:58,32,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00018
+bounds:518,179,71,119
+offsets:56,32,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00019
+bounds:266,188,72,120
+offsets:55,32,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00020
+bounds:434,269,74,121
+offsets:53,32,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00021
+bounds:1615,241,75,122
+offsets:52,32,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00022
+bounds:1534,241,75,122
+offsets:51,32,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00023
+bounds:1296,240,75,123
+offsets:51,32,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00024
+bounds:1058,239,76,124
+offsets:51,32,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00025
+bounds:266,266,72,123
+offsets:54,33,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00026
+bounds:1696,239,73,124
+offsets:53,33,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00027
+bounds:1377,239,74,124
+offsets:52,33,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00028
+bounds:1965,123,75,110
+offsets:52,33,180,180
+蓝火/Fire 018 Torch Fireball Up Loop_00029
+bounds:1654,132,75,110
+offsets:52,33,180,180
+rotate:90
+蓝火/Fire 018 Torch Fireball Up Loop_00030
+bounds:1157,153,75,111
+offsets:52,33,180,180
+rotate:90
+蝴蝶结
+bounds:1591,76,107,52
+offsets:16,15,139,82
+蝴蝶结带子
+bounds:157,126,88,51
+offsets:17,18,118,85
+装饰
+bounds:503,142,31,45
+offsets:16,16,63,77
+rotate:90
+裙子
+bounds:0,65,151,112
+offsets:14,14,179,142
+身体
+bounds:1058,49,86,99
+offsets:16,17,118,126
+领结
+bounds:782,25,39,48
+offsets:17,17,73,82
+鼻子
+bounds:42,360,4,3
+offsets:17,18,38,39

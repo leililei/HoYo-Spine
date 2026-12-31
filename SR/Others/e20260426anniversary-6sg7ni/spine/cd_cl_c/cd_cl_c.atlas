@@ -1,0 +1,15 @@
+cd_cl_c.png
+size:173,129
+filter:Linear,Linear
+scale:0.5
+a
+bounds:3,3,127,123
+offsets:2,1,130,125
+eye
+bounds:136,71,55,34
+offsets:1,1,57,36
+rotate:90
+eyeb
+bounds:136,10,55,14
+offsets:1,1,57,16
+rotate:90

@@ -1,0 +1,534 @@
+1403.png
+size:2017,1000
+filter:Linear,Linear
+scale:0.2
+1 body
+bounds:134,3,131,112
+1 face red2
+bounds:333,53,82,9
+rotate:90
+1 mouth
+bounds:923,265,19,3
+rotate:90
+1B hu
+bounds:1433,382,35,37
+1B hu2
+bounds:263,205,102,136
+1L arm
+bounds:1419,11,29,56
+rotate:90
+1L arm hu
+bounds:1904,43,45,38
+1L arm hu2
+bounds:891,45,30,27
+1L ball
+bounds:1522,1,36,40
+1L ball g
+bounds:534,849,8,5
+rotate:90
+1L ball lig
+bounds:795,77,17,18
+1L ball lig2
+bounds:1606,2,27,28
+1L bi
+bounds:795,97,56,16
+rotate:90
+1L brow
+bounds:510,1,33,10
+1L chi
+bounds:263,137,83,66
+1L di
+bounds:517,438,26,14
+offsets:0,0,30,14
+rotate:90
+1L forearm
+bounds:1886,421,32,18
+rotate:90
+1L forearm y
+bounds:839,10,50,62
+1L forearm y2
+bounds:1394,1,39,23
+rotate:90
+1L leg
+bounds:1779,68,63,33
+1L leg2
+bounds:1906,162,54,73
+1L leg2 shi
+bounds:237,571,14,24
+1L lid
+bounds:839,1,21,7
+1L lid2
+bounds:1571,60,63,41
+1L low
+bounds:263,780,7,4
+1L white
+bounds:1906,118,49,42
+1L x hair
+bounds:1962,173,44,62
+1Lhair1
+bounds:1,564,178,214
+1R arm
+bounds:181,564,31,54
+rotate:90
+1R ball
+bounds:379,1,26,37
+rotate:90
+1R ball g
+bounds:237,564,6,5
+1R ball lig
+bounds:1433,421,15,18
+1R ball lig2
+bounds:1995,639,21,26
+1R bi
+bounds:891,1,42,14
+rotate:90
+1R bi eyes
+bounds:475,1,34,33
+rotate:90
+1R bian
+bounds:1364,366,67,73
+1R brow
+bounds:119,387,26,11
+rotate:90
+1R chi
+bounds:1522,43,47,58
+1R di
+bounds:907,28,14,15
+offsets:2,0,16,15
+1R forearm
+bounds:336,1,41,50
+1R hand
+bounds:497,170,32,17
+rotate:90
+1R leg
+bounds:1560,1,44,29
+1R leg2
+bounds:795,1,42,71
+1R leg2 shi
+bounds:1433,366,14,24
+rotate:90
+1R lid
+bounds:1886,724,13,8
+rotate:90
+1R lid2
+bounds:1477,2,42,38
+1R low
+bounds:245,564,6,5
+1R white
+bounds:1359,1,33,39
+1R x hair
+bounds:1636,71,30,73
+rotate:90
+1Rhair1
+bounds:267,31,64,104
+1Rhair2
+bounds:1,354,116,208
+1Rhair3
+bounds:1896,896,103,120
+rotate:90
+1fu8
+bounds:429,28,44,43
+1fu8 2/1fu8 2_00000
+bounds:814,180,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00001
+bounds:1450,633,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00002
+bounds:1450,527,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00003
+bounds:1559,633,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00004
+bounds:1559,527,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00005
+bounds:1668,633,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00006
+bounds:1668,527,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00007
+bounds:1777,633,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00008
+bounds:1777,527,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00009
+bounds:928,335,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00010
+bounds:1037,335,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00011
+bounds:1146,335,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00012
+bounds:1255,335,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00013
+bounds:1450,421,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00014
+bounds:1559,421,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00015
+bounds:1668,421,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00016
+bounds:1777,421,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00017
+bounds:928,229,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00018
+bounds:1037,229,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00019
+bounds:1146,229,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00020
+bounds:1255,229,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00021
+bounds:923,123,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00022
+bounds:1032,123,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00023
+bounds:1141,123,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00024
+bounds:1250,123,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00025
+bounds:814,74,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00026
+bounds:923,17,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00027
+bounds:1032,17,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00028
+bounds:1141,17,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00029
+bounds:1250,17,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00030
+bounds:1364,257,107,104
+offsets:48,48,200,200
+rotate:90
+1fu8 2/1fu8 2_00031
+bounds:1470,315,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00032
+bounds:1579,315,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00033
+bounds:1688,315,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00034
+bounds:1797,315,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00035
+bounds:1470,209,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00036
+bounds:1579,209,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00037
+bounds:1688,209,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00038
+bounds:1797,209,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00039
+bounds:1364,148,107,104
+offsets:48,48,200,200
+rotate:90
+1fu8 2/1fu8 2_00040
+bounds:1359,42,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00041
+bounds:1470,103,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00042
+bounds:1579,103,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00043
+bounds:1688,103,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00044
+bounds:1797,103,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00045
+bounds:1896,667,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00046
+bounds:1886,561,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00047
+bounds:1886,455,107,104
+offsets:48,48,200,200
+1fu8 2/1fu8 2_00048
+bounds:1906,346,107,104
+offsets:48,48,200,200
+rotate:90
+1fu8 2/1fu8 2_00049
+bounds:1906,237,107,104
+offsets:48,48,200,200
+rotate:90
+1fu8 3
+bounds:510,13,22,41
+rotate:90
+1fu8/1fu8_00000
+bounds:853,870,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00001
+bounds:1002,870,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00002
+bounds:1151,870,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00003
+bounds:1300,870,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00004
+bounds:1449,870,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00005
+bounds:1598,870,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00006
+bounds:1747,870,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00007
+bounds:1,205,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00008
+bounds:1,56,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00009
+bounds:385,728,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00010
+bounds:119,415,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00011
+bounds:132,266,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00012
+bounds:132,117,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00013
+bounds:253,631,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00014
+bounds:384,597,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00015
+bounds:253,482,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00016
+bounds:384,466,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00017
+bounds:368,335,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00018
+bounds:367,204,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00019
+bounds:853,739,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00020
+bounds:1002,739,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00021
+bounds:1151,739,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00022
+bounds:1300,739,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00023
+bounds:1449,739,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00024
+bounds:1598,739,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00025
+bounds:1747,739,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00026
+bounds:541,733,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00027
+bounds:690,733,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00028
+bounds:348,73,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00029
+bounds:533,579,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00030
+bounds:664,584,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00031
+bounds:533,430,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00032
+bounds:664,435,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00033
+bounds:517,299,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00034
+bounds:666,286,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00035
+bounds:516,168,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00036
+bounds:665,155,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00037
+bounds:497,37,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00038
+bounds:646,24,129,147
+offsets:35,31,200,200
+rotate:90
+1fu8/1fu8_00039
+bounds:795,584,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00040
+bounds:795,435,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00041
+bounds:797,286,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00042
+bounds:926,590,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00043
+bounds:926,441,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00044
+bounds:1057,590,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00045
+bounds:1057,441,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00046
+bounds:1188,590,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00047
+bounds:1188,441,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00048
+bounds:1319,590,129,147
+offsets:35,31,200,200
+1fu8/1fu8_00049
+bounds:1319,441,129,147
+offsets:35,31,200,200
+1h hair
+bounds:1,780,260,219
+offsets:0,0,262,219
+1h qun
+bounds:1,1,131,53
+1hair1
+bounds:263,343,103,137
+offsets:0,0,104,137
+1head flo
+bounds:1896,773,121,112
+rotate:90
+1head shi
+bounds:181,597,181,70
+rotate:90
+1mouth6
+bounds:344,53,16,18
+1mouth7
+bounds:119,361,24,11
+rotate:90
+1nose
+bounds:344,132,2,3
+1start3
+bounds:1468,42,52,59
+offsets:4,1,59,65
+1start4
+bounds:302,1,28,32
+offsets:7,4,40,42
+rotate:90
+ear
+bounds:379,29,48,42
+face sd
+bounds:385,859,154,140
+face2
+bounds:541,864,154,135
+offsets:0,0,154,145
+face3
+bounds:697,864,154,135
+offsets:0,0,154,145
+tou/88 mouth
+bounds:263,123,12,2
+rotate:90
+tou/99L lid
+bounds:2010,872,22,6
+rotate:90
+tou/99L lid2
+bounds:1711,65,66,36
+tou/99R hair2
+bounds:263,786,120,213
+tou/99R lid
+bounds:862,1,16,7
+tou/99R lid2
+bounds:1906,83,49,33
+追加/77L bo yi
+bounds:1844,68,58,33
+追加/77L zhu
+bounds:368,466,10,14
+追加/77R bo yi
+bounds:553,12,23,27
+rotate:90
+追加/77R zhu
+bounds:880,1,7,9
+rotate:90
+追加/77body bo
+bounds:1571,32,57,26
+offsets:2,0,59,26
+追加/77body bo2
+bounds:646,156,10,10
+追加/77suo
+bounds:267,1,28,33
+rotate:90

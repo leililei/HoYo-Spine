@@ -1,0 +1,7 @@
+skill_guiji.png
+size:131,16
+filter:Linear,Linear
+scale:0.2
+速度
+bounds:0,0,131,9
+offsets:1,1,133,11

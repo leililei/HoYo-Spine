@@ -1,0 +1,157 @@
+avatar_yaoguang.png
+	size: 2048, 128
+	filter: MipMapLinearLinear, Linear
+	scale: 0.15
+FH-han
+	bounds: 629, 48, 5, 7
+	rotate: 90
+YDbi
+	bounds: 1427, 2, 42, 27
+YDtui
+	bounds: 1346, 18, 58, 35
+YXbi
+	bounds: 1566, 2, 20, 28
+YXtui
+	bounds: 1295, 2, 51, 49
+	offsets: 7, 0, 58, 49
+	rotate: 90
+Yshou
+	bounds: 1512, 6, 23, 14
+	rotate: 90
+ZDbi
+	bounds: 984, 14, 20, 51
+	rotate: 90
+ZDtui
+	bounds: 930, 2, 44, 22
+	rotate: 90
+ZXbi
+	bounds: 1467, 31, 35, 17
+ZXtui
+	bounds: 740, 17, 31, 65
+	rotate: 90
+Zshou
+	bounds: 1866, 93, 26, 12
+Zshoushi
+	bounds: 1504, 31, 26, 22
+	offsets: 7, 5, 34, 32
+	rotate: 90
+erzhui
+	bounds: 1406, 31, 17, 59
+	rotate: 90
+fa-hou
+	bounds: 986, 36, 90, 103
+	rotate: 90
+fa-hou1
+	bounds: 1191, 43, 83, 102
+	rotate: 90
+fa-hou2
+	bounds: 1626, 85, 74, 41
+fa-hou3
+	bounds: 1037, 13, 41, 21
+fa-hou4
+	bounds: 297, 6, 125, 120
+fa-hou5
+	bounds: 954, 4, 42, 28
+	rotate: 90
+fa-shi1
+	bounds: 424, 11, 88, 115
+fa-wei1
+	bounds: 514, 62, 64, 130
+	rotate: 90
+fa-wei2
+	bounds: 2, 34, 92, 160
+	rotate: 90
+fa1
+	bounds: 1504, 59, 59, 67
+lian
+	bounds: 760, 50, 112, 76
+lian - hei
+	bounds: 646, 50, 112, 76
+lian-ying
+	bounds: 1295, 55, 110, 71
+	offsets: 0, 2, 110, 73
+liuhai
+	bounds: 1191, 2, 39, 91
+	rotate: 90
+liuhai1
+	bounds: 672, 15, 33, 66
+	rotate: 90
+liuhai2
+	bounds: 1091, 33, 98, 93
+liuhai3
+	bounds: 1785, 107, 19, 86
+	rotate: 90
+liuhai4
+	bounds: 1407, 50, 76, 95
+	rotate: 90
+liuhai5
+	bounds: 2, 2, 30, 54
+	rotate: 90
+liuhai6
+	bounds: 1566, 32, 22, 30
+liuhai7
+	bounds: 807, 11, 37, 62
+	rotate: 90
+mao
+	bounds: 871, 14, 32, 57
+	rotate: 90
+mao-shipin
+	bounds: 1590, 36, 12, 26
+mao2
+	bounds: 1702, 92, 34, 81
+	rotate: 90
+meimao
+	bounds: 1873, 107, 80, 6
+qunzi
+	bounds: 874, 48, 110, 78
+shen
+	bounds: 1565, 64, 59, 62
+shen1
+	bounds: 514, 2, 58, 55
+	rotate: 90
+toushi
+	bounds: 164, 29, 97, 131
+	rotate: 90
+yan
+	bounds: 1626, 64, 68, 19
+yan-bai
+	bounds: 1346, 2, 79, 14
+yan-bai1
+	bounds: 1785, 91, 79, 14
+yan-guang
+	bounds: 424, 6, 56, 3
+yan-pi
+	bounds: 672, 8, 62, 5
+yan-xianS
+	bounds: 58, 17, 93, 15
+yan-xianS1
+	bounds: 1873, 115, 87, 11
+yan-xianX
+	bounds: 1962, 121, 69, 5
+yan-ying
+	bounds: 58, 3, 87, 12
+yi-shipin
+	bounds: 1528, 23, 36, 34
+yibai
+	bounds: 621, 2, 44, 49
+	rotate: 90
+yibai1
+	bounds: 1471, 2, 39, 27
+yibai2
+	bounds: 571, 2, 58, 48
+	rotate: 90
+zui
+	bounds: 1512, 2, 13, 2
+zui-O
+	bounds: 482, 2, 7, 3
+	rotate: 90
+zui-bai
+	bounds: 672, 2, 16, 4
+zui-chun
+	bounds: 1284, 39, 9, 2
+zui-xiao
+	bounds: 629, 55, 15, 5
+	offsets: 0, 1, 15, 6
+兴奋嘴巴
+	bounds: 621, 48, 12, 6
+	rotate: 90

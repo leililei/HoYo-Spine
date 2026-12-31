@@ -1,0 +1,16 @@
+a4_icon_c.png
+size:212,361
+filter:Linear,Linear
+a
+bounds:0,171,201,190
+n
+bounds:166,121,74,46
+offsets:5,5,84,56
+rotate:90
+s
+bounds:0,0,199,167
+offsets:1,3,200,170
+rotate:180
+v
+bounds:0,182,27,39
+offsets:5,5,37,49

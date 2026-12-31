@@ -1,0 +1,173 @@
+avatar_huahuo.png
+	size: 2048, 256
+	filter: MipMapLinearLinear, Linear
+	scale: 0.15
+Body
+	bounds: 1856, 184, 57, 70
+Body-back05
+	bounds: 617, 19, 30, 40
+Body-back06
+	bounds: 495, 23, 38, 36
+Body-lindang
+	bounds: 2023, 169, 13, 12
+Fa-C
+	bounds: 1603, 179, 75, 98
+	rotate: 90
+Fa-L
+	bounds: 1803, 165, 51, 89
+Fa-L1
+	bounds: 1971, 183, 22, 65
+	rotate: 90
+Fa-L2
+	bounds: 2, 24, 41, 160
+	rotate: 90
+Fa-L3
+	bounds: 872, 106, 110, 148
+Fa-Lm
+	bounds: 2, 67, 92, 279
+	rotate: 90
+Fa-R
+	bounds: 283, 2, 80, 155
+Fa-R1
+	bounds: 516, 61, 39, 68
+	rotate: 90
+Fa-R2
+	bounds: 525, 141, 113, 182
+	rotate: 90
+Fa-Rm
+	bounds: 2, 161, 93, 287
+	rotate: 90
+Face-YY
+	bounds: 1368, 178, 126, 76
+	offsets: 0, 35, 126, 111
+Face-hei
+	bounds: 984, 143, 126, 111
+Face01
+	bounds: 365, 46, 126, 111
+Face02
+	bounds: 1112, 143, 126, 111
+Face03
+	bounds: 1240, 143, 126, 111
+Gaoguang
+	bounds: 872, 94, 57, 10
+Gaoguang-TQ
+	bounds: 1241, 126, 63, 15
+Gaoguang-ku
+	bounds: 1173, 125, 66, 16
+Head-Z
+	bounds: 291, 159, 232, 95
+Head-back
+	bounds: 709, 94, 160, 161
+	rotate: 90
+Head-m1
+	bounds: 1703, 158, 98, 96
+Head-m2
+	bounds: 1897, 150, 30, 32
+Head-m3
+	bounds: 1306, 117, 24, 34
+	rotate: 90
+Head-m4
+	bounds: 1929, 151, 32, 32
+Ldabi
+	bounds: 205, 15, 15, 46
+	rotate: 90
+Ldabi-xiu1
+	bounds: 577, 25, 34, 38
+	rotate: 90
+Ldabi-xiu2
+	bounds: 539, 2, 24, 21
+Ldatui
+	bounds: 440, 4, 53, 40
+Lhand
+	bounds: 565, 6, 27, 17
+Lxiaobi
+	bounds: 495, 2, 19, 42
+	rotate: 90
+Lxiaobi-xiu1
+	bounds: 164, 2, 39, 28
+Lxiaobi-xiu2
+	bounds: 1856, 149, 39, 33
+Lxiaotui
+	bounds: 365, 2, 42, 73
+	offsets: 33, 0, 75, 73
+	rotate: 90
+Lxiaotui-lindang
+	bounds: 594, 11, 12, 12
+Mei
+	bounds: 2, 5, 98, 17
+Qunbai-01
+	bounds: 1496, 179, 105, 75
+Qunbai-02
+	bounds: 1963, 151, 32, 30
+Qunzi-01
+	bounds: 1971, 207, 74, 47
+Qunzi-02
+	bounds: 656, 104, 51, 35
+Qunzi-03
+	bounds: 1342, 123, 15, 18
+Rdabi
+	bounds: 1557, 145, 32, 53
+	rotate: 90
+Rdabi-xiu
+	bounds: 1448, 138, 38, 49
+	rotate: 90
+Rdatui
+	bounds: 590, 102, 64, 37
+Rhand
+	bounds: 259, 33, 32, 18
+	rotate: 90
+Rxiaobi
+	bounds: 1612, 144, 33, 46
+	rotate: 90
+Rxiaobi-xiu1
+	bounds: 1660, 146, 41, 31
+Rxiaobi-xiu2
+	bounds: 535, 25, 40, 34
+Rxiaotui
+	bounds: 1915, 185, 54, 69
+Tunbu
+	bounds: 586, 61, 59, 39
+Yandi
+	bounds: 164, 32, 93, 33
+Yank
+	bounds: 984, 114, 106, 27
+Yank2
+	bounds: 493, 61, 96, 21
+	rotate: 90
+Yanzhu
+	bounds: 1368, 144, 78, 32
+Yaoshi-die
+	bounds: 1997, 156, 24, 25
+Yaoshi-hua
+	bounds: 224, 2, 11, 9
+	rotate: 90
+Yaoshi-qiu
+	bounds: 120, 3, 19, 19
+Yaoshi-wei
+	bounds: 102, 2, 20, 16
+	rotate: 90
+Yibai2
+	bounds: 516, 102, 72, 37
+	offsets: 0, 0, 185, 37
+Yibai4
+	bounds: 1499, 140, 56, 37
+	offsets: 129, 0, 185, 37
+Zui
+	bounds: 984, 107, 16, 5
+Zui2-xiao
+	bounds: 1092, 116, 18, 10
+Zui3-chaof
+	bounds: 2038, 187, 18, 8
+	rotate: 90
+Zui4-weiqu
+	bounds: 2038, 181, 8, 4
+Zui5-qiaopi
+	bounds: 516, 141, 16, 7
+	rotate: 90
+Zui6-huaix
+	bounds: 205, 2, 17, 11
+Zui7-shenqi
+	bounds: 279, 56, 9, 2
+	rotate: 90
+yank3
+	bounds: 1092, 128, 79, 13
