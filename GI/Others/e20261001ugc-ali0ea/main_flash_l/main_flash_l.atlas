@@ -1,0 +1,17 @@
+main_flash_l.png
+size:130,331
+filter:Linear,Linear
+main_flash_l
+bounds:0,173,119,158
+offsets:10,10,139,178
+main_flash_lb
+bounds:0,17,55,72
+offsets:10,10,75,92
+rotate:90
+main_icon_c
+bounds:76,0,54,72
+offsets:10,10,74,92
+main_icon_d
+bounds:0,76,93,123
+offsets:10,10,113,143
+rotate:90

@@ -1,0 +1,14 @@
+p14_caochong.png
+	size: 393, 311
+	filter: Linear, Linear
+	scale: 0.35
+1
+	bounds: 2, 2, 245, 307
+	offsets: 0, 2, 245, 309
+2
+	bounds: 218, 19, 173, 265
+	offsets: 0, 1, 173, 266
+	rotate: 180
+c
+	bounds: 101, 279, 85, 30
+	offsets: 3, 3, 91, 36

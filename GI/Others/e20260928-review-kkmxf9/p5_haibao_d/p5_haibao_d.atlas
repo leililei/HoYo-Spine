@@ -1,0 +1,15 @@
+p5_haibao_d.png
+size:151,122
+filter:Linear,Linear
+scale:0.35
+p5_haibao_f
+bounds:2,2,147,118
+星_a
+bounds:124,95,21,25
+offsets:2,2,25,29
+星_b
+bounds:31,94,22,26
+offsets:2,2,26,30
+星_c
+bounds:2,83,24,37
+offsets:2,2,28,41

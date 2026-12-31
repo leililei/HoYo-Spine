@@ -1,0 +1,9 @@
+QA_talk.png
+size:445,146
+filter:Linear,Linear
+h_a
+bounds:0,131,20,15
+offsets:10,10,40,35
+h_b
+bounds:0,0,445,146
+offsets:0,0,446,149

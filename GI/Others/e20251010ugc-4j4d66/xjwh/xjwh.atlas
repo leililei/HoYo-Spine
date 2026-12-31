@@ -1,0 +1,82 @@
+xjwh.png
+size:100,721
+filter:Linear,Linear
+scale:0.5
+dai zi
+bounds:5,88,42,53
+offsets:0,0,43,53
+rotate:90
+lian
+bounds:61,286,32,31
+rotate:90
+ling dai
+bounds:72,5,20,23
+rotate:270
+qun zi
+bounds:5,401,93,70
+offsets:0,0,93,72
+rotate:90
+qun zi hou
+bounds:62,42,39,30
+rotate:270
+shang shen yi fu
+bounds:31,183,42,45
+offsets:26,25,107,70
+rotate:270
+tou fa1
+bounds:76,327,18,19
+rotate:90
+tou fa2
+bounds:79,514,15,45
+tou fa3
+bounds:27,20,15,44
+rotate:90
+tou fa4
+bounds:5,274,34,46
+offsets:0,0,46,46
+rotate:90
+tou fa5
+bounds:6,37,53,46
+offsets:10,0,67,46
+tou fa6
+bounds:5,317,74,76
+offsets:27,13,102,89
+wan ju
+bounds:51,139,33,35
+yao hou hu die jie
+bounds:63,673,25,25
+you bian da bi
+bounds:61,235,27,41
+you bian da tui
+bounds:67,91,23,38
+you bian er duo
+bounds:64,405,29,31
+rotate:90
+you bian xiao bi
+bounds:5,140,36,35
+offsets:0,0,37,35
+you bian xiao tui
+bounds:5,583,48,133
+you bian yan bai
+bounds:24,5,9,7
+you bian yan kuang
+bounds:5,26,10,6
+you bian yan zhu zi
+bounds:86,199,6,7
+zuo bian da bi
+bounds:63,583,24,38
+zuo bian da tui
+bounds:63,631,22,32
+zuo bian er duo
+bounds:76,467,18,38
+zuo bian xiao bi
+bounds:5,226,38,41
+rotate:90
+zuo bian xiao tui
+bounds:5,504,64,69
+zuo bian yan bai
+bounds:49,6,8,7
+zuo bian yan kuang
+bounds:5,11,9,5
+zuo bian yan zhu zi
+bounds:85,182,7,8

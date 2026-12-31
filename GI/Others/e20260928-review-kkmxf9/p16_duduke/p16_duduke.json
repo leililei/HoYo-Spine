@@ -1,0 +1,1718 @@
+{
+  "skeleton": {
+    "hash": "U+b8SHomGRM",
+    "spine": "4.2.43",
+    "x": -135.13,
+    "y": -100.68,
+    "width": 256.9,
+    "height": 203.35
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "a",
+      "parent": "root"
+    },
+    {
+      "name": "嘟嘟",
+      "parent": "a",
+      "length": 150.97,
+      "x": 1.32,
+      "y": -15.95
+    },
+    {
+      "name": "light",
+      "parent": "嘟嘟",
+      "x": -1.32,
+      "y": 15.95
+    },
+    {
+      "name": "icon",
+      "parent": "a"
+    },
+    {
+      "name": "icon_b",
+      "parent": "icon",
+      "length": 161.28,
+      "rotation": 40.47,
+      "x": 78.73,
+      "y": 104.76,
+      "scaleX": 0.2082,
+      "scaleY": 0.2082
+    },
+    {
+      "name": "icon_c",
+      "parent": "icon",
+      "length": 219.15,
+      "rotation": -28.39,
+      "x": 50,
+      "y": -33.51,
+      "scaleX": 0.2082,
+      "scaleY": 0.2082
+    },
+    {
+      "name": "icon_e",
+      "parent": "icon",
+      "length": 152.17,
+      "rotation": -135.26,
+      "x": -126.73,
+      "y": -79.27,
+      "scaleX": 0.2082,
+      "scaleY": 0.2082
+    },
+    {
+      "name": "icon_d",
+      "parent": "icon",
+      "length": 153.25,
+      "rotation": -158.57,
+      "x": -148.64,
+      "y": -38.86,
+      "scaleX": 0.2082,
+      "scaleY": 0.2082
+    },
+    {
+      "name": "icon_a",
+      "parent": "icon",
+      "length": 182.31,
+      "rotation": 146.99,
+      "x": -131.6,
+      "y": 65.33,
+      "scaleX": 0.2082,
+      "scaleY": 0.2082
+    },
+    {
+      "name": "点_a",
+      "parent": "a",
+      "x": -259.64,
+      "y": 76.07
+    },
+    {
+      "name": "点_b",
+      "parent": "a",
+      "x": 186.81,
+      "y": -176.61
+    },
+    {
+      "name": "icon_a2",
+      "parent": "icon_a"
+    },
+    {
+      "name": "icon_b2",
+      "parent": "icon_b"
+    },
+    {
+      "name": "icon_c2",
+      "parent": "icon_c"
+    },
+    {
+      "name": "icon_d2",
+      "parent": "icon_d"
+    },
+    {
+      "name": "icon_e2",
+      "parent": "icon_e"
+    }
+  ],
+  "slots": [
+    {
+      "name": "light_a2",
+      "bone": "light",
+      "attachment": "light_a"
+    },
+    {
+      "name": "light_a",
+      "bone": "light",
+      "attachment": "light_a",
+      "blend": "additive"
+    },
+    {
+      "name": "点_c",
+      "bone": "a",
+      "color": "ffffff00",
+      "attachment": "点_c"
+    },
+    {
+      "name": "嘟嘟",
+      "bone": "嘟嘟",
+      "attachment": "嘟嘟"
+    },
+    {
+      "name": "icon_e",
+      "bone": "icon_e2",
+      "color": "ffffff00",
+      "attachment": "icon_e"
+    },
+    {
+      "name": "icon_d",
+      "bone": "icon_d2",
+      "color": "ffffff00",
+      "attachment": "icon_d"
+    },
+    {
+      "name": "icon_c",
+      "bone": "icon_c2",
+      "color": "ffffff00",
+      "attachment": "icon_c"
+    },
+    {
+      "name": "icon_b",
+      "bone": "icon_b2",
+      "color": "ffffff00",
+      "attachment": "icon_b"
+    },
+    {
+      "name": "icon_a",
+      "bone": "icon_a2",
+      "color": "ffffff00",
+      "attachment": "icon_a"
+    },
+    {
+      "name": "点_b",
+      "bone": "点_b",
+      "color": "ffffff00",
+      "attachment": "点_b"
+    },
+    {
+      "name": "点_a",
+      "bone": "点_a",
+      "color": "ffffff00",
+      "attachment": "点_a"
+    },
+    {
+      "name": "light_a3",
+      "bone": "light",
+      "color": "ffffff2c",
+      "attachment": "light_a",
+      "blend": "additive"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "icon_a": {
+          "icon_a": {
+            "x": 156.09,
+            "y": 28.64,
+            "rotation": -146.99,
+            "width": 230,
+            "height": 268
+          }
+        },
+        "icon_b": {
+          "icon_b": {
+            "x": 180.84,
+            "y": 2.92,
+            "rotation": -40.47,
+            "width": 119,
+            "height": 144
+          }
+        },
+        "icon_c": {
+          "icon_c": {
+            "x": 190.25,
+            "y": 10.58,
+            "rotation": 28.39,
+            "width": 231,
+            "height": 306
+          }
+        },
+        "icon_d": {
+          "icon_d": {
+            "x": 156.68,
+            "y": -11.24,
+            "rotation": 158.57,
+            "width": 113,
+            "height": 100
+          }
+        },
+        "icon_e": {
+          "icon_e": {
+            "x": 143.75,
+            "y": -7.48,
+            "rotation": 135.26,
+            "width": 72,
+            "height": 99
+          }
+        },
+        "light_a": {
+          "light_a": {
+            "x": -4.59,
+            "y": 2.86,
+            "width": 575,
+            "height": 581
+          }
+        },
+        "light_a2": {
+          "light_a": {
+            "x": -4.59,
+            "y": 2.86,
+            "width": 575,
+            "height": 581
+          }
+        },
+        "light_a3": {
+          "light_a": {
+            "x": -4.59,
+            "y": 2.86,
+            "width": 575,
+            "height": 581
+          }
+        },
+        "嘟嘟": {
+          "嘟嘟": {
+            "x": -5.41,
+            "y": 19.8,
+            "width": 402,
+            "height": 367
+          }
+        },
+        "点_a": {
+          "点_a": {
+            "x": -13.95,
+            "y": -24.21,
+            "width": 225,
+            "height": 239
+          }
+        },
+        "点_b": {
+          "点_b": {
+            "x": -6.91,
+            "y": 5.97,
+            "width": 336,
+            "height": 174
+          }
+        },
+        "点_c": {
+          "点_c": {
+            "x": -2.09,
+            "y": 22.86,
+            "width": 376,
+            "height": 505
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "a": {
+      "bones": {
+        "嘟嘟": {
+          "rotate": [
+            {
+              "curve": [
+                0.033,
+                0,
+                0.067,
+                -10.74
+              ]
+            },
+            {
+              "time": 0.1,
+              "value": -10.74,
+              "curve": [
+                0.144,
+                -10.74,
+                0.189,
+                10.03
+              ]
+            },
+            {
+              "time": 0.2333,
+              "value": 10.03,
+              "curve": [
+                0.289,
+                10.03,
+                0.344,
+                -6.31
+              ]
+            },
+            {
+              "time": 0.4,
+              "value": -6.31,
+              "curve": [
+                0.467,
+                -6.31,
+                0.533,
+                4.18
+              ]
+            },
+            {
+              "time": 0.6,
+              "value": 4.18,
+              "curve": [
+                0.678,
+                4.18,
+                0.756,
+                -1.57
+              ]
+            },
+            {
+              "time": 0.8333,
+              "value": -1.57,
+              "curve": [
+                0.889,
+                -1.57,
+                0.944,
+                0
+              ]
+            },
+            {
+              "time": 1
+            }
+          ]
+        }
+      }
+    },
+    "a2b": {
+      "slots": {
+        "icon_a": {
+          "rgba": [
+            {
+              "time": 0.4333,
+              "color": "ffffff00",
+              "curve": [
+                0.489,
+                1,
+                0.544,
+                1,
+                0.489,
+                1,
+                0.544,
+                1,
+                0.489,
+                1,
+                0.544,
+                1,
+                0.489,
+                0,
+                0.544,
+                1
+              ]
+            },
+            {
+              "time": 0.6,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "icon_b": {
+          "rgba": [
+            {
+              "time": 0.3667,
+              "color": "ffffff00",
+              "curve": [
+                0.422,
+                1,
+                0.478,
+                1,
+                0.422,
+                1,
+                0.478,
+                1,
+                0.422,
+                1,
+                0.478,
+                1,
+                0.422,
+                0,
+                0.478,
+                1
+              ]
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "icon_c": {
+          "rgba": [
+            {
+              "time": 0.4,
+              "color": "ffffff00",
+              "curve": [
+                0.456,
+                1,
+                0.511,
+                1,
+                0.456,
+                1,
+                0.511,
+                1,
+                0.456,
+                1,
+                0.511,
+                1,
+                0.456,
+                0,
+                0.511,
+                1
+              ]
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "icon_d": {
+          "rgba": [
+            {
+              "time": 0.3333,
+              "color": "ffffff00",
+              "curve": [
+                0.389,
+                1,
+                0.444,
+                1,
+                0.389,
+                1,
+                0.444,
+                1,
+                0.389,
+                1,
+                0.444,
+                1,
+                0.389,
+                0,
+                0.444,
+                1
+              ]
+            },
+            {
+              "time": 0.5,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "icon_e": {
+          "rgba": [
+            {
+              "time": 0.2667,
+              "color": "ffffff00",
+              "curve": [
+                0.322,
+                1,
+                0.378,
+                1,
+                0.322,
+                1,
+                0.378,
+                1,
+                0.322,
+                1,
+                0.378,
+                1,
+                0.322,
+                0,
+                0.378,
+                1
+              ]
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "点_a": {
+          "rgba": [
+            {
+              "time": 0.8,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.1,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "点_b": {
+          "rgba": [
+            {
+              "time": 0.9667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.2667,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "点_c": {
+          "rgba": [
+            {
+              "time": 0.6,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.9,
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "嘟嘟": {
+          "scale": [
+            {
+              "curve": [
+                0.06,
+                1,
+                0.106,
+                0.84,
+                0.06,
+                1,
+                0.106,
+                0.84
+              ]
+            },
+            {
+              "time": 0.1667,
+              "x": 0.84,
+              "y": 0.84,
+              "curve": [
+                0.223,
+                0.84,
+                0.277,
+                1.321,
+                0.223,
+                0.84,
+                0.277,
+                1.321
+              ]
+            },
+            {
+              "time": 0.3333,
+              "x": 1.321,
+              "y": 1.321,
+              "curve": [
+                0.428,
+                1.321,
+                0.505,
+                0.917,
+                0.428,
+                1.321,
+                0.505,
+                0.917
+              ]
+            },
+            {
+              "time": 0.6,
+              "x": 0.917,
+              "y": 0.917,
+              "curve": [
+                0.731,
+                0.917,
+                0.869,
+                1.048,
+                0.731,
+                0.917,
+                0.869,
+                1.048
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.048,
+              "y": 1.048,
+              "curve": [
+                1.167,
+                1.048,
+                1.333,
+                1,
+                1.167,
+                1.048,
+                1.333,
+                1
+              ]
+            },
+            {
+              "time": 1.5
+            }
+          ]
+        },
+        "icon_a": {
+          "scale": [
+            {
+              "time": 0.4333,
+              "curve": [
+                0.504,
+                2.499,
+                0.529,
+                7.642,
+                0.504,
+                2.499,
+                0.529,
+                7.642
+              ]
+            },
+            {
+              "time": 0.6,
+              "x": 7.642,
+              "y": 7.642,
+              "curve": [
+                0.667,
+                7.642,
+                0.733,
+                3.734,
+                0.667,
+                7.642,
+                0.733,
+                3.734
+              ]
+            },
+            {
+              "time": 0.8,
+              "x": 3.734,
+              "y": 3.734,
+              "curve": [
+                0.889,
+                3.734,
+                0.978,
+                4.805,
+                0.889,
+                3.734,
+                0.978,
+                4.805
+              ]
+            },
+            {
+              "time": 1.0667,
+              "x": 5.02,
+              "y": 5.02,
+              "curve": [
+                1.156,
+                5.236,
+                1.311,
+                4.876,
+                1.156,
+                5.236,
+                1.311,
+                4.876
+              ]
+            },
+            {
+              "time": 1.4333,
+              "x": 4.804,
+              "y": 4.804
+            }
+          ]
+        },
+        "icon_b": {
+          "scale": [
+            {
+              "time": 0.3667,
+              "curve": [
+                0.437,
+                2.499,
+                0.463,
+                7.642,
+                0.437,
+                2.499,
+                0.463,
+                7.642
+              ]
+            },
+            {
+              "time": 0.5333,
+              "x": 7.642,
+              "y": 7.642,
+              "curve": [
+                0.6,
+                7.642,
+                0.667,
+                3.734,
+                0.6,
+                7.642,
+                0.667,
+                3.734
+              ]
+            },
+            {
+              "time": 0.7333,
+              "x": 3.734,
+              "y": 3.734,
+              "curve": [
+                0.822,
+                3.734,
+                0.911,
+                4.805,
+                0.822,
+                3.734,
+                0.911,
+                4.805
+              ]
+            },
+            {
+              "time": 1,
+              "x": 5.02,
+              "y": 5.02,
+              "curve": [
+                1.089,
+                5.236,
+                1.244,
+                4.876,
+                1.089,
+                5.236,
+                1.244,
+                4.876
+              ]
+            },
+            {
+              "time": 1.3667,
+              "x": 4.804,
+              "y": 4.804
+            }
+          ]
+        },
+        "icon_c": {
+          "scale": [
+            {
+              "time": 0.4,
+              "curve": [
+                0.471,
+                2.499,
+                0.496,
+                7.642,
+                0.471,
+                2.499,
+                0.496,
+                7.642
+              ]
+            },
+            {
+              "time": 0.5667,
+              "x": 7.642,
+              "y": 7.642,
+              "curve": [
+                0.633,
+                7.642,
+                0.7,
+                3.734,
+                0.633,
+                7.642,
+                0.7,
+                3.734
+              ]
+            },
+            {
+              "time": 0.7667,
+              "x": 3.734,
+              "y": 3.734,
+              "curve": [
+                0.856,
+                3.734,
+                0.944,
+                4.805,
+                0.856,
+                3.734,
+                0.944,
+                4.805
+              ]
+            },
+            {
+              "time": 1.0333,
+              "x": 5.02,
+              "y": 5.02,
+              "curve": [
+                1.123,
+                5.236,
+                1.278,
+                4.876,
+                1.123,
+                5.236,
+                1.278,
+                4.876
+              ]
+            },
+            {
+              "time": 1.4,
+              "x": 4.804,
+              "y": 4.804
+            }
+          ]
+        },
+        "icon_d": {
+          "scale": [
+            {
+              "time": 0.3333,
+              "curve": [
+                0.404,
+                2.499,
+                0.429,
+                7.642,
+                0.404,
+                2.499,
+                0.429,
+                7.642
+              ]
+            },
+            {
+              "time": 0.5,
+              "x": 7.642,
+              "y": 7.642,
+              "curve": [
+                0.567,
+                7.642,
+                0.633,
+                3.734,
+                0.567,
+                7.642,
+                0.633,
+                3.734
+              ]
+            },
+            {
+              "time": 0.7,
+              "x": 3.734,
+              "y": 3.734,
+              "curve": [
+                0.789,
+                3.734,
+                0.878,
+                4.805,
+                0.789,
+                3.734,
+                0.878,
+                4.805
+              ]
+            },
+            {
+              "time": 0.9667,
+              "x": 5.02,
+              "y": 5.02,
+              "curve": [
+                1.056,
+                5.236,
+                1.211,
+                4.876,
+                1.056,
+                5.236,
+                1.211,
+                4.876
+              ]
+            },
+            {
+              "time": 1.3333,
+              "x": 4.804,
+              "y": 4.804
+            }
+          ]
+        },
+        "icon_e": {
+          "scale": [
+            {
+              "time": 0.2667,
+              "curve": [
+                0.337,
+                2.499,
+                0.363,
+                7.642,
+                0.337,
+                2.499,
+                0.363,
+                7.642
+              ]
+            },
+            {
+              "time": 0.4333,
+              "x": 7.642,
+              "y": 7.642,
+              "curve": [
+                0.5,
+                7.642,
+                0.567,
+                3.734,
+                0.5,
+                7.642,
+                0.567,
+                3.734
+              ]
+            },
+            {
+              "time": 0.6333,
+              "x": 3.734,
+              "y": 3.734,
+              "curve": [
+                0.722,
+                3.734,
+                0.811,
+                4.805,
+                0.722,
+                3.734,
+                0.811,
+                4.805
+              ]
+            },
+            {
+              "time": 0.9,
+              "x": 5.02,
+              "y": 5.02,
+              "curve": [
+                0.989,
+                5.236,
+                1.144,
+                4.876,
+                0.989,
+                5.236,
+                1.144,
+                4.876
+              ]
+            },
+            {
+              "time": 1.2667,
+              "x": 4.804,
+              "y": 4.804
+            }
+          ]
+        }
+      }
+    },
+    "b": {
+      "slots": {
+        "icon_a": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "icon_b": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "icon_c": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "icon_d": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "icon_e": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "点_a": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "点_b": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "点_c": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "嘟嘟": {
+          "rotate": [
+            {
+              "curve": [
+                0.033,
+                0,
+                0.067,
+                -10.74
+              ]
+            },
+            {
+              "time": 0.1,
+              "value": -10.74,
+              "curve": [
+                0.144,
+                -10.74,
+                0.189,
+                10.03
+              ]
+            },
+            {
+              "time": 0.2333,
+              "value": 10.03,
+              "curve": [
+                0.289,
+                10.03,
+                0.344,
+                -6.31
+              ]
+            },
+            {
+              "time": 0.4,
+              "value": -6.31,
+              "curve": [
+                0.467,
+                -6.31,
+                0.533,
+                4.18
+              ]
+            },
+            {
+              "time": 0.6,
+              "value": 4.18,
+              "curve": [
+                0.678,
+                4.18,
+                0.756,
+                -1.57
+              ]
+            },
+            {
+              "time": 0.8333,
+              "value": -1.57,
+              "curve": [
+                0.889,
+                -1.57,
+                0.944,
+                0
+              ]
+            },
+            {
+              "time": 1
+            }
+          ]
+        },
+        "icon_a": {
+          "scale": [
+            {
+              "x": 4.804,
+              "y": 4.804
+            }
+          ]
+        },
+        "icon_b": {
+          "scale": [
+            {
+              "x": 4.804,
+              "y": 4.804
+            }
+          ]
+        },
+        "icon_c": {
+          "scale": [
+            {
+              "x": 4.804,
+              "y": 4.804
+            }
+          ]
+        },
+        "icon_d": {
+          "scale": [
+            {
+              "x": 4.804,
+              "y": 4.804
+            }
+          ]
+        },
+        "icon_e": {
+          "scale": [
+            {
+              "x": 4.804,
+              "y": 4.804
+            }
+          ]
+        }
+      }
+    },
+    "b2c": {
+      "slots": {
+        "icon_a": {
+          "rgba": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "icon_b": {
+          "rgba": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "icon_c": {
+          "rgba": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "icon_d": {
+          "rgba": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "icon_e": {
+          "rgba": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "点_a": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "点_b": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "点_c": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "嘟嘟": {
+          "scale": [
+            {
+              "curve": [
+                0.06,
+                1,
+                0.106,
+                0.84,
+                0.06,
+                1,
+                0.106,
+                0.84
+              ]
+            },
+            {
+              "time": 0.1667,
+              "x": 0.84,
+              "y": 0.84,
+              "curve": [
+                0.223,
+                0.84,
+                0.277,
+                1.321,
+                0.223,
+                0.84,
+                0.277,
+                1.321
+              ]
+            },
+            {
+              "time": 0.3333,
+              "x": 1.321,
+              "y": 1.321,
+              "curve": [
+                0.428,
+                1.321,
+                0.505,
+                0.917,
+                0.428,
+                1.321,
+                0.505,
+                0.917
+              ]
+            },
+            {
+              "time": 0.6,
+              "x": 0.917,
+              "y": 0.917,
+              "curve": [
+                0.731,
+                0.917,
+                0.869,
+                1.048,
+                0.731,
+                0.917,
+                0.869,
+                1.048
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.048,
+              "y": 1.048,
+              "curve": [
+                1.167,
+                1.048,
+                1.333,
+                1,
+                1.167,
+                1.048,
+                1.333,
+                1
+              ]
+            },
+            {
+              "time": 1.5
+            }
+          ]
+        },
+        "icon_a": {
+          "scale": [
+            {
+              "x": 4.804,
+              "y": 4.804,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "x": 4.804,
+              "y": 4.804,
+              "curve": [
+                0.211,
+                4.804,
+                0.289,
+                8.533,
+                0.211,
+                4.804,
+                0.289,
+                8.533
+              ]
+            },
+            {
+              "time": 0.3667,
+              "x": 8.533,
+              "y": 8.533
+            }
+          ]
+        },
+        "icon_b": {
+          "scale": [
+            {
+              "x": 4.804,
+              "y": 4.804,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 4.804,
+              "y": 4.804,
+              "curve": [
+                0.244,
+                4.804,
+                0.322,
+                8.533,
+                0.244,
+                4.804,
+                0.322,
+                8.533
+              ]
+            },
+            {
+              "time": 0.4,
+              "x": 8.533,
+              "y": 8.533
+            }
+          ]
+        },
+        "icon_c": {
+          "scale": [
+            {
+              "x": 4.804,
+              "y": 4.804,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "x": 4.804,
+              "y": 4.804,
+              "curve": [
+                0.278,
+                4.804,
+                0.356,
+                8.533,
+                0.278,
+                4.804,
+                0.356,
+                8.533
+              ]
+            },
+            {
+              "time": 0.4333,
+              "x": 8.533,
+              "y": 8.533
+            }
+          ]
+        },
+        "icon_d": {
+          "scale": [
+            {
+              "x": 4.804,
+              "y": 4.804,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 4.804,
+              "y": 4.804,
+              "curve": [
+                0.244,
+                4.804,
+                0.322,
+                8.533,
+                0.244,
+                4.804,
+                0.322,
+                8.533
+              ]
+            },
+            {
+              "time": 0.4,
+              "x": 8.533,
+              "y": 8.533
+            }
+          ]
+        },
+        "icon_e": {
+          "scale": [
+            {
+              "x": 4.804,
+              "y": 4.804,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "x": 4.804,
+              "y": 4.804,
+              "curve": [
+                0.211,
+                4.804,
+                0.289,
+                8.533,
+                0.211,
+                4.804,
+                0.289,
+                8.533
+              ]
+            },
+            {
+              "time": 0.3667,
+              "x": 8.533,
+              "y": 8.533
+            }
+          ]
+        }
+      }
+    },
+    "c": {
+      "slots": {
+        "点_a": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "点_b": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "点_c": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "icon_a": {
+          "scale": [
+            {
+              "x": 8.533,
+              "y": 8.533
+            }
+          ]
+        },
+        "icon_b": {
+          "scale": [
+            {
+              "x": 8.533,
+              "y": 8.533
+            }
+          ]
+        },
+        "icon_c": {
+          "scale": [
+            {
+              "x": 8.533,
+              "y": 8.533
+            }
+          ]
+        },
+        "icon_d": {
+          "scale": [
+            {
+              "x": 8.533,
+              "y": 8.533
+            }
+          ]
+        },
+        "icon_e": {
+          "scale": [
+            {
+              "x": 8.533,
+              "y": 8.533
+            }
+          ]
+        }
+      }
+    }
+  },
+  "extra": {
+    "light": {
+      "rootBoneName": "light",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 1.5,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "a": {
+      "rootBoneName": "a",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 4,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 0,
+          "moveXCenter": 0,
+          "moveYFreq": 3,
+          "moveYAmp": 50,
+          "moveYOctaves": 0,
+          "moveYDelay": 0,
+          "moveYCenter": 0
+        }
+      }
+    },
+    "点_a": {
+      "rootBoneName": "点_a",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.05,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_b2": {
+      "rootBoneName": "icon_b2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -0.528756840356179,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_c2": {
+      "rootBoneName": "icon_c2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -1.2229957356656378,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_e2": {
+      "rootBoneName": "icon_e2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -1.4682401321534817,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_d2": {
+      "rootBoneName": "icon_d2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 1.8625465974760684,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_a2": {
+      "rootBoneName": "icon_a2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -4.97136219052092,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "点_b": {
+      "rootBoneName": "点_b",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.05,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -4.959740643353702,
+          "scaleXCenter": 0
+        }
+      }
+    }
+  },
+  "extraSlot": {
+    "light_a2": {
+      "slotName": "light_a2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 2,
+          "delay": 0,
+          "min": 0.3,
+          "max": 0.4
+        }
+      }
+    },
+    "light_a": {
+      "slotName": "light_a",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 1,
+          "delay": 0.25,
+          "max": 0.2
+        }
+      }
+    },
+    "light_a3": {
+      "slotName": "light_a3",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 1.5,
+          "delay": 0.5,
+          "max": 0.2
+        }
+      }
+    }
+  },
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

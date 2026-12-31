@@ -1,0 +1,17 @@
+p9_cao_a.png
+size:755,508
+filter:Linear,Linear
+灌木
+bounds:0,7,755,501
+offsets:0,0,775,501
+薄荷_a
+bounds:131,2,98,37
+offsets:10,10,118,57
+薄荷_b
+bounds:0,0,132,220
+offsets:10,7,148,229
+rotate:180
+薄荷_c
+bounds:627,9,121,182
+offsets:4,6,130,192
+rotate:180

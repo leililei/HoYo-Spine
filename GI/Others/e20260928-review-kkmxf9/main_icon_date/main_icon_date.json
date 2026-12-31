@@ -1,0 +1,1124 @@
+{
+  "skeleton": {
+    "hash": "G/JzuiqEfB0",
+    "spine": "4.2.43",
+    "x": -103.9,
+    "y": -102.12,
+    "width": 207.8,
+    "height": 204.25
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.9576,
+      "scaleY": 0.95
+    },
+    {
+      "name": "wiggle",
+      "parent": "root"
+    },
+    {
+      "name": "click",
+      "parent": "wiggle"
+    },
+    {
+      "name": "bg_b",
+      "parent": "click",
+      "x": 73.23,
+      "y": 53.73
+    },
+    {
+      "name": "bg_c",
+      "parent": "click",
+      "x": 78.29,
+      "y": 82.14
+    },
+    {
+      "name": "bg_d",
+      "parent": "click",
+      "x": -79.95,
+      "y": -34.24
+    },
+    {
+      "name": "light_a",
+      "parent": "click",
+      "x": -17.71,
+      "y": 62.07
+    },
+    {
+      "name": "light_b",
+      "parent": "click",
+      "x": -44.12,
+      "y": 46.95
+    },
+    {
+      "name": "男主",
+      "parent": "click",
+      "length": 69.97,
+      "rotation": 99.84,
+      "x": -6.41,
+      "y": -54.38
+    },
+    {
+      "name": "派蒙",
+      "parent": "click",
+      "length": 20.97,
+      "rotation": -106.57,
+      "x": 34.62,
+      "y": 10.9
+    }
+  ],
+  "slots": [
+    {
+      "name": "bg_d",
+      "bone": "bg_d",
+      "dark": "000000",
+      "attachment": "bg_d"
+    },
+    {
+      "name": "bg_c",
+      "bone": "bg_c",
+      "dark": "000000",
+      "attachment": "bg_c"
+    },
+    {
+      "name": "bg_b",
+      "bone": "bg_b",
+      "dark": "000000",
+      "attachment": "bg_b"
+    },
+    {
+      "name": "bg_a",
+      "bone": "click",
+      "dark": "000000",
+      "attachment": "bg_a"
+    },
+    {
+      "name": "派蒙",
+      "bone": "派蒙",
+      "dark": "000000",
+      "attachment": "派蒙"
+    },
+    {
+      "name": "女主",
+      "bone": "男主",
+      "dark": "000000",
+      "attachment": "女主"
+    },
+    {
+      "name": "light_b",
+      "bone": "light_b",
+      "dark": "000000",
+      "attachment": "light_b"
+    },
+    {
+      "name": "light_a",
+      "bone": "light_a",
+      "dark": "000000",
+      "attachment": "light_a"
+    },
+    {
+      "name": "top",
+      "bone": "click",
+      "dark": "000000",
+      "attachment": "top"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "bg_a": {
+          "bg_a": {
+            "width": 217,
+            "height": 215
+          }
+        },
+        "bg_b": {
+          "bg_b": {
+            "x": -0.23,
+            "y": -0.73,
+            "width": 57,
+            "height": 57
+          }
+        },
+        "bg_c": {
+          "bg_c": {
+            "x": 0.71,
+            "y": -0.14,
+            "width": 39,
+            "height": 39
+          }
+        },
+        "bg_d": {
+          "bg_d": {
+            "x": 0.45,
+            "y": -0.26,
+            "width": 54,
+            "height": 54
+          }
+        },
+        "light_a": {
+          "light_a": {
+            "x": 0.71,
+            "y": -0.07,
+            "width": 53,
+            "height": 47
+          }
+        },
+        "light_b": {
+          "light_b": {
+            "x": 0.12,
+            "y": 0.55,
+            "width": 39,
+            "height": 38
+          }
+        },
+        "top": {
+          "top": {
+            "x": 0.5,
+            "y": -0.5,
+            "width": 204,
+            "height": 204
+          }
+        },
+        "派蒙": {
+          "派蒙": {
+            "x": -14.14,
+            "y": -0.16,
+            "rotation": 106.57,
+            "width": 82,
+            "height": 116
+          }
+        }
+      }
+    },
+    {
+      "name": "kong",
+      "attachments": {
+        "女主": {
+          "女主": {
+            "name": "男主",
+            "x": 56.87,
+            "y": 0.88,
+            "rotation": -99.84,
+            "width": 159,
+            "height": 142
+          }
+        }
+      }
+    },
+    {
+      "name": "ying",
+      "attachments": {
+        "女主": {
+          "女主": {
+            "x": 50.14,
+            "y": 3.06,
+            "rotation": -99.84,
+            "width": 157,
+            "height": 134
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "click": {
+      "slots": {
+        "bg_a": {
+          "rgb2": [
+            {
+              "light": "ffffff",
+              "dark": "000000",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "light": "ffffff",
+              "dark": "000000"
+            },
+            {
+              "time": 0.9333,
+              "light": "ffffff",
+              "dark": "dfdfdf"
+            }
+          ],
+          "alpha": [
+            {
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "value": 1
+            },
+            {
+              "time": 1.0333,
+              "value": 0
+            }
+          ]
+        },
+        "bg_b": {
+          "rgb2": [
+            {
+              "light": "ffffff",
+              "dark": "000000",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "light": "ffffff",
+              "dark": "000000"
+            },
+            {
+              "time": 0.9333,
+              "light": "ffffff",
+              "dark": "dfdfdf"
+            }
+          ],
+          "alpha": [
+            {
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "value": 1
+            },
+            {
+              "time": 1.0333,
+              "value": 0
+            }
+          ]
+        },
+        "bg_c": {
+          "rgb2": [
+            {
+              "light": "ffffff",
+              "dark": "000000",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "light": "ffffff",
+              "dark": "000000"
+            },
+            {
+              "time": 0.9333,
+              "light": "ffffff",
+              "dark": "dfdfdf"
+            }
+          ],
+          "alpha": [
+            {
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "value": 1
+            },
+            {
+              "time": 1.0333,
+              "value": 0
+            }
+          ]
+        },
+        "bg_d": {
+          "rgb2": [
+            {
+              "light": "ffffff",
+              "dark": "000000",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "light": "ffffff",
+              "dark": "000000"
+            },
+            {
+              "time": 0.9333,
+              "light": "ffffff",
+              "dark": "dfdfdf"
+            }
+          ],
+          "alpha": [
+            {
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "value": 1
+            },
+            {
+              "time": 1.0333,
+              "value": 0
+            }
+          ]
+        },
+        "light_a": {
+          "rgb2": [
+            {
+              "light": "ffffff",
+              "dark": "000000",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "light": "ffffff",
+              "dark": "000000"
+            },
+            {
+              "time": 0.9333,
+              "light": "ffffff",
+              "dark": "dfdfdf"
+            }
+          ],
+          "alpha": [
+            {
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "value": 1
+            },
+            {
+              "time": 1.0333,
+              "value": 0
+            }
+          ]
+        },
+        "light_b": {
+          "rgb2": [
+            {
+              "light": "ffffff",
+              "dark": "000000",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "light": "ffffff",
+              "dark": "000000"
+            },
+            {
+              "time": 0.9333,
+              "light": "ffffff",
+              "dark": "dfdfdf"
+            }
+          ],
+          "alpha": [
+            {
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "value": 1
+            },
+            {
+              "time": 1.0333,
+              "value": 0
+            }
+          ]
+        },
+        "top": {
+          "rgb2": [
+            {
+              "light": "ffffff",
+              "dark": "000000",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "light": "ffffff",
+              "dark": "000000"
+            },
+            {
+              "time": 0.9333,
+              "light": "ffffff",
+              "dark": "dfdfdf"
+            }
+          ],
+          "alpha": [
+            {
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "value": 1
+            },
+            {
+              "time": 1.0333,
+              "value": 0
+            }
+          ]
+        },
+        "女主": {
+          "rgb2": [
+            {
+              "light": "ffffff",
+              "dark": "000000",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "light": "ffffff",
+              "dark": "000000"
+            },
+            {
+              "time": 0.9333,
+              "light": "ffffff",
+              "dark": "dfdfdf"
+            }
+          ],
+          "alpha": [
+            {
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "value": 1
+            },
+            {
+              "time": 1.0333,
+              "value": 0
+            }
+          ]
+        },
+        "派蒙": {
+          "rgb2": [
+            {
+              "light": "ffffff",
+              "dark": "000000",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "light": "ffffff",
+              "dark": "000000"
+            },
+            {
+              "time": 0.9333,
+              "light": "ffffff",
+              "dark": "dfdfdf"
+            }
+          ],
+          "alpha": [
+            {
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "value": 1
+            },
+            {
+              "time": 1.0333,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "click": {
+          "translate": [
+            {
+              "curve": [
+                0.044,
+                -2.99,
+                0.089,
+                -8.97,
+                0.044,
+                0,
+                0.089,
+                0
+              ]
+            },
+            {
+              "time": 0.1333,
+              "x": -8.97,
+              "curve": [
+                0.167,
+                -8.97,
+                0.2,
+                8.07,
+                0.167,
+                0,
+                0.2,
+                0
+              ]
+            },
+            {
+              "time": 0.2333,
+              "x": 8.07,
+              "curve": [
+                0.267,
+                8.07,
+                0.3,
+                -8.97,
+                0.267,
+                0,
+                0.3,
+                0
+              ]
+            },
+            {
+              "time": 0.3333,
+              "x": -8.97,
+              "curve": [
+                0.367,
+                -8.97,
+                0.4,
+                8.07,
+                0.367,
+                0,
+                0.4,
+                0
+              ]
+            },
+            {
+              "time": 0.4333,
+              "x": 8.07,
+              "curve": [
+                0.461,
+                8.07,
+                0.472,
+                -8.97,
+                0.461,
+                0,
+                0.472,
+                0
+              ]
+            },
+            {
+              "time": 0.5,
+              "x": -8.97,
+              "curve": [
+                0.53,
+                -8.97,
+                0.537,
+                8.07,
+                0.53,
+                0,
+                0.537,
+                0
+              ]
+            },
+            {
+              "time": 0.5667,
+              "x": 8.07,
+              "curve": [
+                0.583,
+                8.07,
+                0.583,
+                -8.97,
+                0.583,
+                0,
+                0.583,
+                0
+              ]
+            },
+            {
+              "time": 0.6,
+              "x": -8.97,
+              "curve": [
+                0.611,
+                -8.97,
+                0.622,
+                6.18,
+                0.611,
+                0,
+                0.622,
+                0
+              ]
+            },
+            {
+              "time": 0.6333,
+              "x": 8.07,
+              "curve": [
+                0.644,
+                9.96,
+                0.65,
+                -8.97,
+                0.644,
+                0,
+                0.65,
+                0
+              ]
+            },
+            {
+              "time": 0.6667,
+              "x": -8.97,
+              "curve": [
+                0.678,
+                -8.97,
+                0.689,
+                6.18,
+                0.678,
+                0,
+                0.689,
+                0
+              ]
+            },
+            {
+              "time": 0.7,
+              "x": 8.07,
+              "curve": [
+                0.711,
+                9.96,
+                0.717,
+                -8.97,
+                0.711,
+                0,
+                0.717,
+                0
+              ]
+            },
+            {
+              "time": 0.7333,
+              "x": -8.97,
+              "curve": [
+                0.744,
+                -8.97,
+                0.756,
+                6.18,
+                0.744,
+                0,
+                0.756,
+                0
+              ]
+            },
+            {
+              "time": 0.7667,
+              "x": 8.07,
+              "curve": [
+                0.778,
+                9.96,
+                0.783,
+                -8.97,
+                0.778,
+                0,
+                0.783,
+                0
+              ]
+            },
+            {
+              "time": 0.8,
+              "x": -8.97,
+              "curve": [
+                0.811,
+                -8.97,
+                0.822,
+                6.18,
+                0.811,
+                0,
+                0.822,
+                0
+              ]
+            },
+            {
+              "time": 0.8333,
+              "x": 8.07
+            }
+          ],
+          "scale": [
+            {
+              "curve": [
+                0.278,
+                1,
+                0.556,
+                0.896,
+                0.278,
+                1,
+                0.556,
+                0.896
+              ]
+            },
+            {
+              "time": 0.8333,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.9,
+                0.896,
+                0.967,
+                1.071,
+                0.9,
+                0.896,
+                0.967,
+                1.071
+              ]
+            },
+            {
+              "time": 1.0333,
+              "x": 1.42,
+              "y": 1.42
+            }
+          ]
+        }
+      }
+    },
+    "loop": {}
+  },
+  "extra": {
+    "wiggle": {
+      "rootBoneName": "wiggle",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveYFreq": 1.5,
+          "moveYAmp": 4,
+          "moveYOctaves": 0,
+          "moveYDelay": 4.542749586450576,
+          "moveYCenter": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveYFreq": 1.5,
+          "moveYAmp": 4,
+          "moveYOctaves": 0,
+          "moveYDelay": 0,
+          "moveYCenter": 0
+        }
+      }
+    },
+    "light_a": {
+      "rootBoneName": "light_a",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 4,
+          "moveXOctaves": 0,
+          "moveXDelay": 5.070690842857217,
+          "moveXCenter": 0,
+          "moveXSeed": 750.7365373015236
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 4,
+          "moveXOctaves": 0,
+          "moveXDelay": -1.9433882986847923,
+          "moveXCenter": 0,
+          "moveXSeed": 799.0222923741617
+        }
+      }
+    },
+    "light_b": {
+      "rootBoneName": "light_b",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 4,
+          "moveXOctaves": 0,
+          "moveXDelay": -1.3308985159914961,
+          "moveXCenter": 0,
+          "moveXSeed": 749.689386614835
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 4,
+          "moveXOctaves": 0,
+          "moveXDelay": -0.4188831140823081,
+          "moveXCenter": 0,
+          "moveXSeed": 748.8263197698019
+        }
+      }
+    },
+    "男主": {
+      "rootBoneName": "男主",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": -3.590964165167331,
+          "moveXCenter": 0,
+          "moveXSeed": 746.8949054056624,
+          "rotateFreq": 2,
+          "rotateAmp": 3,
+          "rotateOctaves": 0,
+          "rotateDelay": -0.269632592295714
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": 4.96907226922199,
+          "moveXCenter": 0,
+          "moveXSeed": 753.8114426627498,
+          "rotateFreq": 2,
+          "rotateAmp": 3,
+          "rotateOctaves": 0,
+          "rotateDelay": 0.03748012553622959
+        }
+      }
+    },
+    "派蒙": {
+      "rootBoneName": "派蒙",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 1,
+          "moveXOctaves": 0,
+          "moveXDelay": -1.0957437436928967,
+          "moveXCenter": 0,
+          "moveYFreq": 2,
+          "moveYAmp": 4,
+          "moveYOctaves": 0,
+          "moveYDelay": -1.5180510295542933,
+          "moveYCenter": 0,
+          "rotateFreq": 2,
+          "rotateAmp": 3,
+          "rotateOctaves": 0,
+          "rotateDelay": 0.13408595494638909
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 1,
+          "moveXOctaves": 0,
+          "moveXDelay": -4.241001172355966,
+          "moveXCenter": 0,
+          "moveYFreq": 2,
+          "moveYAmp": 4,
+          "moveYOctaves": 0,
+          "moveYDelay": -3.0906682573065525,
+          "moveYCenter": 0,
+          "rotateFreq": 2,
+          "rotateAmp": 3,
+          "rotateOctaves": 0,
+          "rotateDelay": 2.2892287612994
+        }
+      }
+    },
+    "bg_b": {
+      "rootBoneName": "bg_b",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 4,
+          "moveXOctaves": 0,
+          "moveXDelay": -2.677529705199516,
+          "moveXCenter": 0,
+          "moveXSeed": 746.6304246393325,
+          "scaleXFreq": 1.5,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -5.034463865336991,
+          "scaleXCenter": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 4,
+          "moveXOctaves": 0,
+          "moveXDelay": 2.982672580837811,
+          "moveXCenter": 0,
+          "moveXSeed": 615.1632273172464,
+          "scaleXFreq": 1.5,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -0.07518227889250197,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "bg_d": {
+      "rootBoneName": "bg_d",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 4,
+          "moveXOctaves": 0,
+          "moveXDelay": -4.725797138149293,
+          "moveXCenter": 0,
+          "moveXSeed": 748.4537664230132,
+          "scaleXFreq": 1.5,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 3.0370607409562496,
+          "scaleXCenter": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 4,
+          "moveXOctaves": 0,
+          "moveXDelay": 3.562137439345854,
+          "moveXCenter": 0,
+          "moveXSeed": 798.8056247066593,
+          "scaleXFreq": 1.5,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 2.638579525983542,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "bg_c": {
+      "rootBoneName": "bg_c",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": -1.0898568969741227,
+          "moveXCenter": 0,
+          "moveYFreq": 2,
+          "moveYAmp": 6,
+          "moveYOctaves": 0,
+          "moveYDelay": -3.1602998120523336,
+          "moveYCenter": 0,
+          "scaleXFreq": 1.5,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -4.378472770754271,
+          "scaleXCenter": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": 4.199112657124086,
+          "moveXCenter": 0,
+          "moveYFreq": 2,
+          "moveYAmp": 6,
+          "moveYOctaves": 0,
+          "moveYDelay": -0.25343682074504353,
+          "moveYCenter": 0,
+          "scaleXFreq": 1.5,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -0.43547869158607116,
+          "scaleXCenter": 0
+        }
+      }
+    }
+  },
+  "extraSlot": {},
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

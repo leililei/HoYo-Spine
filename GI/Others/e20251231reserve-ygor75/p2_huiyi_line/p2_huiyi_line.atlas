@@ -1,0 +1,17 @@
+p2_huiyi_line.png
+	size: 512, 256
+	filter: MipMapLinearLinear, MipMapLinearLinear
+进度条线1
+	bounds: 0, 104, 9, 30
+	offsets: 1, 1, 11, 32
+进度条线2
+	bounds: 113, 40, 36, 71
+进度条线3
+	bounds: 0, 0, 416, 134
+进度条线4
+	bounds: 365, 37, 147, 65
+进度条线5
+	bounds: 145, 4, 274, 117
+	rotate: 180
+进度条线6
+	bounds: 187, 72, 102, 47

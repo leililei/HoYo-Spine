@@ -1,0 +1,37 @@
+02qingxin.png
+	size: 378, 349
+	filter: Linear, Linear
+	scale: 0.35
+a
+	bounds: 2, 89, 314, 258
+	offsets: 1, 1, 316, 261
+hua_A
+	bounds: 318, 155, 54, 54
+hua_B
+	bounds: 318, 84, 54, 71
+hua_C
+	bounds: 322, 211, 33, 57
+	offsets: 1, 1, 36, 60
+hua_D
+	bounds: 318, 271, 48, 44
+x_A
+	bounds: 318, 312, 27, 35
+	offsets: 1, 1, 29, 37
+x_B
+	bounds: 347, 317, 20, 25
+	offsets: 1, 1, 22, 27
+x_C
+	bounds: 341, 16, 21, 31
+	offsets: 1, 2, 23, 34
+x_D
+	bounds: 288, 22, 51, 65
+	offsets: 1, 1, 54, 68
+x_E
+	bounds: 341, 49, 24, 34
+	offsets: 1, 1, 26, 36
+x_F
+	bounds: 357, 211, 19, 23
+	offsets: 1, 1, 21, 25
+装饰
+	bounds: 2, 2, 284, 85
+	offsets: 1, 1, 286, 87

@@ -1,0 +1,14 @@
+loading_zhuangshi.png
+	size: 512, 128
+	filter: MipMapLinearLinear, MipMapLinearLinear
+stara
+	bounds: 16, 74, 12, 11
+	offsets: 1, 2, 14, 14
+starb
+	bounds: 0, 68, 16, 17
+	offsets: 1, 1, 18, 19
+点
+	bounds: 393, 6, 96, 79
+	offsets: 14, 1, 128, 95
+线
+	bounds: 0, 0, 393, 85

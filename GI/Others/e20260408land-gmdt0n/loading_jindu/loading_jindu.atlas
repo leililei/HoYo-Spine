@@ -1,0 +1,14 @@
+loading_jindu.png
+	size: 2048, 128
+	filter: Linear, Linear
+地标
+	bounds: 957, 29, 64, 82
+	offsets: 1, 0, 65, 82
+	rotate: 90
+白底
+	bounds: 5, 40, 808, 53
+	offsets: 0, 2, 811, 58
+蓝条
+	bounds: 5, 5, 768, 25
+虚线
+	bounds: 823, 22, 124, 71

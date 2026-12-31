@@ -1,0 +1,202 @@
+{
+  "skeleton": {
+    "hash": "Pkpif9YFC+4",
+    "spine": "4.2.43",
+    "x": -108.25,
+    "y": -106.49,
+    "width": 216.51,
+    "height": 212.99,
+    "images": "./02_louge.psb/tex/",
+    "audio": "./audio"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.352,
+      "scaleY": 0.352
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": 14.37,
+      "y": 1.87
+    },
+    {
+      "name": "bone2",
+      "parent": "root",
+      "x": 14.37,
+      "y": 1.87
+    }
+  ],
+  "slots": [
+    {
+      "name": "图层 121",
+      "bone": "bone2",
+      "attachment": "y_C"
+    },
+    {
+      "name": "图层 122",
+      "bone": "bone",
+      "attachment": "y_B"
+    },
+    {
+      "name": "图层 12",
+      "bone": "root",
+      "attachment": "y_A"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "图层 12": {
+          "y_A": {
+            "x": 17.5,
+            "y": 4,
+            "scaleX": 1.0166,
+            "scaleY": 1.0166,
+            "width": 268,
+            "height": 319
+          }
+        },
+        "图层 121": {
+          "y_C": {
+            "x": -14.37,
+            "y": -1.87,
+            "width": 615,
+            "height": 605
+          }
+        },
+        "图层 122": {
+          "y_B": {
+            "x": 1.13,
+            "y": -15.37,
+            "width": 342,
+            "height": 354
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "a": {
+      "slots": {
+        "图层 121": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "图层 122": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "scale": [
+            {
+              "x": 0.375,
+              "y": 0.375
+            }
+          ]
+        },
+        "bone": {
+          "scale": [
+            {
+              "x": 0.659,
+              "y": 0.659
+            }
+          ]
+        }
+      }
+    },
+    "b": {
+      "slots": {
+        "图层 121": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "图层 122": {
+          "rgba": [
+            {
+              "color": "ffffffc9"
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2,
+              "color": "ffffffc9"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "scale": [
+            {
+              "x": 0.375,
+              "y": 0.375
+            },
+            {
+              "time": 1.9,
+              "x": 1.109,
+              "y": 1.109,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "x": 0.375,
+              "y": 0.375
+            }
+          ]
+        },
+        "bone": {
+          "scale": [
+            {
+              "x": 1.338,
+              "y": 1.338
+            },
+            {
+              "time": 0.9,
+              "x": 1.95,
+              "y": 1.95,
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "x": 0.659,
+              "y": 0.659
+            },
+            {
+              "time": 2,
+              "x": 1.338,
+              "y": 1.338
+            }
+          ]
+        }
+      }
+    }
+  }
+}

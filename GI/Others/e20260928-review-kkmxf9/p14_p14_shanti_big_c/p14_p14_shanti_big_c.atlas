@@ -1,0 +1,88 @@
+p14_p14_shanti_big_c.png
+	size: 660, 1310
+	filter: Linear, Linear
+	scale: 0.35
+p14_p14_shanti_big_c
+	bounds: 2, 281, 656, 1027
+	offsets: 3, 34, 662, 1066
+云_A
+	bounds: 288, 22, 56, 30
+	offsets: 4, 4, 64, 38
+云_B
+	bounds: 2, 60, 154, 54
+	offsets: 3, 4, 162, 63
+云_C
+	bounds: 252, 54, 315, 87
+	offsets: 7, 3, 342, 102
+光效
+	bounds: 492, 143, 154, 96
+	offsets: 4, 9, 162, 114
+建筑
+	bounds: 2, 116, 248, 163
+	offsets: 3, 3, 254, 170
+特效前_A
+	bounds: 2, 2, 143, 56
+	offsets: 3, 4, 149, 63
+特效前_B
+	bounds: 158, 18, 69, 96
+	offsets: 3, 3, 75, 103
+特效前_C
+	bounds: 252, 143, 238, 136
+	offsets: 7, 6, 258, 147
+特效后_圆
+	bounds: 569, 72, 80, 69
+	offsets: 6, 3, 89, 75
+石_A
+	bounds: 273, 12, 7, 6
+	offsets: 3, 3, 16, 12
+石_B
+	bounds: 219, 2, 6, 5
+	offsets: 3, 3, 12, 12
+石_C
+	bounds: 147, 4, 22, 12
+	offsets: 3, 3, 28, 18
+石_D
+	bounds: 248, 4, 14, 16
+	offsets: 3, 3, 20, 22
+石_E
+	bounds: 264, 12, 6, 8
+	offsets: 3, 3, 12, 14
+石_F
+	bounds: 171, 3, 10, 13
+	offsets: 3, 3, 16, 19
+石_G
+	bounds: 229, 22, 57, 30
+	offsets: 3, 3, 63, 36
+石_H
+	bounds: 229, 4, 17, 16
+	offsets: 3, 3, 23, 22
+石_I
+	bounds: 273, 5, 5, 5
+	offsets: 3, 3, 11, 11
+石_J
+	bounds: 264, 4, 7, 6
+	offsets: 3, 3, 13, 12
+石_K
+	bounds: 280, 6, 5, 4
+	offsets: 4, 3, 12, 10
+石_L
+	bounds: 287, 12, 4, 4
+	offsets: 3, 3, 10, 10
+石_M
+	bounds: 183, 2, 3, 3
+	offsets: 5, 4, 11, 10
+石_N
+	bounds: 211, 2, 6, 5
+	offsets: 3, 3, 12, 11
+石_O
+	bounds: 211, 9, 8, 7
+	offsets: 3, 3, 15, 13
+石_P
+	bounds: 197, 7, 12, 9
+	offsets: 3, 3, 18, 15
+石_Q
+	bounds: 183, 7, 12, 9
+	offsets: 3, 3, 18, 15
+石头
+	bounds: 346, 25, 28, 27
+	offsets: 3, 3, 34, 33

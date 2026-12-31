@@ -1,0 +1,14 @@
+sy_地标_4.png
+	size: 1024, 256
+	filter: Linear, Linear
+off
+	bounds: 539, 0, 202, 251
+on
+	bounds: 279, 55, 196, 260
+	rotate: 90
+shadow
+	bounds: 741, 116, 264, 135
+	offsets: 4, 2, 271, 139
+白边
+	bounds: 0, 31, 220, 279
+	rotate: 90

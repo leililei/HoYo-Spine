@@ -1,0 +1,17 @@
+p9_shuicao_a.png
+size:459,148
+filter:Linear,Linear
+草_a
+bounds:406,2,93,53
+offsets:7,5,106,65
+rotate:270
+草_b
+bounds:185,0,120,131
+offsets:5,7,131,143
+rotate:90
+草_c
+bounds:318,13,101,130
+offsets:9,6,116,142
+草_d
+bounds:0,2,213,146
+offsets:3,5,217,154

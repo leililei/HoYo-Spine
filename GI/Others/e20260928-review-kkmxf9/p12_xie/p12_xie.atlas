@@ -1,0 +1,45 @@
+p12_xie.png
+size:377,170
+filter:Linear,Linear
+scale:0.35
+XIE_EYE_右眼
+bounds:66,27,26,40
+offsets:9,9,44,58
+XIE_EYE_左眼
+bounds:1,74,31,35
+offsets:9,9,50,53
+XIE_EYE_眼珠
+bounds:56,1,45,29
+offsets:9,9,62,47
+XIE_EYE_笑眼
+bounds:107,2,44,29
+offsets:10,9,63,47
+XIE_EYE_高亮
+bounds:1,134,12,8
+offsets:2,2,17,12
+XIE_乐符
+bounds:101,2,228,86
+offsets:7,8,242,102
+rotate:180
+XIE_前爪 1
+bounds:318,15,71,58
+offsets:9,9,89,76
+rotate:90
+XIE_图层 165
+bounds:1,17,63,52
+XIE_图层 187
+bounds:1,142,35,27
+offsets:9,9,53,45
+XIE_图层 188
+bounds:245,1,44,46
+offsets:9,9,63,64
+rotate:270
+XIE_壳
+bounds:1,62,148,107
+offsets:8,7,165,121
+XIE_点点装饰
+bounds:149,62,107,85
+rotate:90
+XIE_身
+bounds:236,68,129,101
+offsets:8,7,145,116

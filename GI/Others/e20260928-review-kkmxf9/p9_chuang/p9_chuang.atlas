@@ -1,0 +1,27 @@
+p9_chuang.png
+size:1917,493
+filter:Linear,Linear
+组 7
+bounds:0,23,1125,470
+offsets:10,10,1145,490
+草_a
+bounds:1613,34,210,188
+offsets:3,5,214,193
+rotate:180
+草_b
+bounds:1776,0,180,135
+offsets:2,4,184,140
+rotate:270
+草_c
+bounds:1421,105,387,359
+offsets:0,5,387,366
+rotate:90
+草_d
+bounds:1129,46,447,390
+rotate:90
+草_e
+bounds:1228,6,155,189
+offsets:3,8,158,197
+rotate:270
+草_f
+bounds:1783,196,134,297

@@ -1,0 +1,16 @@
+luopan.png
+	size: 512, 1024
+	filter: Linear, Linear
+圆珠
+	bounds: 391, 600, 35, 35
+	offsets: 1, 1, 37, 37
+指针
+	bounds: 0, 0, 136, 207
+	offsets: 2, 1, 139, 209
+	rotate: 90
+罗盘
+	bounds: 0, 136, 391, 499
+	offsets: 1, 1, 393, 501
+黑底
+	bounds: 207, 28, 250, 108
+	offsets: 1, 1, 252, 110

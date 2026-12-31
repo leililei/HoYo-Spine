@@ -1,0 +1,5 @@
+loading_moon_light.png
+	size: 2048, 512
+	filter: MipMapLinearLinear, MipMapLinearLinear
+loading_moon_light
+	bounds: 0, 0, 1177, 388

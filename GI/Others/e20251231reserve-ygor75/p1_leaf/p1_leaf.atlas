@@ -1,0 +1,54 @@
+p1_leaf.png
+	size: 512, 128
+	filter: MipMapLinearLinear, MipMapLinearLinear
+	scale: 0.75
+图层 678
+	bounds: 476, 16, 36, 28
+	offsets: 76, 76, 188, 180
+图层 679
+	bounds: 129, 44, 33, 34
+	offsets: 75, 76, 184, 185
+	rotate: 90
+花瓣_1
+	bounds: 278, 0, 131, 77
+	offsets: 74, 76, 279, 227
+花瓣_2
+	bounds: 0, 4, 46, 33
+	offsets: 72, 73, 193, 180
+	rotate: 90
+花瓣_3
+	bounds: 368, 8, 90, 69
+	offsets: 73, 71, 238, 213
+	rotate: 180
+花瓣_4
+	bounds: 150, 19, 33, 23
+	offsets: 73, 74, 182, 171
+花瓣_5
+	bounds: 245, 39, 89, 38
+	offsets: 80, 71, 237, 182
+花瓣_6
+	bounds: 0, 16, 176, 61
+	offsets: 72, 73, 320, 209
+花瓣_7
+	bounds: 440, 10, 67, 50
+	offsets: 73, 73, 215, 202
+	rotate: 270
+花瓣_8
+	bounds: 79, 40, 56, 37
+	offsets: 70, 74, 200, 188
+花瓣_9
+	bounds: 156, 0, 128, 77
+	offsets: 73, 77, 275, 227
+	rotate: 180
+花瓣特效_10
+	bounds: 232, 58, 25, 19
+	offsets: 74, 76, 173, 170
+花瓣特效_12
+	bounds: 346, 61, 17, 16
+	offsets: 75, 76, 166, 166
+花瓣特效_13
+	bounds: 264, 20, 29, 24
+	offsets: 76, 75, 180, 174
+花瓣特效_7
+	bounds: 163, 10, 28, 20
+	offsets: 76, 75, 177, 170

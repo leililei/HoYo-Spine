@@ -1,0 +1,14 @@
+p13_ye.png
+size:1127,378
+filter:Linear,Linear
+scale:0.35
+a_a
+bounds:380,111,266,462
+offsets:0,2,266,464
+rotate:90
+a_b
+bounds:844,47,330,282
+offsets:5,0,335,287
+rotate:90
+a_c
+bounds:1,1,377,376

@@ -1,0 +1,17 @@
+loading_book_icon.png
+size:210,169
+filter:Linear,Linear
+scale:0.55
+loading_A
+bounds:44,1,48,54
+offsets:5,5,58,64
+loading_B
+bounds:0,132,32,37
+offsets:5,5,42,47
+loading_C
+bounds:117,0,169,93
+offsets:2,3,172,97
+rotate:270
+loading_D
+bounds:0,37,191,132
+offsets:0,0,192,132

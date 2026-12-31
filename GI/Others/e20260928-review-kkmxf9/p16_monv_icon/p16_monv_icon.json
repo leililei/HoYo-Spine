@@ -1,0 +1,420 @@
+{
+  "skeleton": {
+    "hash": "0yWVesAAdBU",
+    "spine": "4.2.43",
+    "x": -265.5,
+    "y": -216.5,
+    "width": 531,
+    "height": 433
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "星_a",
+      "parent": "root",
+      "x": 163.4,
+      "y": 178.8
+    },
+    {
+      "name": "星_b",
+      "parent": "root",
+      "x": 242.02,
+      "y": 123.68
+    },
+    {
+      "name": "星_d",
+      "parent": "root",
+      "x": 235.25,
+      "y": 0.77
+    },
+    {
+      "name": "星_c",
+      "parent": "root",
+      "x": 161.59,
+      "y": 9.81
+    },
+    {
+      "name": "星_e",
+      "parent": "root",
+      "x": 53.15,
+      "y": 132.26
+    },
+    {
+      "name": "星_f",
+      "parent": "root",
+      "x": -210.74,
+      "y": 30.6
+    },
+    {
+      "name": "星_g",
+      "parent": "root",
+      "x": -136.72,
+      "y": -167.28
+    },
+    {
+      "name": "星_h",
+      "parent": "root",
+      "x": -206.08,
+      "y": -131.46
+    },
+    {
+      "name": "星_i",
+      "parent": "root",
+      "x": -243.85,
+      "y": -190.72
+    }
+  ],
+  "slots": [
+    {
+      "name": "星_i",
+      "bone": "星_i",
+      "attachment": "星_i"
+    },
+    {
+      "name": "星_h",
+      "bone": "星_h",
+      "attachment": "星_h"
+    },
+    {
+      "name": "星_g",
+      "bone": "星_g",
+      "attachment": "星_g"
+    },
+    {
+      "name": "星_f",
+      "bone": "星_f",
+      "attachment": "星_f"
+    },
+    {
+      "name": "星_e",
+      "bone": "星_e",
+      "attachment": "星_e"
+    },
+    {
+      "name": "星_d",
+      "bone": "星_d",
+      "attachment": "星_d"
+    },
+    {
+      "name": "星_c",
+      "bone": "星_c",
+      "attachment": "星_c"
+    },
+    {
+      "name": "星_b",
+      "bone": "星_b",
+      "attachment": "星_b"
+    },
+    {
+      "name": "星_a",
+      "bone": "星_a",
+      "attachment": "星_a"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "星_a": {
+          "星_a": {
+            "x": 0.1,
+            "y": -3.3,
+            "width": 74,
+            "height": 82
+          }
+        },
+        "星_b": {
+          "星_b": {
+            "x": -0.52,
+            "y": -0.68,
+            "width": 48,
+            "height": 55
+          }
+        },
+        "星_c": {
+          "星_c": {
+            "x": -0.59,
+            "y": -2.31,
+            "width": 49,
+            "height": 58
+          }
+        },
+        "星_d": {
+          "星_d": {
+            "x": -0.75,
+            "y": -1.77,
+            "width": 42,
+            "height": 47
+          }
+        },
+        "星_e": {
+          "星_e": {
+            "x": -0.15,
+            "y": -1.26,
+            "width": 43,
+            "height": 47
+          }
+        },
+        "星_f": {
+          "星_f": {
+            "x": 0.24,
+            "y": -0.6,
+            "width": 66,
+            "height": 75
+          }
+        },
+        "星_g": {
+          "星_g": {
+            "x": -0.28,
+            "y": -0.72,
+            "width": 45,
+            "height": 51
+          }
+        },
+        "星_h": {
+          "星_h": {
+            "x": 0.58,
+            "y": 0.46,
+            "width": 62,
+            "height": 67
+          }
+        },
+        "星_i": {
+          "星_i": {
+            "x": -0.65,
+            "y": -2.78,
+            "width": 42,
+            "height": 46
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {}
+  },
+  "extra": {
+    "星_a": {
+      "rootBoneName": "星_a",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 0,
+          "moveXCenter": 0,
+          "moveXSeed": 9958,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "星_b": {
+      "rootBoneName": "星_b",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 0.7689989493394727,
+          "moveXCenter": 0,
+          "moveXSeed": 9954.418181755076,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -0.8855344623002418,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "星_d": {
+      "rootBoneName": "星_d",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": -6.224358797247744,
+          "moveXCenter": 0,
+          "moveXSeed": 9959.74877350528,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0.9088505844327274,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "星_c": {
+      "rootBoneName": "星_c",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 0.6628186021780813,
+          "moveXCenter": 0,
+          "moveXSeed": 9956.887030452486,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 3.0372097267861844,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "星_e": {
+      "rootBoneName": "星_e",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": -2.2493756650287793,
+          "moveXCenter": 0,
+          "moveXSeed": 9956.679527823337,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 5.716145825495274,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "星_f": {
+      "rootBoneName": "星_f",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 1.4008571834137744,
+          "moveXCenter": 0,
+          "moveXSeed": 9956.973972404314,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -3.5994572209893745,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "星_h": {
+      "rootBoneName": "星_h",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": -3.6950408440314875,
+          "moveXCenter": 0,
+          "moveXSeed": 9963.99027570616,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 1.910311024875049,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "星_g": {
+      "rootBoneName": "星_g",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 5.897676516712694,
+          "moveXCenter": 0,
+          "moveXSeed": 9960.70177744647,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -5.544026353682606,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "星_i": {
+      "rootBoneName": "星_i",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": -0.7916445090424483,
+          "moveXCenter": 0,
+          "moveXSeed": 9960.702105996124,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0.9259490739569004,
+          "scaleXCenter": 0
+        }
+      }
+    }
+  },
+  "extraSlot": {},
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

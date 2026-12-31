@@ -1,0 +1,64 @@
+p1_moon.png
+	size: 2048, 2048
+	filter: MipMapLinearLinear, MipMapLinearLinear
+月亮2
+	bounds: 0, 0, 1180, 1096
+	offsets: 684, 97, 3333, 1440
+月亮后_8
+	bounds: 0, 1096, 1845, 892
+背景流星_1
+	bounds: 1845, 1599, 258, 165
+	offsets: 97, 98, 453, 360
+	rotate: 90
+背景流星_10
+	bounds: 1845, 1838, 80, 81
+	offsets: 91, 91, 270, 271
+	rotate: 180
+背景流星_11
+	bounds: 1145, 705, 391, 391
+	offsets: 84, 86, 555, 568
+	rotate: 90
+背景流星_12
+	bounds: 1241, 765, 331, 304
+	offsets: 99, 100, 530, 503
+	rotate: 90
+背景流星_14
+	bounds: 1862, 1962, 26, 29
+	offsets: 98, 98, 222, 226
+	rotate: 90
+背景流星_2
+	bounds: 1993, 1951, 30, 37
+	offsets: 99, 99, 227, 232
+背景流星_3
+	bounds: 1845, 1900, 53, 61
+	offsets: 99, 89, 236, 240
+背景流星_4
+	bounds: 1845, 1659, 195, 329
+	offsets: 99, 98, 393, 526
+背景流星_6
+	bounds: 1903, 1891, 103, 97
+	offsets: 85, 90, 284, 275
+背景流星_7
+	bounds: 850, 504, 725, 592
+	offsets: 95, 91, 929, 869
+背景流星_8
+	bounds: 1880, 1946, 42, 42
+	offsets: 98, 95, 239, 234
+背景流星_9
+	bounds: 1845, 1690, 70, 115
+	offsets: 102, 104, 273, 318
+	rotate: 90
+
+p1_moon_2.png
+	size: 2048, 2048
+	filter: MipMapLinearLinear, MipMapLinearLinear
+L_云
+	bounds: 0, 0, 1237, 938
+	offsets: 0, 79, 3530, 1017
+	rotate: 90
+R_云
+	bounds: 1158, 52, 1694, 744
+	offsets: 1773, 212, 3530, 1017
+	rotate: 270
+月亮后_2
+	bounds: 0, 1237, 1462, 509

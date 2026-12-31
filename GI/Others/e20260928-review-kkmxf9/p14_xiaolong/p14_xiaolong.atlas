@@ -1,0 +1,71 @@
+p14_xiaolong.png
+	size: 179, 310
+	filter: Linear, Linear
+	scale: 0.35
+xl_右臂
+	bounds: 148, 149, 28, 32
+	offsets: 34, 34, 97, 100
+xl_嘴
+	bounds: 16, 298, 21, 10
+	offsets: 34, 34, 90, 78
+xl_头角
+	bounds: 94, 91, 96, 65
+	offsets: 33, 34, 162, 133
+	rotate: 90
+xl_尾巴_01
+	bounds: 75, 16, 38, 35
+	offsets: 34, 34, 106, 104
+	rotate: 270
+xl_尾巴_02
+	bounds: 156, 219, 28, 21
+	offsets: 34, 34, 96, 89
+	rotate: 270
+xl_尾巴_03
+	bounds: 2, 3, 22, 26
+	offsets: 34, 34, 90, 94
+	rotate: 180
+xl_左手
+	bounds: 2, 182, 26, 28
+	offsets: 34, 34, 95, 96
+xl_惊叹号
+	bounds: 2, 287, 14, 21
+	offsets: 35, 34, 83, 90
+xl_波点
+	bounds: 2, 181, 156, 127
+	offsets: 25, 32, 198, 181
+xl_盘
+	bounds: 100, 18, 64, 60
+	offsets: 34, 34, 132, 128
+xl_盘_光
+	bounds: 17, 119, 83, 84
+	offsets: 32, 28, 141, 139
+	rotate: 270
+xl_眼
+	bounds: 147, 247, 61, 30
+	offsets: 34, 34, 129, 99
+	rotate: 90
+xl_眼珠a
+	bounds: 111, 2, 53, 26
+	offsets: 34, 34, 121, 94
+xl_耳朵a
+	bounds: 138, 59, 36, 36
+	offsets: 34, 34, 105, 105
+xl_耳朵b
+	bounds: 133, 182, 33, 41
+	offsets: 34, 34, 101, 109
+	rotate: 180
+xl_脚_01
+	bounds: 46, 21, 29, 36
+	offsets: 34, 34, 97, 104
+xl_脚_02
+	bounds: 11, 19, 30, 35
+	offsets: 34, 35, 98, 104
+	rotate: 90
+xl_脸
+	bounds: 2, 48, 73, 49
+	offsets: 34, 34, 141, 117
+	rotate: 90
+xl_身体
+	bounds: 47, 53, 71, 74
+	offsets: 34, 34, 140, 142
+	rotate: 90

@@ -1,0 +1,15 @@
+p6_po.png
+size:825,627
+filter:Linear,Linear
+scale:0.35
+c
+bounds:463,591,64,36
+offsets:3,3,70,42
+light
+bounds:0,259,459,368
+坡
+bounds:0,0,568,255
+offsets:4,3,575,261
+草丛
+bounds:524,201,426,301
+rotate:90

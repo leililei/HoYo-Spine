@@ -1,0 +1,13 @@
+p4_renwu.png
+size:49,418
+filter:Linear,Linear
+scale:0.35
+s_a
+bounds:0,0,22,22
+offsets:3,3,28,28
+s_b
+bounds:40,66,9,352
+offsets:3,3,15,358
+s_c
+bounds:0,26,36,392
+offsets:3,3,42,398

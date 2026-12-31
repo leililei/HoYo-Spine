@@ -1,0 +1,319 @@
+{
+  "skeleton": {
+    "hash": "N65fM78e+n8",
+    "spine": "4.2.43",
+    "x": -161.18,
+    "y": -306.07,
+    "width": 322.35,
+    "height": 586.6
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "图层307",
+      "parent": "root",
+      "x": -4.19,
+      "y": -221.17
+    },
+    {
+      "name": "s_b",
+      "parent": "root",
+      "x": 123.38,
+      "y": 370.36
+    },
+    {
+      "name": "s_b2",
+      "parent": "s_b",
+      "length": 116.2,
+      "rotation": 67.52,
+      "x": 8.15,
+      "y": 24.44
+    }
+  ],
+  "slots": [
+    {
+      "name": "s_f",
+      "bone": "root",
+      "attachment": "s_f"
+    },
+    {
+      "name": "图层307",
+      "bone": "图层307",
+      "attachment": "图层307"
+    },
+    {
+      "name": "s_d",
+      "bone": "root",
+      "attachment": "s_d"
+    },
+    {
+      "name": "s_c",
+      "bone": "root",
+      "attachment": "s_c"
+    },
+    {
+      "name": "s_b",
+      "bone": "s_b2",
+      "attachment": "s_b"
+    },
+    {
+      "name": "s_a",
+      "bone": "root",
+      "attachment": "s_a"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "s_a": {
+          "s_a": {
+            "y": -374.5,
+            "width": 921,
+            "height": 1000
+          }
+        },
+        "s_b": {
+          "s_b": {
+            "x": 87.54,
+            "y": -7.03,
+            "rotation": -67.52,
+            "width": 216,
+            "height": 153
+          }
+        },
+        "s_c": {
+          "s_c": {
+            "x": -10,
+            "y": 16,
+            "width": 675,
+            "height": 859
+          }
+        },
+        "s_d": {
+          "s_d": {
+            "x": -17,
+            "y": -160,
+            "width": 501,
+            "height": 977
+          }
+        },
+        "s_f": {
+          "s_f": {
+            "x": -133.5,
+            "y": -305,
+            "width": 654,
+            "height": 1115
+          }
+        },
+        "图层307": {
+          "图层307": {
+            "x": 9.69,
+            "y": 473.67,
+            "width": 460,
+            "height": 1098
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "a": {
+      "slots": {
+        "s_b": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "s_b": {
+          "scale": [
+            {
+              "x": 0.265,
+              "y": 0.265
+            }
+          ]
+        }
+      }
+    },
+    "a2b": {
+      "slots": {
+        "s_b": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "color": "ffffffff"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "s_b": {
+          "scale": [
+            {
+              "x": 0.265,
+              "y": 0.265,
+              "curve": [
+                0.089,
+                0.624,
+                0.178,
+                1.343,
+                0.089,
+                0.624,
+                0.178,
+                1.343
+              ]
+            },
+            {
+              "time": 0.2667,
+              "x": 1.343,
+              "y": 1.343,
+              "curve": [
+                0.378,
+                1.343,
+                0.489,
+                0.92,
+                0.378,
+                1.343,
+                0.489,
+                0.92
+              ]
+            },
+            {
+              "time": 0.6,
+              "x": 0.92,
+              "y": 0.92,
+              "curve": [
+                0.733,
+                0.92,
+                0.867,
+                0.973,
+                0.733,
+                0.92,
+                0.867,
+                0.973
+              ]
+            },
+            {
+              "time": 1
+            }
+          ]
+        }
+      }
+    },
+    "b": {},
+    "b2a": {
+      "slots": {
+        "s_b": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "s_b": {
+          "scale": [
+            {},
+            {
+              "time": 0.2333,
+              "x": 1.4,
+              "y": 1.4
+            }
+          ]
+        }
+      }
+    }
+  },
+  "extra": {
+    "图层307": {
+      "rootBoneName": "图层307",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 2,
+          "scaleXAmp": 0.05,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0,
+          "scaleYFreq": 3,
+          "scaleYAmp": 0.05,
+          "scaleYOctaves": 0,
+          "scaleYDelay": 1.2000000000000002,
+          "scaleYCenter": 0
+        }
+      }
+    },
+    "s_b2": {
+      "rootBoneName": "s_b2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 0.7,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": -0.1
+        }
+      }
+    }
+  },
+  "extraSlot": {
+    "s_d": {
+      "slotName": "s_d",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 1,
+          "delay": 0,
+          "min": 0.7,
+          "max": 1
+        }
+      }
+    },
+    "图层307": {
+      "slotName": "图层307",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 2,
+          "delay": 0.25,
+          "min": 0.7,
+          "max": 1
+        }
+      }
+    }
+  },
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

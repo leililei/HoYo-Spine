@@ -1,0 +1,12 @@
+loading_p1_quan_a.png
+size:1319,1033
+filter:Linear,Linear
+loading_p1_quan_a
+bounds:5,5,1023,1024
+rotate:90
+loading_p1_xin_a
+bounds:1039,735,275,293
+offsets:4,4,283,301
+loading_p1_xin_b
+bounds:1039,560,165,165
+offsets:4,4,173,173

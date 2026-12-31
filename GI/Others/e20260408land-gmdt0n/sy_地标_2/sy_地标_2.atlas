@@ -1,0 +1,24 @@
+sy_地标_2.png
+	size: 1024, 512
+	filter: Linear, Linear
+off1
+	bounds: 268, 0, 245, 244
+	offsets: 1, 1, 292, 246
+off2
+	bounds: 0, 132, 257, 71
+	offsets: 1, 1, 259, 73
+on1
+	bounds: 644, 242, 246, 245
+	offsets: 1, 1, 292, 246
+on2
+	bounds: 0, 61, 257, 71
+	offsets: 1, 1, 259, 73
+shadow
+	bounds: 268, 328, 376, 159
+	offsets: 0, 5, 405, 285
+白边1
+	bounds: 0, 203, 268, 284
+	offsets: 1, 1, 270, 285
+白边2
+	bounds: 268, 244, 291, 84
+	offsets: 0, 1, 292, 86

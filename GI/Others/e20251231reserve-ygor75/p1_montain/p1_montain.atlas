@@ -1,0 +1,7 @@
+p1_montain.png
+	size: 2048, 512
+	filter: MipMapLinearLinear, MipMapLinearLinear
+	scale: 0.75
+山后
+	bounds: 0, 0, 1187, 339
+	offsets: 75, 74, 1337, 494

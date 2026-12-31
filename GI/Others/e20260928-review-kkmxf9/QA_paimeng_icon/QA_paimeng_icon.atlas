@@ -1,0 +1,10 @@
+QA_paimeng_icon.png
+size:67,114
+filter:Linear,Linear
+scale:0.7
+星星a
+bounds:0,46,67,68
+offsets:3,3,74,74
+星星b
+bounds:0,0,42,42
+offsets:3,3,49,48

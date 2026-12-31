@@ -1,0 +1,11 @@
+main_gz_line_b.png
+size:1561,113
+filter:Linear,Linear
+scale:0.8
+a
+bounds:0,0,1509,113
+offsets:0,2,1510,115
+b
+bounds:1518,15,98,43
+offsets:4,4,106,51
+rotate:90

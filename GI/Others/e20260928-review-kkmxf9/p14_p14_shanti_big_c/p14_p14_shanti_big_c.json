@@ -1,0 +1,1092 @@
+{
+  "skeleton": {
+    "hash": "Z8T4NXpHA1U",
+    "spine": "4.2.43",
+    "x": -377.3,
+    "y": -533.22,
+    "width": 754.6,
+    "height": 1066.45
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "云_A",
+      "parent": "root",
+      "x": 168.45,
+      "y": 1113.42
+    },
+    {
+      "name": "云_B",
+      "parent": "云_A",
+      "x": -37.16,
+      "y": 99.09
+    },
+    {
+      "name": "云_C",
+      "parent": "云_A",
+      "x": 422.16,
+      "y": 47.48
+    },
+    {
+      "name": "云_A2",
+      "parent": "云_A",
+      "x": -483.06,
+      "y": -20.64
+    },
+    {
+      "name": "建筑",
+      "parent": "root",
+      "length": 154.95,
+      "rotation": 10.75,
+      "x": 297.3,
+      "y": 264.01
+    },
+    {
+      "name": "a",
+      "parent": "建筑"
+    },
+    {
+      "name": "石_P",
+      "parent": "a",
+      "x": -117.13,
+      "y": 191.55
+    },
+    {
+      "name": "石_N",
+      "parent": "a",
+      "x": -91.14,
+      "y": 192.73
+    },
+    {
+      "name": "石_M",
+      "parent": "a",
+      "x": -76.38,
+      "y": 193.08
+    },
+    {
+      "name": "石_L",
+      "parent": "a",
+      "x": -67.13,
+      "y": 173.94
+    },
+    {
+      "name": "石_O",
+      "parent": "a",
+      "x": -46.9,
+      "y": 168.91
+    },
+    {
+      "name": "石_Q",
+      "parent": "a",
+      "x": -71.19,
+      "y": 62.96
+    },
+    {
+      "name": "石_K",
+      "parent": "a",
+      "x": -96,
+      "y": 63.66
+    },
+    {
+      "name": "石_J",
+      "parent": "a",
+      "x": -218.13,
+      "y": 82.04
+    },
+    {
+      "name": "B",
+      "parent": "建筑",
+      "x": -371.63,
+      "y": 390.14
+    },
+    {
+      "name": "石_A",
+      "parent": "B",
+      "x": -411.49,
+      "y": -200.68
+    },
+    {
+      "name": "石_B",
+      "parent": "B",
+      "x": -391.71,
+      "y": -212.27
+    },
+    {
+      "name": "石_C",
+      "parent": "B",
+      "x": -346.57,
+      "y": -230.36
+    },
+    {
+      "name": "石_D",
+      "parent": "B",
+      "x": -107.65,
+      "y": -160.49
+    },
+    {
+      "name": "石_E",
+      "parent": "B",
+      "x": -77.42,
+      "y": -149.14
+    },
+    {
+      "name": "石_F",
+      "parent": "B",
+      "x": -59.19,
+      "y": -109.39
+    },
+    {
+      "name": "石_H",
+      "parent": "B",
+      "x": 414.92,
+      "y": 89.7
+    },
+    {
+      "name": "石_I",
+      "parent": "B",
+      "x": 419.24,
+      "y": 45.38
+    },
+    {
+      "name": "石头",
+      "parent": "root",
+      "x": 157.76,
+      "y": 358.81
+    },
+    {
+      "name": "光效",
+      "parent": "石头"
+    },
+    {
+      "name": "石头2",
+      "parent": "石头"
+    },
+    {
+      "name": "特效后_圆",
+      "parent": "root",
+      "x": 161.91,
+      "y": 378.19,
+      "scaleX": 1.1646,
+      "shearY": 2.57
+    },
+    {
+      "name": "特效后_圆2",
+      "parent": "特效后_圆",
+      "x": -1.89
+    },
+    {
+      "name": "石头3",
+      "parent": "石头",
+      "x": 0.47,
+      "y": -2.13
+    }
+  ],
+  "slots": [
+    {
+      "name": "p14_p14_shanti_big_c",
+      "bone": "root",
+      "attachment": "p14_p14_shanti_big_c"
+    },
+    {
+      "name": "特效后_圆",
+      "bone": "特效后_圆2",
+      "attachment": "特效后_圆"
+    },
+    {
+      "name": "建筑",
+      "bone": "建筑",
+      "attachment": "建筑"
+    },
+    {
+      "name": "石_Q",
+      "bone": "石_Q",
+      "attachment": "石_Q"
+    },
+    {
+      "name": "石_P",
+      "bone": "石_P",
+      "attachment": "石_P"
+    },
+    {
+      "name": "石_O",
+      "bone": "石_O",
+      "attachment": "石_O"
+    },
+    {
+      "name": "石_N",
+      "bone": "石_N",
+      "attachment": "石_N"
+    },
+    {
+      "name": "石_M",
+      "bone": "石_M",
+      "attachment": "石_M"
+    },
+    {
+      "name": "石_L",
+      "bone": "石_L",
+      "attachment": "石_L"
+    },
+    {
+      "name": "石_K",
+      "bone": "石_K",
+      "attachment": "石_K"
+    },
+    {
+      "name": "石_J",
+      "bone": "石_J",
+      "attachment": "石_J"
+    },
+    {
+      "name": "石_I",
+      "bone": "石_I",
+      "attachment": "石_I"
+    },
+    {
+      "name": "石_H",
+      "bone": "石_H",
+      "attachment": "石_H"
+    },
+    {
+      "name": "石_G",
+      "bone": "root",
+      "attachment": "石_G"
+    },
+    {
+      "name": "石_F",
+      "bone": "石_F",
+      "attachment": "石_F"
+    },
+    {
+      "name": "石_E",
+      "bone": "石_E",
+      "attachment": "石_E"
+    },
+    {
+      "name": "石_D",
+      "bone": "石_D",
+      "attachment": "石_D"
+    },
+    {
+      "name": "石_C",
+      "bone": "石_C",
+      "attachment": "石_C"
+    },
+    {
+      "name": "石_B",
+      "bone": "石_B",
+      "attachment": "石_B"
+    },
+    {
+      "name": "石_A",
+      "bone": "石_A",
+      "attachment": "石_A"
+    },
+    {
+      "name": "光效",
+      "bone": "光效",
+      "attachment": "光效"
+    },
+    {
+      "name": "石头",
+      "bone": "石头2",
+      "attachment": "石头"
+    },
+    {
+      "name": "特效前_C",
+      "bone": "石头",
+      "attachment": "特效前_C"
+    },
+    {
+      "name": "特效前_B",
+      "bone": "石头",
+      "attachment": "特效前_B"
+    },
+    {
+      "name": "特效前_A",
+      "bone": "石头3",
+      "attachment": "特效前_A"
+    },
+    {
+      "name": "云_C",
+      "bone": "云_C",
+      "attachment": "云_C"
+    },
+    {
+      "name": "云_B",
+      "bone": "云_B",
+      "attachment": "云_B"
+    },
+    {
+      "name": "云_A",
+      "bone": "云_A2",
+      "attachment": "云_A"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "p14_p14_shanti_big_c": {
+          "p14_p14_shanti_big_c": {
+            "x": -132.5,
+            "width": 1891,
+            "height": 3047
+          }
+        },
+        "云_A": {
+          "云_A": {
+            "x": 12.61,
+            "y": -0.28,
+            "width": 182,
+            "height": 108
+          }
+        },
+        "云_B": {
+          "云_B": {
+            "x": -2.79,
+            "y": 23.49,
+            "width": 463,
+            "height": 179
+          }
+        },
+        "云_C": {
+          "云_C": {
+            "x": -1.61,
+            "y": 35.6,
+            "width": 978,
+            "height": 290
+          }
+        },
+        "光效": {
+          "光效": {
+            "x": -29.76,
+            "y": -0.48,
+            "width": 464,
+            "height": 327
+          }
+        },
+        "建筑": {
+          "建筑": {
+            "x": -77.21,
+            "y": 243.67,
+            "rotation": -10.75,
+            "width": 726,
+            "height": 485
+          }
+        },
+        "特效前_A": {
+          "特效前_A": {
+            "x": -8.23,
+            "y": 15.33,
+            "width": 426,
+            "height": 181
+          }
+        },
+        "特效前_B": {
+          "特效前_B": {
+            "x": 133.74,
+            "y": 65.19,
+            "width": 215,
+            "height": 293
+          }
+        },
+        "特效前_C": {
+          "特效前_C": {
+            "x": -133.26,
+            "y": 124.19,
+            "width": 737,
+            "height": 421
+          }
+        },
+        "特效后_圆": {
+          "特效后_圆": {
+            "x": -3.6,
+            "y": 5.87,
+            "width": 255,
+            "height": 214
+          }
+        },
+        "石_A": {
+          "石_A": {
+            "x": 3.65,
+            "y": -1.8,
+            "rotation": -10.75,
+            "width": 47,
+            "height": 33
+          }
+        },
+        "石_B": {
+          "石_B": {
+            "x": 1.23,
+            "y": -0.63,
+            "rotation": -10.75,
+            "width": 35,
+            "height": 33
+          }
+        },
+        "石_C": {
+          "石_C": {
+            "x": -1.06,
+            "y": -3.4,
+            "rotation": -10.75,
+            "width": 79,
+            "height": 50
+          }
+        },
+        "石_D": {
+          "石_D": {
+            "x": -1.73,
+            "y": 2.12,
+            "rotation": -10.75,
+            "width": 57,
+            "height": 63
+          }
+        },
+        "石_E": {
+          "石_E": {
+            "x": 0.13,
+            "y": -1.07,
+            "rotation": -10.75,
+            "width": 33,
+            "height": 39
+          }
+        },
+        "石_F": {
+          "石_F": {
+            "x": 1.15,
+            "y": -3.76,
+            "rotation": -10.75,
+            "width": 45,
+            "height": 53
+          }
+        },
+        "石_G": {
+          "石_G": {
+            "x": -314,
+            "y": 310.5,
+            "width": 180,
+            "height": 104
+          }
+        },
+        "石_H": {
+          "石_H": {
+            "x": 0.38,
+            "y": -1.6,
+            "rotation": -10.75,
+            "width": 66,
+            "height": 63
+          }
+        },
+        "石_I": {
+          "石_I": {
+            "x": 0.29,
+            "y": 0.69,
+            "rotation": -10.75,
+            "width": 32,
+            "height": 32
+          }
+        },
+        "石_J": {
+          "石_J": {
+            "x": 0.04,
+            "y": -1.45,
+            "rotation": -10.75,
+            "width": 38,
+            "height": 34
+          }
+        },
+        "石_K": {
+          "石_K": {
+            "x": 0.27,
+            "y": -0.7,
+            "rotation": -10.75,
+            "width": 33,
+            "height": 29
+          }
+        },
+        "石_L": {
+          "石_L": {
+            "x": 0.11,
+            "y": 0.1,
+            "rotation": -10.75,
+            "width": 28,
+            "height": 28
+          }
+        },
+        "石_M": {
+          "石_M": {
+            "x": -2.48,
+            "y": -1.01,
+            "rotation": -10.75,
+            "width": 30,
+            "height": 29
+          }
+        },
+        "石_N": {
+          "石_N": {
+            "x": 0.52,
+            "y": -0.96,
+            "rotation": -10.75,
+            "width": 33,
+            "height": 32
+          }
+        },
+        "石_O": {
+          "石_O": {
+            "x": 0.44,
+            "y": -1.82,
+            "rotation": -10.75,
+            "width": 43,
+            "height": 38
+          }
+        },
+        "石_P": {
+          "石_P": {
+            "x": -0.65,
+            "y": -0.74,
+            "rotation": -10.75,
+            "width": 52,
+            "height": 44
+          }
+        },
+        "石_Q": {
+          "石_Q": {
+            "x": 0.45,
+            "y": 0.33,
+            "rotation": -10.75,
+            "width": 52,
+            "height": 43
+          }
+        },
+        "石头": {
+          "石头": {
+            "x": 3.24,
+            "y": 0.19,
+            "width": 98,
+            "height": 93
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {}
+  },
+  "extra": {
+    "光效": {
+      "rootBoneName": "光效",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 2,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0,
+          "rotateFreq": 5,
+          "rotateAmp": 10,
+          "rotateOctaves": 0,
+          "rotateDelay": 0
+        }
+      }
+    },
+    "石头2": {
+      "rootBoneName": "石头2",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveYFreq": 3,
+          "moveYAmp": 5,
+          "moveYOctaves": 0,
+          "moveYDelay": 1.672107985036485,
+          "moveYCenter": 0
+        }
+      }
+    },
+    "石头3": {
+      "rootBoneName": "石头3",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 3,
+          "scaleXAmp": 0.05,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 3.246975783157208,
+          "scaleXCenter": -0.05
+        }
+      }
+    },
+    "特效后_圆2": {
+      "rootBoneName": "特效后_圆2",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 3,
+          "scaleXAmp": 0.03,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0,
+          "rotateSpeed": 0.03
+        }
+      }
+    },
+    "石_P": {
+      "rootBoneName": "石_P",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": 0,
+          "moveXCenter": 0,
+          "moveXSeed": 6976
+        }
+      }
+    },
+    "石_N": {
+      "rootBoneName": "石_N",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": 0.5197222872110477,
+          "moveXCenter": 0,
+          "moveXSeed": 6980.902521941213
+        }
+      }
+    },
+    "石_M": {
+      "rootBoneName": "石_M",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": -0.7670657217693745,
+          "moveXCenter": 0,
+          "moveXSeed": 6975.691672507582
+        }
+      }
+    },
+    "石_L": {
+      "rootBoneName": "石_L",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": 1.7988562636580028,
+          "moveXCenter": 0,
+          "moveXSeed": 6973.269773446947
+        }
+      }
+    },
+    "石_O": {
+      "rootBoneName": "石_O",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": -0.5689168099900155,
+          "moveXCenter": 0,
+          "moveXSeed": 6980.383800595924
+        }
+      }
+    },
+    "石_Q": {
+      "rootBoneName": "石_Q",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": 4.932006547247702,
+          "moveXCenter": 0,
+          "moveXSeed": 6978.4125566788825
+        }
+      }
+    },
+    "石_K": {
+      "rootBoneName": "石_K",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": 2.411708625764689,
+          "moveXCenter": 0,
+          "moveXSeed": 6979.883231603857
+        }
+      }
+    },
+    "石_J": {
+      "rootBoneName": "石_J",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": 0.9332577288324069,
+          "moveXCenter": 0,
+          "moveXSeed": 6978.37699487819
+        }
+      }
+    },
+    "石_A": {
+      "rootBoneName": "石_A",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 4,
+          "moveXAmp": 6,
+          "moveXOctaves": 0,
+          "moveXDelay": -0.6410633617285801,
+          "moveXCenter": 0,
+          "moveXSeed": 6976.684264367953
+        }
+      }
+    },
+    "石_B": {
+      "rootBoneName": "石_B",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 4,
+          "moveXAmp": 6,
+          "moveXOctaves": 0,
+          "moveXDelay": 0.6128471565915735,
+          "moveXCenter": 0,
+          "moveXSeed": 6970.468311260538
+        }
+      }
+    },
+    "石_C": {
+      "rootBoneName": "石_C",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 4,
+          "moveXAmp": 6,
+          "moveXOctaves": 0,
+          "moveXDelay": -2.194997889406529,
+          "moveXCenter": 0,
+          "moveXSeed": 6979.378530909417
+        }
+      }
+    },
+    "石_D": {
+      "rootBoneName": "石_D",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 4,
+          "moveXAmp": 6,
+          "moveXOctaves": 0,
+          "moveXDelay": -3.405663705759575,
+          "moveXCenter": 0,
+          "moveXSeed": 6980.619323037091
+        }
+      }
+    },
+    "石_E": {
+      "rootBoneName": "石_E",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 4,
+          "moveXAmp": 6,
+          "moveXOctaves": 0,
+          "moveXDelay": -1.4747137663538317,
+          "moveXCenter": 0,
+          "moveXSeed": 6977.983963835356
+        }
+      }
+    },
+    "石_F": {
+      "rootBoneName": "石_F",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 4,
+          "moveXAmp": 6,
+          "moveXOctaves": 0,
+          "moveXDelay": -5.9346280100292095,
+          "moveXCenter": 0,
+          "moveXSeed": 6971.115798116797
+        }
+      }
+    },
+    "石_H": {
+      "rootBoneName": "石_H",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 4,
+          "moveXAmp": 6,
+          "moveXOctaves": 0,
+          "moveXDelay": 3.8633802715808794,
+          "moveXCenter": 0,
+          "moveXSeed": 6971.886284126952
+        }
+      }
+    },
+    "石_I": {
+      "rootBoneName": "石_I",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 4,
+          "moveXAmp": 6,
+          "moveXOctaves": 0,
+          "moveXDelay": 4.233072700654068,
+          "moveXCenter": 0,
+          "moveXSeed": 6970.286726424951
+        }
+      }
+    },
+    "云_B": {
+      "rootBoneName": "云_B",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 1.3126413502373924,
+          "moveXCenter": 0,
+          "moveXSeed": 6971.025812863496,
+          "scaleXFreq": 8,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -2.5572940014862855,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "云_C": {
+      "rootBoneName": "云_C",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 3.4136304630315415,
+          "moveXCenter": 0,
+          "moveXSeed": 6976.345450176399,
+          "scaleXFreq": 8,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -5.046807982735307,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "云_A2": {
+      "rootBoneName": "云_A2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 5,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 5.732673582511305,
+          "moveXCenter": 0,
+          "moveXSeed": 6975.557590522909,
+          "scaleXFreq": 8,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -3.049281371207421,
+          "scaleXCenter": 0
+        }
+      }
+    }
+  },
+  "extraSlot": {
+    "光效": {
+      "slotName": "光效",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 2,
+          "delay": 0,
+          "min": 0.6,
+          "max": 1
+        }
+      }
+    },
+    "特效前_C": {
+      "slotName": "特效前_C",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 2,
+          "delay": 0.25,
+          "min": 0.5,
+          "max": 1
+        }
+      }
+    },
+    "特效前_B": {
+      "slotName": "特效前_B",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 2,
+          "delay": 0.22086512174916417,
+          "min": 0.5,
+          "max": 1
+        }
+      }
+    },
+    "特效前_A": {
+      "slotName": "特效前_A",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 2,
+          "delay": 0.5008126548083822,
+          "min": 0.5,
+          "max": 1
+        }
+      }
+    }
+  },
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

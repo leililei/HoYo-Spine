@@ -1,0 +1,312 @@
+{
+  "skeleton": {
+    "hash": "RlDJ9X8hTJ4",
+    "spine": "4.2.43",
+    "x": -92,
+    "y": -92.5,
+    "width": 184,
+    "height": 185,
+    "images": "./loading_bar/tex/",
+    "audio": "./audio"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "loading_C",
+      "parent": "root",
+      "length": 108.31,
+      "rotation": -45
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "length": 101.01,
+      "rotation": -135
+    }
+  ],
+  "slots": [
+    {
+      "name": "bone_mask",
+      "bone": "bone",
+      "attachment": "bone_mask"
+    },
+    {
+      "name": "loading_C",
+      "bone": "loading_C",
+      "attachment": "loading_C"
+    },
+    {
+      "name": "loading_C_mask",
+      "bone": "loading_C",
+      "attachment": "loading_C_mask"
+    },
+    {
+      "name": "loading_B",
+      "bone": "bone",
+      "attachment": "loading_B"
+    },
+    {
+      "name": "loading_A",
+      "bone": "root"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "bone_mask": {
+          "bone_mask": {
+            "type": "clipping",
+            "end": "loading_C",
+            "vertexCount": 15,
+            "vertices": [
+              -53.24,
+              24.32,
+              -35,
+              29.92,
+              -2.48,
+              42.06,
+              -28.52,
+              47.59,
+              -53.04,
+              44.92,
+              -125.21,
+              16.32,
+              -253.59,
+              -7.34,
+              -97.32,
+              277.52,
+              184.26,
+              203.17,
+              314.86,
+              2.21,
+              227.02,
+              -195.7,
+              56.64,
+              -312.92,
+              -176.32,
+              -239.75,
+              -240.63,
+              -55.55,
+              -123.2,
+              -1.42
+            ],
+            "color": "ce3a3aff"
+          }
+        },
+        "loading_B": {
+          "loading_B": {
+            "rotation": 135,
+            "width": 184,
+            "height": 185
+          }
+        },
+        "loading_C": {
+          "loading_C": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "triangles": [
+              0,
+              1,
+              2,
+              0,
+              2,
+              3
+            ],
+            "vertices": [
+              130.46,
+              -0.35,
+              1.06,
+              -129.75,
+              -129.75,
+              1.06,
+              -0.35,
+              130.46
+            ],
+            "hull": 4,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              0,
+              6,
+              4,
+              0
+            ],
+            "width": 183,
+            "height": 185
+          }
+        },
+        "loading_C_mask": {
+          "loading_C_mask": {
+            "type": "clipping",
+            "end": "loading_B",
+            "vertexCount": 30,
+            "vertices": [
+              -1.62,
+              -31.61,
+              -33.28,
+              -29.16,
+              -53.66,
+              -23.91,
+              -77.86,
+              -11.84,
+              -83.56,
+              8.86,
+              -64.6,
+              27.53,
+              -49.22,
+              32.56,
+              -27.82,
+              38.62,
+              -3.4,
+              45.2,
+              -28.46,
+              48.75,
+              -63.76,
+              44.01,
+              -181.59,
+              25.81,
+              -65.4,
+              179.22,
+              84.52,
+              171.89,
+              274.68,
+              69.73,
+              87.73,
+              -16.92,
+              51.4,
+              -27.97,
+              24.32,
+              -30.07,
+              -1.54,
+              -31.58,
+              -0.18,
+              -51.25,
+              24.04,
+              -50.07,
+              54.34,
+              -42.63,
+              90.85,
+              -22.96,
+              293.79,
+              10.66,
+              60.79,
+              -296.48,
+              -149.82,
+              -223.72,
+              -182.62,
+              1.64,
+              -51.93,
+              -45.13,
+              -29.55,
+              -48.03,
+              -0.24,
+              -51.16
+            ],
+            "color": "ce3a3aff"
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {}
+  },
+  "extra": {
+    "loading_C": {
+      "rootBoneName": "loading_C",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 3,
+          "moveXOctaves": 0,
+          "moveXDelay": 5.873167735987864,
+          "moveXCenter": 0,
+          "moveXSeed": 3118.675191610079,
+          "scaleYFreq": 3,
+          "scaleYAmp": 0.2,
+          "scaleYOctaves": 0,
+          "scaleYDelay": 0.33176925988491845,
+          "scaleYCenter": 0,
+          "rotateFreq": 3,
+          "rotateAmp": 15,
+          "rotateOctaves": 0,
+          "rotateDelay": -1.646627950504389
+        }
+      }
+    },
+    "bone": {
+      "rootBoneName": "bone",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 3,
+          "moveXOctaves": 0,
+          "moveXDelay": 4.346868371267196,
+          "moveXCenter": 0,
+          "moveXSeed": 3125.616857065242,
+          "scaleYFreq": 3,
+          "scaleYAmp": 0.2,
+          "scaleYOctaves": 0,
+          "scaleYDelay": -4.630909151106681,
+          "scaleYCenter": 0,
+          "rotateFreq": 3,
+          "rotateAmp": 15,
+          "rotateOctaves": 0,
+          "rotateDelay": 0.12003607889615835
+        }
+      }
+    },
+    "root": {
+      "rootBoneName": "root",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 3,
+          "moveXOctaves": 0,
+          "moveXDelay": 0.5175356632330215,
+          "moveXCenter": 0,
+          "moveXSeed": 3125.8518409985963,
+          "rotateSpeed": 0.2
+        }
+      }
+    }
+  },
+  "extraSlot": {},
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

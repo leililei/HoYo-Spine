@@ -1,0 +1,14 @@
+main_qiqiu_a.png
+size:182,270
+filter:Linear,Linear
+scale:0.5
+a
+bounds:0,88,181,182
+offsets:5,5,191,192
+b
+bounds:130,0,52,48
+offsets:1,4,55,54
+rotate:180
+线
+bounds:0,12,162,66
+offsets:0,1,162,68

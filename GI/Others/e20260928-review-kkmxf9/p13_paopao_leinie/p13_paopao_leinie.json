@@ -1,0 +1,176 @@
+{
+  "skeleton": {
+    "hash": "3StcPvQKJdc",
+    "spine": "4.2.43",
+    "x": -171.15,
+    "y": -145.25,
+    "width": 342.3,
+    "height": 290.5
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "球",
+      "parent": "root",
+      "x": -156.24,
+      "y": 57.89
+    },
+    {
+      "name": "手b",
+      "parent": "root",
+      "x": -354.84,
+      "y": -284.41
+    },
+    {
+      "name": "手a",
+      "parent": "root",
+      "x": -127.86,
+      "y": -242.31
+    }
+  ],
+  "slots": [
+    {
+      "name": "球",
+      "bone": "球",
+      "attachment": "球"
+    },
+    {
+      "name": "手b",
+      "bone": "手b",
+      "attachment": "手b"
+    },
+    {
+      "name": "手a",
+      "bone": "手a",
+      "attachment": "手a"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "手a": {
+          "手a": {
+            "x": 5.36,
+            "y": -1.19,
+            "width": 169,
+            "height": 163
+          }
+        },
+        "手b": {
+          "手b": {
+            "x": 6.34,
+            "y": 1.91,
+            "width": 155,
+            "height": 151
+          }
+        },
+        "球": {
+          "球": {
+            "x": 156.24,
+            "y": -57.89,
+            "width": 978,
+            "height": 830
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {}
+  },
+  "extra": {
+    "球": {
+      "rootBoneName": "球",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 0,
+          "moveXCenter": 0,
+          "moveXSeed": 3026,
+          "scaleXFreq": 4,
+          "scaleXAmp": 0.02,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0,
+          "rotateFreq": 4,
+          "rotateAmp": 3,
+          "rotateOctaves": 0,
+          "rotateDelay": 0
+        }
+      }
+    },
+    "手b": {
+      "rootBoneName": "手b",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": -3.2343399079548583,
+          "moveXCenter": 0,
+          "moveXSeed": 3025.511779382763,
+          "scaleXFreq": 4,
+          "scaleXAmp": 0.02,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 5.200404122816285,
+          "scaleXCenter": 0,
+          "rotateFreq": 4,
+          "rotateAmp": 3,
+          "rotateOctaves": 0,
+          "rotateDelay": 0.038851935815442926
+        }
+      }
+    },
+    "手a": {
+      "rootBoneName": "手a",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 4.618231917203832,
+          "moveXCenter": 0,
+          "moveXSeed": 3032.21582226235,
+          "scaleXFreq": 4,
+          "scaleXAmp": 0.02,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 1.4396028690351104,
+          "scaleXCenter": 0,
+          "rotateFreq": 4,
+          "rotateAmp": 3,
+          "rotateOctaves": 0,
+          "rotateDelay": 0.24960421831790386
+        }
+      }
+    }
+  },
+  "extraSlot": {},
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

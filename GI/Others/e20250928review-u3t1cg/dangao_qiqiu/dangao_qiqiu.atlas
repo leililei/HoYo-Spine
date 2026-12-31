@@ -1,0 +1,13 @@
+dangao_qiqiu.png
+size:350,549
+filter:Linear,Linear
+scale:0.6
+气球a
+bounds:0,71,350,395
+rotate:180
+气球b
+bounds:0,219,212,330
+气球c
+bounds:12,0,164,335
+offsets:0,2,164,337
+rotate:270

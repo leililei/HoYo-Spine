@@ -1,0 +1,1603 @@
+{
+  "skeleton": {
+    "hash": "0CemMzeKvUY",
+    "spine": "4.2.43",
+    "x": -103.42,
+    "y": -60.55,
+    "width": 206.85,
+    "height": 121.1
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "箱",
+      "parent": "root",
+      "x": 27.75,
+      "y": -92.33
+    },
+    {
+      "name": "开光_c",
+      "parent": "箱",
+      "x": -1.76,
+      "y": 38.11
+    },
+    {
+      "name": "开光_a",
+      "parent": "开光_c",
+      "length": 46.72,
+      "rotation": 65.72,
+      "x": 14.73,
+      "y": 3.61
+    },
+    {
+      "name": "开光_c2",
+      "parent": "开光_c",
+      "length": 45.55,
+      "rotation": 110.79,
+      "x": -12.81,
+      "y": 2.01
+    },
+    {
+      "name": "开光_b",
+      "parent": "开光_c",
+      "length": 40.39,
+      "rotation": 41.14,
+      "x": 34.58,
+      "y": 2.01
+    },
+    {
+      "name": "开光_d",
+      "parent": "开光_c",
+      "length": 43.68,
+      "rotation": 138.72,
+      "x": -31.7,
+      "y": 1.69
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": 24.22,
+      "y": -82.31
+    },
+    {
+      "name": "果",
+      "parent": "bone",
+      "x": 2.88,
+      "y": 49.47
+    },
+    {
+      "name": "果2",
+      "parent": "bone",
+      "x": 2.88,
+      "y": 49.47
+    },
+    {
+      "name": "果3",
+      "parent": "bone",
+      "x": 2.88,
+      "y": 49.47
+    },
+    {
+      "name": "light",
+      "parent": "root",
+      "x": 26.48,
+      "y": -61.74
+    },
+    {
+      "name": "wiggle",
+      "parent": "light"
+    },
+    {
+      "name": "light2",
+      "parent": "wiggle"
+    },
+    {
+      "name": "a_光_a",
+      "parent": "wiggle",
+      "x": 113.31,
+      "y": 144.02
+    },
+    {
+      "name": "a_光_b",
+      "parent": "wiggle",
+      "x": -142.72,
+      "y": 123.69
+    },
+    {
+      "name": "封",
+      "parent": "root",
+      "x": 25.66,
+      "y": -44.25
+    },
+    {
+      "name": "封2wiggle",
+      "parent": "封"
+    },
+    {
+      "name": "箱关",
+      "parent": "箱",
+      "x": 5.6,
+      "y": 46.37
+    },
+    {
+      "name": "lig",
+      "parent": "root",
+      "x": 25.96,
+      "y": -44.7
+    }
+  ],
+  "slots": [
+    {
+      "name": "B_光_b",
+      "bone": "root",
+      "attachment": "B_光_b"
+    },
+    {
+      "name": "箱开",
+      "bone": "箱关"
+    },
+    {
+      "name": "果",
+      "bone": "果"
+    },
+    {
+      "name": "果2",
+      "bone": "果2"
+    },
+    {
+      "name": "果3",
+      "bone": "果3"
+    },
+    {
+      "name": "开光_d",
+      "bone": "开光_d",
+      "color": "ffffff00",
+      "attachment": "开光_d",
+      "blend": "additive"
+    },
+    {
+      "name": "开光_c",
+      "bone": "开光_c2",
+      "color": "ffffff00",
+      "attachment": "开光_c",
+      "blend": "additive"
+    },
+    {
+      "name": "开光_b",
+      "bone": "开光_b",
+      "color": "ffffff00",
+      "attachment": "开光_b",
+      "blend": "additive"
+    },
+    {
+      "name": "开光_a",
+      "bone": "开光_a",
+      "color": "ffffff00",
+      "attachment": "开光_a",
+      "blend": "additive"
+    },
+    {
+      "name": "箱",
+      "bone": "箱",
+      "attachment": "箱"
+    },
+    {
+      "name": "箱关",
+      "bone": "箱",
+      "attachment": "箱关"
+    },
+    {
+      "name": "文件夹19",
+      "bone": "封2wiggle",
+      "attachment": "文件夹19"
+    },
+    {
+      "name": "B_光_a",
+      "bone": "light2",
+      "attachment": "B_光_a"
+    },
+    {
+      "name": "a_光_c",
+      "bone": "light2",
+      "attachment": "a_光_c"
+    },
+    {
+      "name": "a_光_b",
+      "bone": "a_光_b",
+      "attachment": "a_光_b"
+    },
+    {
+      "name": "a_光_a",
+      "bone": "a_光_a",
+      "attachment": "a_光_a"
+    },
+    {
+      "name": "lig",
+      "bone": "lig",
+      "color": "ffffff00",
+      "attachment": "lig",
+      "blend": "additive"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "a_光_a": {
+          "a_光_a": {
+            "x": 5.71,
+            "y": 2.23,
+            "width": 78,
+            "height": 97
+          }
+        },
+        "a_光_b": {
+          "a_光_b": {
+            "x": 0.24,
+            "y": 5.55,
+            "width": 91,
+            "height": 81
+          }
+        },
+        "a_光_c": {
+          "a_光_c": {
+            "x": -5.98,
+            "y": 69.24,
+            "width": 438,
+            "height": 277
+          }
+        },
+        "B_光_a": {
+          "B_光_a": {
+            "x": -23.48,
+            "y": 85.24,
+            "width": 445,
+            "height": 261
+          }
+        },
+        "B_光_b": {
+          "B_光_b": {
+            "width": 591,
+            "height": 346
+          }
+        },
+        "lig": {
+          "lig": {
+            "y": 17.87,
+            "width": 128,
+            "height": 129
+          }
+        },
+        "开光_a": {
+          "开光_a": {
+            "x": 29.56,
+            "y": 0.4,
+            "rotation": -65.72,
+            "width": 60,
+            "height": 69
+          }
+        },
+        "开光_b": {
+          "开光_b": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0.38665,
+              0
+            ],
+            "triangles": [
+              1,
+              2,
+              3,
+              1,
+              3,
+              0
+            ],
+            "vertices": [
+              72.95,
+              -71.43,
+              -13.65,
+              4.24,
+              35.04,
+              59.96,
+              68.52,
+              30.71
+            ],
+            "hull": 4
+          }
+        },
+        "开光_c": {
+          "开光_c": {
+            "x": 30.98,
+            "y": 0.73,
+            "rotation": -110.79,
+            "width": 60,
+            "height": 69
+          }
+        },
+        "开光_d": {
+          "开光_d": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0.20857,
+              1,
+              0.58891,
+              0,
+              1,
+              0
+            ],
+            "triangles": [
+              2,
+              3,
+              0,
+              1,
+              2,
+              0
+            ],
+            "vertices": [
+              -12.79,
+              -3.95,
+              55.6,
+              56.1,
+              71.56,
+              -28.36,
+              36.04,
+              -59.56
+            ],
+            "hull": 4
+          }
+        },
+        "文件夹19": {
+          "文件夹19": {
+            "x": 0.84,
+            "y": -8.25,
+            "width": 270,
+            "height": 127
+          }
+        },
+        "果": {
+          "果": {
+            "x": 1.4,
+            "y": -0.16,
+            "width": 90,
+            "height": 90
+          }
+        },
+        "果2": {
+          "果": {
+            "x": 1.4,
+            "y": -0.16,
+            "width": 90,
+            "height": 90
+          }
+        },
+        "果3": {
+          "果": {
+            "x": 1.4,
+            "y": -0.16,
+            "width": 90,
+            "height": 90
+          }
+        },
+        "箱": {
+          "箱": {
+            "x": -0.75,
+            "y": 20.33,
+            "width": 151,
+            "height": 76
+          }
+        },
+        "箱关": {
+          "箱关": {
+            "x": -0.25,
+            "y": 68.33,
+            "width": 152,
+            "height": 66
+          }
+        },
+        "箱开": {
+          "箱开": {
+            "x": -5.84,
+            "y": 34.46,
+            "width": 150,
+            "height": 93
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "a": {},
+    "a2b": {
+      "slots": {
+        "a_光_a": {
+          "rgba": [
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "a_光_b": {
+          "rgba": [
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "a_光_c": {
+          "rgba": [
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "B_光_a": {
+          "rgba": [
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "B_光_b": {
+          "rgba": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6,
+              "color": "ffffff7a"
+            }
+          ]
+        },
+        "lig": {
+          "rgba": [
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "开光_a": {
+          "rgba": [
+            {
+              "time": 0.4333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.0333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "开光_b": {
+          "rgba": [
+            {
+              "time": 0.4333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.0333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "开光_c": {
+          "rgba": [
+            {
+              "time": 0.4333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.0333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "开光_d": {
+          "rgba": [
+            {
+              "time": 0.4333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.0333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "文件夹19": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "果": {
+          "attachment": [
+            {
+              "time": 0.5333,
+              "name": "果"
+            }
+          ]
+        },
+        "果2": {
+          "attachment": [
+            {
+              "time": 0.6,
+              "name": "果"
+            }
+          ]
+        },
+        "果3": {
+          "attachment": [
+            {
+              "time": 0.6667,
+              "name": "果"
+            }
+          ]
+        },
+        "箱关": {
+          "attachment": [
+            {
+              "time": 0.4333
+            }
+          ]
+        },
+        "箱开": {
+          "attachment": [
+            {
+              "time": 0.4333,
+              "name": "箱开"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "封": {
+          "scale": [
+            {},
+            {
+              "time": 0.3,
+              "x": 1.663,
+              "y": 1.663
+            }
+          ]
+        },
+        "light": {
+          "scale": [
+            {
+              "curve": [
+                0.117,
+                1,
+                0.297,
+                1.21,
+                0.117,
+                1,
+                0.297,
+                1.21
+              ]
+            },
+            {
+              "time": 0.3667,
+              "x": 1.313,
+              "y": 1.313
+            }
+          ]
+        },
+        "箱": {
+          "scale": [
+            {
+              "time": 0.2333,
+              "curve": [
+                0.286,
+                1.011,
+                0.314,
+                1.04,
+                0.286,
+                0.954,
+                0.314,
+                0.828
+              ]
+            },
+            {
+              "time": 0.3667,
+              "x": 1.04,
+              "y": 0.828,
+              "curve": [
+                0.411,
+                1.04,
+                0.45,
+                0.969,
+                0.411,
+                0.828,
+                0.45,
+                1.241
+              ]
+            },
+            {
+              "time": 0.5,
+              "x": 0.969,
+              "y": 1.241,
+              "curve": [
+                0.576,
+                0.969,
+                0.658,
+                1.032,
+                0.576,
+                1.241,
+                0.658,
+                0.973
+              ]
+            },
+            {
+              "time": 0.7333,
+              "x": 1.032,
+              "y": 0.973,
+              "curve": [
+                0.834,
+                1.032,
+                0.932,
+                1.012,
+                0.834,
+                0.973,
+                0.932,
+                0.99
+              ]
+            },
+            {
+              "time": 1.0333
+            }
+          ]
+        },
+        "箱关": {
+          "scale": [
+            {
+              "y": 0.658,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "y": 0.658,
+              "curve": [
+                0.463,
+                1,
+                0.5,
+                1,
+                0.463,
+                0.838,
+                0.5,
+                1.2
+              ]
+            },
+            {
+              "time": 0.5333,
+              "y": 1.2,
+              "curve": [
+                0.6,
+                1,
+                0.667,
+                1,
+                0.6,
+                1.2,
+                0.667,
+                0.933
+              ]
+            },
+            {
+              "time": 0.7333,
+              "y": 0.933,
+              "curve": [
+                0.833,
+                1,
+                0.933,
+                1,
+                0.833,
+                0.933,
+                0.933,
+                0.978
+              ]
+            },
+            {
+              "time": 1.0333
+            }
+          ]
+        },
+        "果3": {
+          "rotate": [
+            {
+              "time": 0.6667,
+              "curve": [
+                0.847,
+                -101.88,
+                1.267,
+                -308.73
+              ]
+            },
+            {
+              "time": 1.5667,
+              "value": -308.73
+            }
+          ],
+          "translatex": [
+            {
+              "time": 0.6667,
+              "curve": [
+                0.811,
+                0,
+                0.956,
+                -42.53
+              ]
+            },
+            {
+              "time": 1.1,
+              "value": -42.53,
+              "curve": [
+                1.278,
+                -42.53,
+                1.456,
+                -14.88
+              ]
+            },
+            {
+              "time": 1.6333,
+              "value": -14.88
+            }
+          ],
+          "translatey": [
+            {
+              "time": 0.6667,
+              "curve": [
+                0.72,
+                69.54,
+                0.79,
+                154.1
+              ]
+            },
+            {
+              "time": 0.9,
+              "value": 154.1,
+              "curve": [
+                1.01,
+                154.1,
+                1.064,
+                22.59
+              ]
+            },
+            {
+              "time": 1.1,
+              "value": -43.13,
+              "curve": [
+                1.137,
+                -13.93,
+                1.18,
+                27.97
+              ]
+            },
+            {
+              "time": 1.2667,
+              "value": 27.97,
+              "curve": [
+                1.344,
+                27.97,
+                1.402,
+                -11.25
+              ]
+            },
+            {
+              "time": 1.4361,
+              "value": -43.13,
+              "curve": [
+                1.456,
+                -29.74,
+                1.5,
+                -23.13
+              ]
+            },
+            {
+              "time": 1.5333,
+              "value": -21.71,
+              "curve": [
+                1.534,
+                -21.67,
+                1.614,
+                -29.37
+              ]
+            },
+            {
+              "time": 1.6333,
+              "value": -43.13
+            }
+          ]
+        },
+        "果2": {
+          "rotate": [
+            {
+              "time": 0.6,
+              "curve": [
+                0.78,
+                87.34,
+                1.2,
+                264.68
+              ]
+            },
+            {
+              "time": 1.5,
+              "value": 264.68
+            }
+          ],
+          "translatex": [
+            {
+              "time": 0.6,
+              "curve": [
+                0.744,
+                0,
+                0.889,
+                75.63
+              ]
+            },
+            {
+              "time": 1.0333,
+              "value": 75.63,
+              "curve": [
+                1.211,
+                75.63,
+                1.389,
+                64.17
+              ]
+            },
+            {
+              "time": 1.5667,
+              "value": 64.17
+            }
+          ],
+          "translatey": [
+            {
+              "time": 0.6,
+              "curve": [
+                0.653,
+                59.19,
+                0.724,
+                131.16
+              ]
+            },
+            {
+              "time": 0.8333,
+              "value": 131.16,
+              "curve": [
+                0.943,
+                131.16,
+                0.998,
+                15.6
+              ]
+            },
+            {
+              "time": 1.0333,
+              "value": -42.16,
+              "curve": [
+                1.07,
+                -17.11,
+                1.114,
+                15.19
+              ]
+            },
+            {
+              "time": 1.2,
+              "value": 15.19,
+              "curve": [
+                1.278,
+                15.19,
+                1.336,
+                -14.82
+              ]
+            },
+            {
+              "time": 1.3695,
+              "value": -42.16,
+              "curve": [
+                1.389,
+                -30.67,
+                1.434,
+                -27.82
+              ]
+            },
+            {
+              "time": 1.4667,
+              "value": -26.6,
+              "curve": [
+                1.468,
+                -26.57,
+                1.547,
+                -24.88
+              ]
+            },
+            {
+              "time": 1.5667,
+              "value": -36.69
+            }
+          ]
+        },
+        "果": {
+          "rotate": [
+            {
+              "time": 0.5333,
+              "curve": [
+                0.713,
+                162.61,
+                1.133,
+                492.75
+              ]
+            },
+            {
+              "time": 1.4333,
+              "value": 492.75
+            }
+          ],
+          "translatex": [
+            {
+              "time": 0.5333,
+              "curve": [
+                0.678,
+                0,
+                0.822,
+                -89.97
+              ]
+            },
+            {
+              "time": 0.9667,
+              "value": -89.97,
+              "curve": [
+                1.144,
+                -89.97,
+                1.322,
+                -101.13
+              ]
+            },
+            {
+              "time": 1.5,
+              "value": -101.13
+            }
+          ],
+          "translatey": [
+            {
+              "time": 0.5333,
+              "curve": [
+                0.586,
+                69.54,
+                0.657,
+                154.1
+              ]
+            },
+            {
+              "time": 0.7667,
+              "value": 154.1,
+              "curve": [
+                0.876,
+                154.1,
+                0.931,
+                27.42
+              ]
+            },
+            {
+              "time": 0.9667,
+              "value": -35.9,
+              "curve": [
+                1.003,
+                -8.88,
+                1.047,
+                27.97
+              ]
+            },
+            {
+              "time": 1.1333,
+              "value": 27.97,
+              "curve": [
+                1.211,
+                27.97,
+                1.269,
+                -6.4
+              ]
+            },
+            {
+              "time": 1.3028,
+              "value": -35.9,
+              "curve": [
+                1.322,
+                -24.83,
+                1.367,
+                -22.84
+              ]
+            },
+            {
+              "time": 1.4,
+              "value": -21.67,
+              "curve": [
+                1.401,
+                -21.64,
+                1.481,
+                -23.62
+              ]
+            },
+            {
+              "time": 1.5,
+              "value": -34.99
+            }
+          ]
+        },
+        "开光_c": {
+          "scale": [
+            {
+              "x": 0.293,
+              "y": 0.293,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "x": 0.293,
+              "y": 0.293,
+              "curve": [
+                0.482,
+                0.555,
+                0.544,
+                1.079,
+                0.482,
+                0.776,
+                0.544,
+                1.742
+              ]
+            },
+            {
+              "time": 0.6,
+              "x": 1.079,
+              "y": 1.742,
+              "curve": [
+                0.689,
+                1.079,
+                0.778,
+                0.859,
+                0.689,
+                1.742,
+                0.778,
+                0.859
+              ]
+            },
+            {
+              "time": 0.8667,
+              "x": 0.859,
+              "y": 0.859,
+              "curve": [
+                0.989,
+                0.859,
+                1.111,
+                0.953,
+                0.989,
+                0.859,
+                1.111,
+                0.953
+              ]
+            },
+            {
+              "time": 1.2333
+            }
+          ]
+        },
+        "lig": {
+          "scale": [
+            {
+              "time": 0.5
+            },
+            {
+              "time": 0.6667,
+              "x": 1.903,
+              "y": 1.903
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {
+          "time": 0.9,
+          "offsets": [
+            {
+              "slot": "果",
+              "offset": 11
+            },
+            {
+              "slot": "果2",
+              "offset": 11
+            },
+            {
+              "slot": "果3",
+              "offset": 11
+            }
+          ]
+        }
+      ]
+    },
+    "b": {
+      "slots": {
+        "a_光_a": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "a_光_b": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "a_光_c": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "B_光_a": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "B_光_b": {
+          "rgba": [
+            {
+              "color": "ffffff7a"
+            }
+          ]
+        },
+        "lig": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "开光_a": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "开光_b": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "开光_c": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "开光_d": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "文件夹19": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "果": {
+          "attachment": [
+            {
+              "name": "果"
+            }
+          ]
+        },
+        "果2": {
+          "attachment": [
+            {
+              "name": "果"
+            }
+          ]
+        },
+        "果3": {
+          "attachment": [
+            {
+              "name": "果"
+            }
+          ]
+        },
+        "箱关": {
+          "attachment": [
+            {}
+          ]
+        },
+        "箱开": {
+          "attachment": [
+            {
+              "name": "箱开"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "封": {
+          "scale": [
+            {
+              "x": 1.663,
+              "y": 1.663
+            }
+          ]
+        },
+        "light": {
+          "scale": [
+            {
+              "x": 1.313,
+              "y": 1.313
+            }
+          ]
+        },
+        "箱": {
+          "scale": [
+            {}
+          ]
+        },
+        "箱关": {
+          "scale": [
+            {}
+          ]
+        },
+        "果3": {
+          "rotate": [
+            {
+              "value": -308.73
+            }
+          ],
+          "translatex": [
+            {
+              "value": -14.88
+            }
+          ],
+          "translatey": [
+            {
+              "value": -43.13
+            }
+          ]
+        },
+        "果2": {
+          "rotate": [
+            {
+              "value": 264.68
+            }
+          ],
+          "translatex": [
+            {
+              "value": 64.17
+            }
+          ],
+          "translatey": [
+            {
+              "value": -36.69
+            }
+          ]
+        },
+        "果": {
+          "rotate": [
+            {
+              "value": 492.75
+            }
+          ],
+          "translatex": [
+            {
+              "value": -101.13
+            }
+          ],
+          "translatey": [
+            {
+              "value": -34.99
+            }
+          ]
+        },
+        "开光_c": {
+          "scale": [
+            {}
+          ]
+        },
+        "lig": {
+          "scale": [
+            {
+              "x": 1.903,
+              "y": 1.903
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {
+          "offsets": [
+            {
+              "slot": "果",
+              "offset": 11
+            },
+            {
+              "slot": "果2",
+              "offset": 11
+            },
+            {
+              "slot": "果3",
+              "offset": 11
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "extra": {
+    "light2": {
+      "rootBoneName": "light2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -5.221631303942134,
+          "scaleXCenter": 0,
+          "rotateFreq": 2,
+          "rotateAmp": 5,
+          "rotateOctaves": 0,
+          "rotateDelay": -0.26533222352760044
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 5.071942612929972,
+          "scaleXCenter": 0,
+          "rotateFreq": 2,
+          "rotateAmp": 5,
+          "rotateOctaves": 0,
+          "rotateDelay": 0.18576776839319784
+        }
+      }
+    },
+    "a_光_a": {
+      "rootBoneName": "a_光_a",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 2.4507648550656995,
+          "moveXCenter": 0,
+          "moveXSeed": 7987.806452183362,
+          "scaleXFreq": 0.5,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 3.6500576970474476,
+          "scaleXCenter": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": -5.588405966428826,
+          "moveXCenter": 0,
+          "moveXSeed": 7984.072083089948,
+          "scaleXFreq": 0.5,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -2.3075631331703863,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "a_光_b": {
+      "rootBoneName": "a_光_b",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 1.3264532821473658,
+          "moveXCenter": 0,
+          "moveXSeed": 7989.127633246057,
+          "scaleXFreq": 0.5,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -5.295426542116293,
+          "scaleXCenter": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 2.5724071970705777,
+          "moveXCenter": 0,
+          "moveXSeed": 7985.558951163434,
+          "scaleXFreq": 0.5,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 2.709294114076497,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "封2wiggle": {
+      "rootBoneName": "封2wiggle",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveYFreq": 2,
+          "moveYAmp": 5,
+          "moveYOctaves": 0,
+          "moveYDelay": 4.712410303885616,
+          "moveYCenter": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveYFreq": 2,
+          "moveYAmp": 5,
+          "moveYOctaves": 0,
+          "moveYDelay": 0,
+          "moveYCenter": 0
+        }
+      }
+    },
+    "开光_a": {
+      "rootBoneName": "开光_a",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 0.7,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 3.2,
+          "scaleXCenter": 0,
+          "rotateFreq": 1,
+          "rotateAmp": 10,
+          "rotateOctaves": 0,
+          "rotateDelay": 0
+        }
+      }
+    },
+    "开光_c2": {
+      "rootBoneName": "开光_c2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 0.7,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -3.5889871299095057,
+          "scaleXCenter": 0,
+          "rotateFreq": 1,
+          "rotateAmp": 10,
+          "rotateOctaves": 0,
+          "rotateDelay": 0.10254255221851669
+        }
+      }
+    },
+    "开光_b": {
+      "rootBoneName": "开光_b",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 0.7,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -6.0123560150733315,
+          "scaleXCenter": 0,
+          "rotateFreq": 1,
+          "rotateAmp": 10,
+          "rotateOctaves": 0,
+          "rotateDelay": -0.27705773974296816
+        }
+      }
+    },
+    "开光_d": {
+      "rootBoneName": "开光_d",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 0.7,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -5.236692808756205,
+          "scaleXCenter": 0,
+          "rotateFreq": 1,
+          "rotateAmp": 10,
+          "rotateOctaves": 0,
+          "rotateDelay": 0.23931255621334613
+        }
+      }
+    }
+  },
+  "extraSlot": {},
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

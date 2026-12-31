@@ -1,0 +1,13 @@
+loading_bar.png
+size:778,260
+filter:Linear,Linear
+bai
+bounds:446,4,320,58
+offsets:2,2,324,62
+bar
+bounds:0,0,440,62
+bg
+bounds:0,198,778,62
+tex
+bounds:0,68,776,124
+offsets:2,2,780,128

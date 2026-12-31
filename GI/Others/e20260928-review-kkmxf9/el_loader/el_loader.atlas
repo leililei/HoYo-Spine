@@ -1,0 +1,9 @@
+el_loader.png
+	size: 1024, 64
+	filter: MipMapLinearLinear, MipMapLinearLinear
+	scale: 0.7
+bg
+	bounds: 2, 33, 557, 20
+xx
+	bounds: 561, 2, 51, 52
+	rotate: 90

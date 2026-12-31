@@ -1,0 +1,63 @@
+p3_flower_R.png
+	size: 2048, 512
+	filter: MipMapLinearLinear, MipMapLinearLinear
+小花前_1
+	bounds: 938, 312, 40, 16
+	offsets: 1, 1, 42, 18
+小花前_2
+	bounds: 597, 310, 38, 18
+	offsets: 1, 1, 40, 20
+小花前_3
+	bounds: 1591, 180, 69, 21
+	offsets: 1, 1, 71, 23
+小花前_4
+	bounds: 882, 305, 48, 23
+	offsets: 1, 2, 50, 26
+小花前_5
+	bounds: 1911, 248, 50, 22
+	offsets: 1, 1, 52, 24
+小花前_6
+	bounds: 994, 293, 70, 35
+	offsets: 1, 1, 72, 37
+花中1_1
+	bounds: 1399, 20, 337, 308
+	rotate: 180
+花中1_2
+	bounds: 640, 105, 371, 223
+花中2_1
+	bounds: 936, 23, 305, 296
+	rotate: 270
+花中5_4
+	bounds: 377, 90, 329, 238
+花中6_1
+	bounds: 1834, 0, 214, 260
+花中7_10
+	bounds: 351, 18, 128, 159
+花中7_11
+	bounds: 1907, 270, 110, 58
+	offsets: 2, 1, 113, 60
+花中7_12
+	bounds: 706, 2, 167, 107
+	offsets: 1, 1, 170, 109
+花中7_13
+	bounds: 1171, 72, 74, 47
+	offsets: 1, 1, 77, 50
+花中7_15
+	bounds: 684, 208, 73, 38
+	offsets: 1, 1, 75, 40
+花中7_16
+	bounds: 1873, 111, 73, 64
+	offsets: 1, 1, 75, 66
+花中7_2
+	bounds: 0, 87, 377, 241
+	offsets: 2, 1, 381, 243
+花中7_3
+	bounds: 1757, 82, 246, 155
+	offsets: 1, 0, 247, 155
+	rotate: 90
+花中7_9
+	bounds: 1592, 201, 191, 127
+	offsets: 1, 1, 193, 129
+花前_5
+	bounds: 1232, 25, 303, 213
+	rotate: 90

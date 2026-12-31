@@ -1,0 +1,13 @@
+m_tizi_start.png
+size:108,177
+filter:Linear,Linear
+scale:0.25
+光_A
+bounds:0,73,104,104
+offsets:2,2,108,108
+光_B
+bounds:73,32,35,35
+offsets:2,2,39,39
+光_C
+bounds:0,0,67,67
+offsets:2,2,71,71

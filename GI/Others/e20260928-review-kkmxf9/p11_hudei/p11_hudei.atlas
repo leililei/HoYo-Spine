@@ -1,0 +1,16 @@
+p11_hudei.png
+size:120,88
+filter:Linear,Linear
+scale:0.35
+L
+bounds:1,1,86,86
+offsets:9,9,104,104
+fd_A
+bounds:89,3,8,26
+offsets:2,2,12,30
+fd_B
+bounds:89,30,21,21
+offsets:2,0,24,22
+fd_C
+bounds:89,50,30,37
+offsets:2,2,32,39

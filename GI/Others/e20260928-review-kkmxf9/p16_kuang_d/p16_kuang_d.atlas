@@ -1,0 +1,52 @@
+p16_kuang_d.png
+	size: 1501, 776
+	filter: Linear, Linear
+	scale: 0.35
+bg_b
+	bounds: 1279, 139, 149, 174
+	offsets: 0, 3, 149, 177
+bg_c
+	bounds: 558, 98, 547, 676
+	offsets: 17, 17, 581, 710
+pop_a
+	bounds: 98, 16, 93, 72
+	offsets: 17, 17, 127, 106
+pop_b
+	bounds: 393, 30, 55, 58
+	offsets: 17, 18, 89, 93
+pop_c
+	bounds: 2, 12, 94, 76
+	offsets: 17, 17, 128, 110
+pop_d
+	bounds: 450, 47, 43, 41
+	offsets: 18, 17, 78, 75
+pop_e
+	bounds: 310, 16, 81, 69
+	offsets: 17, 17, 116, 103
+夜鸦_a
+	bounds: 495, 48, 33, 40
+	offsets: 17, 17, 67, 74
+夜鸦_b
+	bounds: 1107, 2, 170, 390
+	offsets: 17, 18, 205, 425
+夜鸦_c
+	bounds: 450, 7, 43, 38
+	offsets: 17, 17, 77, 72
+夜鸦_d
+	bounds: 1107, 394, 203, 380
+	offsets: 17, 17, 237, 414
+框
+	bounds: 2, 90, 554, 684
+	offsets: 17, 17, 588, 718
+火_a
+	bounds: 193, 3, 116, 85
+	offsets: 10, 13, 139, 110
+火_b
+	bounds: 1279, 19, 77, 118
+	offsets: 14, 14, 105, 146
+火_c
+	bounds: 1279, 228, 220, 220
+	offsets: 10, 9, 240, 248
+火_d
+	bounds: 532, 3, 67, 93
+	offsets: 14, 12, 96, 115

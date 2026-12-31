@@ -1,0 +1,89 @@
+main_shou.png
+	size: 727, 1206
+	filter: Linear, Linear
+	scale: 0.25
+空_右边_a
+	bounds: 2, 522, 316, 421
+	offsets: 0, 0, 316, 577
+	rotate: 90
+空_右边_b
+	bounds: 344, 170, 99, 220
+	rotate: 90
+空_右边_c
+	bounds: 393, 1005, 199, 258
+	rotate: 90
+空_右边_d
+	bounds: 507, 48, 135, 121
+	rotate: 180
+空_右边_e
+	bounds: 551, 13, 118, 126
+	rotate: 180
+空_右边_f
+	bounds: 312, 90, 119, 145
+	rotate: 90
+空_左边_a
+	bounds: 2, 745, 365, 459
+空_左边_b
+	bounds: 611, 924, 100, 234
+	rotate: 180
+空_左边_c
+	bounds: 342, 666, 266, 217
+	offsets: 0, 0, 266, 220
+	rotate: 270
+空_左边_d
+	bounds: 2, 530, 166, 137
+	offsets: 0, 1, 166, 138
+空_左边_e
+	bounds: 213, 52, 120, 130
+	rotate: 90
+空_左边_f
+	bounds: 2, 77, 151, 144
+	offsets: 0, 1, 151, 145
+	rotate: 180
+粒子a
+	bounds: 2, 313, 285, 213
+	offsets: 7, 6, 298, 225
+粒子b
+	bounds: 528, 270, 159, 173
+	offsets: 6, 2, 168, 181
+荧_右手_a
+	bounds: 2, 843, 129, 126
+荧_右手_b
+	bounds: 308, 264, 262, 335
+	rotate: 180
+荧_右手_c
+	bounds: 134, 215, 103, 223
+	rotate: 90
+荧_右手_d
+	bounds: 501, 737, 183, 188
+荧_右手_f
+	bounds: 560, 130, 138, 153
+	offsets: 0, 2, 138, 155
+	rotate: 90
+荧_右手_g
+	bounds: 331, 21, 120, 132
+	rotate: 270
+荧_右手_h
+	bounds: 2, 15, 131, 128
+	rotate: 270
+荧_右手_i
+	bounds: 499, 83, 127, 124
+荧_左手_a
+	bounds: 250, 875, 264, 329
+	rotate: 180
+荧_左手_b
+	bounds: 630, 486, 95, 222
+	rotate: 180
+荧_左手_c
+	bounds: 484, 542, 184, 181
+荧_左手_d
+	bounds: 2, 140, 188, 169
+	rotate: 180
+荧_左手_e
+	bounds: 154, 83, 117, 158
+	rotate: 90
+荧_左手_f
+	bounds: 595, 2, 120, 127
+	rotate: 90
+荧_左手_g
+	bounds: 515, 928, 77, 60

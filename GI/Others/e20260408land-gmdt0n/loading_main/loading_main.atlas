@@ -1,0 +1,54 @@
+loading_main.png
+	size: 2048, 2048
+	filter: Linear, Linear
+stara
+	bounds: 1556, 445, 46, 83
+	rotate: 90
+starb
+	bounds: 1331, 372, 51, 82
+	rotate: 90
+starc
+	bounds: 1283, 893, 29, 46
+	rotate: 90
+stard
+	bounds: 514, 174, 25, 43
+图层 30
+	bounds: 514, 288, 167, 120
+	rotate: 90
+图层 31
+	bounds: 514, 227, 91, 51
+图层 32
+	bounds: 1331, 433, 215, 58
+图层 33
+	bounds: 1122, 348, 516, 199
+	rotate: 90
+图层 34
+	bounds: 5, 5, 591, 104
+图层 35
+	bounds: 5, 119, 499, 336
+图层 36
+	bounds: 1730, 1624, 284, 412
+图层 37
+	bounds: 1283, 932, 659, 71
+	rotate: 90
+图层 38
+	bounds: 5, 465, 659, 399
+射线
+	bounds: 5, 874, 1268, 1162
+	offsets: 0, 7, 1311, 1184
+组 22
+	bounds: 1331, 501, 355, 132
+组 26
+	bounds: 1283, 1601, 437, 435
+虚线a
+	bounds: 1364, 887, 301, 324
+	offsets: 0, 0, 301, 326
+	rotate: 90
+虚线b
+	bounds: 674, 495, 369, 438
+	offsets: 0, 1, 369, 439
+	rotate: 90
+虚线c
+	bounds: 1331, 643, 328, 234
+虚线d
+	bounds: 1364, 1198, 328, 393

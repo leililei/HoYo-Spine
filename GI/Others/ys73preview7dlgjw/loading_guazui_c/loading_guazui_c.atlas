@@ -1,0 +1,15 @@
+loading_guazui_c.png
+size:150,307
+filter:Linear,Linear
+loading_guazui_s
+bounds:0,0,47,98
+rotate:90
+x_a
+bounds:104,23,21,24
+offsets:5,5,31,34
+x_b
+bounds:131,29,16,18
+offsets:5,5,26,28
+x_c
+bounds:0,53,150,254
+offsets:5,5,160,264

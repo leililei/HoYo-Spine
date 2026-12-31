@@ -1,0 +1,379 @@
+{
+  "skeleton": {
+    "hash": "BByhTOOO1Mw",
+    "spine": "4.2.43",
+    "x": -118.82,
+    "y": -415.8,
+    "width": 237.65,
+    "height": 831.6
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "icon_A",
+      "parent": "root",
+      "x": -259.83,
+      "y": 1140.04
+    },
+    {
+      "name": "icon_B",
+      "parent": "root",
+      "x": 183.37,
+      "y": 1106.29
+    },
+    {
+      "name": "icon_C",
+      "parent": "root",
+      "x": -65.32,
+      "y": 703.87
+    },
+    {
+      "name": "icon_D",
+      "parent": "root",
+      "x": -107.56,
+      "y": 218.6
+    },
+    {
+      "name": "icon_E",
+      "parent": "root",
+      "x": 53.26,
+      "y": 45.92
+    },
+    {
+      "name": "icon_F",
+      "parent": "root",
+      "x": -278.21,
+      "y": -832.49
+    },
+    {
+      "name": "icon_H",
+      "parent": "root",
+      "x": 23.72,
+      "y": -1139.41
+    },
+    {
+      "name": "icon_G",
+      "parent": "root",
+      "x": 277.4,
+      "y": -1070.37
+    }
+  ],
+  "slots": [
+    {
+      "name": "icon_H",
+      "bone": "icon_H",
+      "attachment": "icon_H"
+    },
+    {
+      "name": "icon_G",
+      "bone": "icon_G",
+      "attachment": "icon_G"
+    },
+    {
+      "name": "icon_F",
+      "bone": "icon_F",
+      "attachment": "icon_F"
+    },
+    {
+      "name": "icon_E",
+      "bone": "icon_E",
+      "attachment": "icon_E"
+    },
+    {
+      "name": "icon_D",
+      "bone": "icon_D",
+      "attachment": "icon_D"
+    },
+    {
+      "name": "icon_C",
+      "bone": "icon_C",
+      "attachment": "icon_C"
+    },
+    {
+      "name": "icon_B",
+      "bone": "icon_B",
+      "attachment": "icon_B"
+    },
+    {
+      "name": "icon_A",
+      "bone": "icon_A",
+      "attachment": "icon_A"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "icon_A": {
+          "icon_A": {
+            "x": -2.67,
+            "y": -3.54,
+            "width": 88,
+            "height": 103
+          }
+        },
+        "icon_B": {
+          "icon_B": {
+            "x": 0.13,
+            "y": -3.79,
+            "width": 70,
+            "height": 75
+          }
+        },
+        "icon_C": {
+          "icon_C": {
+            "x": -2.18,
+            "y": -7.37,
+            "width": 78,
+            "height": 89
+          }
+        },
+        "icon_D": {
+          "icon_D": {
+            "x": -0.44,
+            "y": 3.4,
+            "width": 115,
+            "height": 126
+          }
+        },
+        "icon_E": {
+          "icon_E": {
+            "x": -0.26,
+            "y": 0.08,
+            "width": 159,
+            "height": 192
+          }
+        },
+        "icon_F": {
+          "icon_F": {
+            "x": -2.29,
+            "y": -1.01,
+            "width": 118,
+            "height": 121
+          }
+        },
+        "icon_G": {
+          "icon_G": {
+            "x": -0.4,
+            "y": -1.63,
+            "width": 125,
+            "height": 130
+          }
+        },
+        "icon_H": {
+          "icon_H": {
+            "x": 0.78,
+            "y": -5.59,
+            "width": 80,
+            "height": 86
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {}
+  },
+  "extra": {
+    "icon_A": {
+      "rootBoneName": "icon_A",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 0,
+          "moveXCenter": 0,
+          "moveXSeed": 5910,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_B": {
+      "rootBoneName": "icon_B",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 1.9245119075934316,
+          "moveXCenter": 0,
+          "moveXSeed": 5915.215017460901,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -3.9705014433119916,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_C": {
+      "rootBoneName": "icon_C",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 2.69728774784531,
+          "moveXCenter": 0,
+          "moveXSeed": 5911.95027582953,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 6.0076204686750225,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_D": {
+      "rootBoneName": "icon_D",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": -4.579147293710634,
+          "moveXCenter": 0,
+          "moveXSeed": 5905.961050915848,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 6.244095865258352,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_E": {
+      "rootBoneName": "icon_E",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": -3.185038300535859,
+          "moveXCenter": 0,
+          "moveXSeed": 5911.245868096694,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -3.71118807299747,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_G": {
+      "rootBoneName": "icon_G",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 3.6364895156528982,
+          "moveXCenter": 0,
+          "moveXSeed": 5907.5014791544745,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -1.3094443193672394,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_F": {
+      "rootBoneName": "icon_F",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": 6.11266478905381,
+          "moveXCenter": 0,
+          "moveXSeed": 5906.421263641711,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -4.022171841135036,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_H": {
+      "rootBoneName": "icon_H",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 20,
+          "moveXOctaves": 0,
+          "moveXDelay": -5.655271794906536,
+          "moveXCenter": 0,
+          "moveXSeed": 5913.6277824452145,
+          "scaleXFreq": 0.6,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0.19355639618839926,
+          "scaleXCenter": 0
+        }
+      }
+    }
+  },
+  "extraSlot": {},
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

@@ -1,0 +1,17 @@
+p15_yun.png
+size:1059,921
+filter:Linear,Linear
+scale:0.35
+云层1
+bounds:580,8,403,161
+offsets:0,0,416,203
+rotate:180
+云层2
+bounds:1,724,931,196
+云层3
+bounds:1,362,1057,384
+offsets:0,0,1057,399
+rotate:180
+云层4
+bounds:1,1,942,359
+offsets:0,0,942,385

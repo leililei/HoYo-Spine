@@ -1,0 +1,17 @@
+p6_shan.png
+size:545,1034
+filter:Linear,Linear
+scale:0.35
+山空
+bounds:0,333,545,701
+offsets:3,3,552,707
+山荧
+bounds:0,0,329,357
+offsets:3,3,335,363
+rotate:90
+草_a
+bounds:361,179,32,63
+草_b
+bounds:361,125,25,50
+草_c
+bounds:361,246,43,83

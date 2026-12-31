@@ -1,0 +1,14 @@
+loading_qiqiu_a.png
+size:281,449
+filter:Linear,Linear
+scale:0.7
+q_a
+bounds:3,0,201,212
+offsets:2,3,207,217
+q_b
+bounds:0,143,243,306
+offsets:2,3,245,309
+q_c
+bounds:170,206,111,243
+offsets:0,1,112,244
+rotate:180

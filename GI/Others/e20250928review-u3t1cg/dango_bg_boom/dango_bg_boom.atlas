@@ -1,0 +1,10 @@
+dango_bg_boom.png
+size:1483,912
+filter:Linear,Linear
+scale:0.6
+a
+bounds:0,0,1483,912
+offsets:0,4,1483,916
+b
+bounds:1073,798,114,114
+offsets:5,5,123,123

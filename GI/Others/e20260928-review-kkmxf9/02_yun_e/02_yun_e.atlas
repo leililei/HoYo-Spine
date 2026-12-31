@@ -1,0 +1,9 @@
+02_yun_e.png
+	size: 542, 365
+	filter: Linear, Linear
+y_A
+	bounds: 2, 2, 375, 193
+	offsets: 42, 38, 453, 268
+y_B
+	bounds: 2, 150, 538, 213
+	offsets: 47, 169, 634, 423

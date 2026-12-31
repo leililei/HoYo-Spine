@@ -1,0 +1,17 @@
+loading_xx_top.png
+size:171,309
+filter:Linear,Linear
+main_xx_b
+bounds:110,0,55,61
+offsets:10,10,75,81
+rotate:90
+main_xx_c
+bounds:0,143,160,166
+offsets:10,10,180,186
+main_xx_d
+bounds:110,61,61,76
+offsets:10,10,81,96
+main_xx_e
+bounds:0,37,100,104
+offsets:10,10,120,124
+rotate:90

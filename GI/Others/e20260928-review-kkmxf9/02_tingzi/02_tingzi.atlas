@@ -1,0 +1,107 @@
+02_tingzi.png
+	size: 1831, 495
+	filter: Linear, Linear
+	scale: 0.35
+亭
+	bounds: 122, 29, 464, 646
+	offsets: 2, 1, 467, 648
+	rotate: 90
+底2
+	bounds: 770, 2, 491, 253
+	offsets: 2, 1, 494, 256
+	rotate: 90
+杆A_a
+	bounds: 87, 104, 19, 59
+杆A_b
+	bounds: 2, 194, 16, 61
+	offsets: 0, 0, 16, 62
+杆A_c
+	bounds: 2, 340, 13, 63
+杆A_d
+	bounds: 1588, 346, 82, 37
+	offsets: 1, 1, 85, 39
+杆A_e
+	bounds: 55, 10, 52, 80
+杆A_f
+	bounds: 1661, 324, 104, 159
+	offsets: 1, 0, 105, 159
+	rotate: 90
+杆A_g
+	bounds: 1595, 3, 98, 178
+	offsets: 1, 0, 99, 178
+	rotate: 180
+杆A_h
+	bounds: 1754, 3, 67, 179
+	offsets: 1, 1, 84, 181
+	rotate: 180
+杆A_i
+	bounds: 53, 165, 67, 295
+	offsets: 1, 2, 69, 298
+杆A_j
+	bounds: 1668, 384, 109, 161
+	rotate: 90
+杆A_k
+	bounds: 1681, 183, 103, 171
+	offsets: 3, 0, 106, 172
+	rotate: 180
+杆A_l
+	bounds: 1695, 11, 83, 180
+	rotate: 180
+杆B_a
+	bounds: 2, 291, 19, 59
+杆B_b
+	bounds: 2, 242, 16, 62
+杆B_c
+	bounds: 2, 405, 13, 63
+杆B_d
+	bounds: 1565, 87, 85, 39
+杆B_e
+	bounds: 2, 9, 52, 81
+	offsets: 0, 0, 52, 107
+杆B_f
+	bounds: 1483, 400, 93, 193
+	rotate: 90
+杆B_g
+	bounds: 1620, 128, 93, 196
+	rotate: 180
+杆B_h
+	bounds: 1717, 5, 91, 180
+	offsets: 0, 0, 91, 181
+	rotate: 180
+杆B_i
+	bounds: 2, 165, 71, 328
+	offsets: 0, 0, 139, 328
+杆B_j
+	bounds: 1556, 428, 65, 190
+	rotate: 90
+杆B_k
+	bounds: 1646, 8, 79, 188
+	rotate: 180
+杆B_l
+	bounds: 1677, 6, 65, 196
+	rotate: 180
+灌木_a
+	bounds: 1459, 294, 143, 127
+	rotate: 90
+灌木_b
+	bounds: 1289, 2, 290, 130
+	rotate: 90
+灌木后_a
+	bounds: 1561, 128, 216, 107
+	rotate: 90
+灌木后_b
+	bounds: 2, 92, 83, 71
+石头云
+	bounds: 1025, 2, 414, 262
+	offsets: 1, 2, 416, 265
+	rotate: 90
+神瞳
+	bounds: 1421, 10, 130, 142
+	offsets: 1, 2, 132, 145
+	rotate: 90
+神瞳_发光
+	bounds: 1421, 142, 138, 150
+	offsets: 5, 5, 148, 160
+神瞳_发光B
+	bounds: 1289, 294, 168, 168
+	offsets: 10, 10, 188, 188

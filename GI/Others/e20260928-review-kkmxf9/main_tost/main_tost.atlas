@@ -1,0 +1,13 @@
+main_tost.png
+size:441,204
+filter:Linear,Linear
+scale:0.7
+t_a
+bounds:13,0,424,112
+rotate:180
+t_b
+bounds:0,193,12,11
+offsets:7,7,26,25
+t_c
+bounds:0,110,441,94
+offsets:2,0,445,94

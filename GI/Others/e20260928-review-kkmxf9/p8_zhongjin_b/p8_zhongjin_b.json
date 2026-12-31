@@ -1,0 +1,366 @@
+{
+  "skeleton": {
+    "hash": "CfsAnIRY27U",
+    "spine": "4.2.43",
+    "x": -209.65,
+    "y": -144.2,
+    "width": 419.3,
+    "height": 288.4
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "环",
+      "parent": "root",
+      "x": -232.76,
+      "y": 268,
+      "scaleY": 0.443
+    },
+    {
+      "name": "环2",
+      "parent": "环",
+      "y": -41.65,
+      "scaleY": 1.1289
+    },
+    {
+      "name": "石",
+      "parent": "root",
+      "x": -234.55,
+      "y": 258.22
+    },
+    {
+      "name": "环正_B",
+      "parent": "环2",
+      "x": 8.85,
+      "y": -74.05
+    },
+    {
+      "name": "环正_A",
+      "parent": "环2",
+      "x": -86.72,
+      "y": -14.64
+    },
+    {
+      "name": "环正_C",
+      "parent": "环2",
+      "x": 92.03,
+      "y": 8.45
+    }
+  ],
+  "slots": [
+    {
+      "name": "龙骨右",
+      "bone": "root",
+      "attachment": "龙骨右"
+    },
+    {
+      "name": "石",
+      "bone": "石",
+      "attachment": "石"
+    },
+    {
+      "name": "环",
+      "bone": "root"
+    },
+    {
+      "name": "正圈",
+      "bone": "环2"
+    },
+    {
+      "name": "环正_H",
+      "bone": "环2",
+      "attachment": "环正_H"
+    },
+    {
+      "name": "环正_G",
+      "bone": "环2",
+      "attachment": "环正_G"
+    },
+    {
+      "name": "环正_F",
+      "bone": "环2",
+      "attachment": "环正_F"
+    },
+    {
+      "name": "环正_E",
+      "bone": "环2",
+      "attachment": "环正_E"
+    },
+    {
+      "name": "环正_D",
+      "bone": "环2",
+      "attachment": "环正_D"
+    },
+    {
+      "name": "环正_C",
+      "bone": "环正_C",
+      "attachment": "环正_C"
+    },
+    {
+      "name": "环正_B",
+      "bone": "环正_B",
+      "attachment": "环正_B"
+    },
+    {
+      "name": "环正_A",
+      "bone": "环正_A",
+      "attachment": "环正_A"
+    },
+    {
+      "name": "石2",
+      "bone": "石",
+      "attachment": "石"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "环正_A": {
+          "环正_A": {
+            "x": -2.62,
+            "y": 0.31,
+            "width": 45,
+            "height": 49
+          }
+        },
+        "环正_B": {
+          "环正_B": {
+            "x": 3.33,
+            "y": -2.13,
+            "width": 58,
+            "height": 52
+          }
+        },
+        "环正_C": {
+          "环正_C": {
+            "x": -0.59,
+            "y": -0.97,
+            "width": 38,
+            "height": 49
+          }
+        },
+        "环正_D": {
+          "环正_D": {
+            "x": 58.5,
+            "y": 54,
+            "width": 85,
+            "height": 96
+          }
+        },
+        "环正_E": {
+          "环正_E": {
+            "x": 67,
+            "y": -40,
+            "width": 78,
+            "height": 74
+          }
+        },
+        "环正_F": {
+          "环正_F": {
+            "x": -52,
+            "y": -56,
+            "width": 84,
+            "height": 72
+          }
+        },
+        "环正_G": {
+          "环正_G": {
+            "x": -70,
+            "y": 34,
+            "width": 68,
+            "height": 88
+          }
+        },
+        "环正_H": {
+          "环正_H": {
+            "x": -18.5,
+            "y": 77,
+            "width": 59,
+            "height": 36
+          }
+        },
+        "石": {
+          "石": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              0.63527,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0.63527,
+              0,
+              0,
+              1,
+              0
+            ],
+            "triangles": [
+              0,
+              3,
+              4,
+              0,
+              4,
+              5,
+              2,
+              3,
+              0,
+              2,
+              0,
+              1
+            ],
+            "vertices": [
+              73.55,
+              -10.15,
+              73.55,
+              -61.22,
+              -68.45,
+              -61.22,
+              -68.45,
+              -10.15,
+              -68.45,
+              78.78,
+              73.55,
+              78.78
+            ],
+            "hull": 6
+          }
+        },
+        "石2": {
+          "石": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              0.63527,
+              0,
+              0.63527,
+              0,
+              0,
+              1,
+              0
+            ],
+            "triangles": [
+              0,
+              1,
+              2,
+              0,
+              2,
+              3
+            ],
+            "vertices": [
+              73.55,
+              -10.15,
+              -68.45,
+              -10.15,
+              -68.45,
+              78.78,
+              73.55,
+              78.78
+            ],
+            "hull": 4
+          }
+        },
+        "龙骨右": {
+          "龙骨右": {
+            "width": 1198,
+            "height": 824
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {}
+  },
+  "extra": {
+    "环2": {
+      "rootBoneName": "环2",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "rotateSpeed": -0.05
+        }
+      }
+    },
+    "环正_B": {
+      "rootBoneName": "环正_B",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 2,
+          "moveXAmp": 5,
+          "moveXOctaves": 0,
+          "moveXDelay": 0,
+          "moveXCenter": 0,
+          "moveXSeed": 8590
+        }
+      }
+    },
+    "环正_A": {
+      "rootBoneName": "环正_A",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "rotateSpeed": -0.05
+        }
+      }
+    },
+    "环正_C": {
+      "rootBoneName": "环正_C",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "rotateSpeed": -0.05
+        }
+      }
+    },
+    "石": {
+      "rootBoneName": "石",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveYFreq": 3,
+          "moveYAmp": 8,
+          "moveYOctaves": 0,
+          "moveYDelay": 0,
+          "moveYCenter": 0
+        }
+      }
+    }
+  },
+  "extraSlot": {},
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

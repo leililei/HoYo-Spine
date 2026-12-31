@@ -1,0 +1,77 @@
+p14_longpu.png
+	size: 551, 505
+	filter: Linear, Linear
+	scale: 0.35
+头
+	bounds: 2, 28, 185, 208
+	offsets: 0, 0, 186, 208
+	rotate: 180
+尾巴条
+	bounds: 442, 405, 107, 98
+	offsets: 0, 0, 109, 100
+尾巴球
+	bounds: 351, 8, 104, 104
+	offsets: 3, 3, 110, 110
+影子
+	bounds: 322, 442, 120, 40
+	offsets: 3, 3, 126, 46
+手
+	bounds: 103, 210, 67, 51
+	offsets: 0, 1, 68, 53
+	rotate: 270
+星星a
+	bounds: 495, 219, 46, 67
+	offsets: 3, 4, 52, 75
+星星b
+	bounds: 34, 5, 24, 34
+	offsets: 3, 3, 30, 40
+框
+	bounds: 390, 326, 114, 86
+	offsets: 6, 6, 126, 98
+	rotate: 90
+点点装饰
+	bounds: 2, 123, 316, 314
+球_A
+	bounds: 319, 114, 104, 104
+	offsets: 3, 3, 110, 110
+球_C
+	bounds: 390, 220, 104, 103
+	offsets: 3, 3, 110, 109
+	rotate: 90
+球_纹理
+	bounds: 2, 439, 318, 64
+	offsets: 3, 3, 324, 70
+眼皮上
+	bounds: 259, 403, 30, 34
+	offsets: 3, 3, 36, 40
+眼皮下
+	bounds: 2, 13, 30, 33
+	offsets: 3, 3, 36, 39
+眼眶
+	bounds: 503, 3, 33, 54
+	offsets: 3, 3, 39, 60
+睁眼
+	bounds: 517, 59, 29, 48
+	offsets: 3, 3, 35, 54
+耳1
+	bounds: 188, 31, 81, 161
+	offsets: 3, 3, 87, 167
+	rotate: 90
+耳2
+	bounds: 295, 303, 93, 134
+	offsets: 3, 3, 99, 140
+腿1
+	bounds: 489, 302, 58, 101
+	offsets: 0, 1, 59, 102
+	rotate: 180
+腿2
+	bounds: 457, 2, 58, 101
+	offsets: 0, 1, 59, 102
+	rotate: 180
+赞
+	bounds: 319, 237, 59, 64
+	offsets: 3, 3, 65, 70
+身体
+	bounds: 439, 101, 117, 95
+	offsets: 1, 0, 118, 95
+	rotate: 90

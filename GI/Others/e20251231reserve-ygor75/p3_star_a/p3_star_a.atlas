@@ -1,0 +1,6 @@
+p3_star_a.png
+	size: 128, 256
+	filter: MipMapLinearLinear, MipMapLinearLinear
+p3_star_a
+	bounds: 0, 0, 79, 181
+	offsets: 0, 0, 79, 185

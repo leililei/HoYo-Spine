@@ -1,0 +1,23 @@
+p1_star.png
+	size: 512, 512
+	filter: MipMapLinearLinear, MipMapLinearLinear
+star1
+	bounds: 363, 87, 118, 211
+	offsets: 1, 1, 120, 213
+star2
+	bounds: 363, 13, 74, 141
+	offsets: 2, 2, 77, 144
+	rotate: 90
+star3
+	bounds: 0, 10, 123, 288
+	offsets: 1, 3, 125, 299
+star4
+	bounds: 123, 38, 127, 260
+	offsets: 1, 1, 129, 262
+star5
+	bounds: 250, 60, 113, 238
+	offsets: 1, 4, 115, 243
+star6
+	bounds: 250, 0, 60, 79
+	offsets: 1, 2, 62, 82
+	rotate: 90

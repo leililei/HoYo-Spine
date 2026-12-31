@@ -1,0 +1,117 @@
+{
+  "skeleton": {
+    "hash": "fM1FMAkbMVQ",
+    "spine": "4.2.43",
+    "x": -84.87,
+    "y": -175,
+    "width": 169.75,
+    "height": 350
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "光柱",
+      "parent": "root",
+      "x": -1.38,
+      "y": -391.05
+    },
+    {
+      "name": "上",
+      "parent": "root",
+      "x": 2.37,
+      "y": 138.43
+    }
+  ],
+  "slots": [
+    {
+      "name": "锚点",
+      "bone": "root",
+      "attachment": "锚点"
+    },
+    {
+      "name": "上",
+      "bone": "上",
+      "attachment": "上"
+    },
+    {
+      "name": "光柱",
+      "bone": "光柱",
+      "attachment": "光柱"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "上": {
+          "上": {
+            "x": 0.63,
+            "y": -27.43,
+            "width": 407,
+            "height": 778
+          }
+        },
+        "光柱": {
+          "光柱": {
+            "x": 32.88,
+            "y": 253.05,
+            "width": 410,
+            "height": 672
+          }
+        },
+        "锚点": {
+          "锚点": {
+            "y": -432,
+            "width": 485,
+            "height": 136
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {}
+  },
+  "extra": {
+    "上": {
+      "rootBoneName": "上",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveYFreq": 3,
+          "moveYAmp": 8,
+          "moveYOctaves": 0,
+          "moveYDelay": 0,
+          "moveYCenter": 0
+        }
+      }
+    }
+  },
+  "extraSlot": {
+    "光柱": {
+      "slotName": "光柱",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 2,
+          "delay": 0,
+          "min": 0.7,
+          "max": 1
+        }
+      }
+    }
+  },
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

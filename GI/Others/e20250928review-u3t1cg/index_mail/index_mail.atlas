@@ -1,0 +1,17 @@
+index_mail.png
+size:1333,1743
+filter:Linear,Linear
+mail
+bounds:0,917,1333,826
+印章
+bounds:0,0,169,162
+offsets:5,5,179,172
+彩带a
+bounds:271,2,118,122
+彩带b
+bounds:179,29,82,133
+纸
+bounds:0,172,1322,735
+offsets:5,5,1332,745
+装饰
+bounds:391,11,95,96

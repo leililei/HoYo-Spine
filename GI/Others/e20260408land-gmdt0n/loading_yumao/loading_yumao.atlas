@@ -1,0 +1,11 @@
+loading_yumao.png
+	size: 256, 128
+	filter: Linear, Linear
+羽毛a
+	bounds: 186, 64, 22, 29
+	offsets: 0, 0, 22, 30
+羽毛b
+	bounds: 125, 31, 51, 62
+羽毛c
+	bounds: 5, 5, 110, 88
+	offsets: 0, 0, 111, 89

@@ -1,0 +1,57 @@
+loading_huaban.png
+	size: 256, 256
+	filter: MipMapLinearLinear, MipMapLinearLinear
+粒子_1
+	bounds: 0, 81, 82, 56
+	offsets: 3, 2, 87, 60
+粒子_10
+	bounds: 102, 9, 31, 36
+	offsets: 2, 3, 35, 41
+	rotate: 90
+粒子_11
+	bounds: 204, 10, 28, 33
+	offsets: 2, 3, 33, 38
+	rotate: 90
+粒子_12
+	bounds: 62, 40, 45, 40
+	offsets: 2, 2, 49, 44
+粒子_13
+	bounds: 226, 46, 29, 30
+	offsets: 2, 3, 34, 35
+粒子_14
+	bounds: 107, 40, 41, 40
+	offsets: 2, 3, 46, 46
+粒子_15
+	bounds: 187, 38, 39, 38
+	offsets: 2, 3, 43, 44
+粒子_16
+	bounds: 170, 10, 28, 34
+	offsets: 3, 3, 33, 39
+	rotate: 90
+粒子_2
+	bounds: 161, 76, 71, 61
+	offsets: 2, 2, 75, 65
+粒子_3
+	bounds: 0, 25, 62, 56
+	offsets: 3, 2, 67, 61
+粒子_4
+	bounds: 82, 80, 79, 57
+	offsets: 3, 2, 85, 61
+粒子_5
+	bounds: 148, 38, 39, 38
+	offsets: 3, 2, 45, 42
+粒子_6
+	bounds: 0, 0, 25, 26
+	offsets: 3, 3, 31, 32
+	rotate: 90
+粒子_7
+	bounds: 62, 5, 35, 40
+	offsets: 2, 3, 40, 46
+	rotate: 90
+粒子_8
+	bounds: 232, 113, 24, 24
+	offsets: 2, 3, 28, 30
+粒子_9
+	bounds: 138, 8, 30, 32
+	offsets: 2, 3, 34, 38
+	rotate: 90

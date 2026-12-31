@@ -1,0 +1,8 @@
+loading_bar.png
+size:514,60
+filter:Linear,Linear
+a
+bounds:389,0,125,60
+barbg
+bounds:0,17,379,43
+offsets:1,1,381,45

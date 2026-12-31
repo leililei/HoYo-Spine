@@ -1,0 +1,68 @@
+p1_icon.png
+	size: 2048, 256
+	filter: MipMapLinearLinear, MipMapLinearLinear
+图层 2
+	bounds: 585, 11, 191, 191
+	offsets: 1, 1, 193, 193
+图层 3
+	bounds: 1557, 126, 75, 76
+	offsets: 2, 1, 78, 78
+图层 4
+	bounds: 1857, 160, 42, 42
+	offsets: 3, 3, 49, 48
+图层 5
+	bounds: 1632, 140, 62, 62
+	offsets: 3, 4, 68, 69
+图层 6 拷贝
+	bounds: 1297, 64, 138, 138
+	offsets: 1, 1, 140, 140
+图层 6 拷贝 2
+	bounds: 202, 10, 192, 192
+	offsets: 1, 1, 194, 194
+图层 6 拷贝 3
+	bounds: 2010, 183, 19, 19
+	offsets: 2, 1, 22, 22
+图层 6 拷贝 4
+	bounds: 1969, 180, 22, 22
+	offsets: 1, 1, 25, 24
+图层 6 拷贝 5
+	bounds: 1923, 178, 24, 24
+	offsets: 1, 1, 27, 27
+图层 6 拷贝 6
+	bounds: 953, 5, 197, 168
+	offsets: 2, 1, 201, 171
+	rotate: 90
+图层 6 拷贝 7
+	bounds: 776, 5, 197, 177
+	offsets: 1, 2, 199, 181
+	rotate: 90
+金_图层 1285
+	bounds: 1755, 142, 60, 60
+	offsets: 1, 1, 62, 62
+金_图层 1285 拷贝
+	bounds: 1991, 182, 19, 20
+	offsets: 2, 1, 22, 22
+金_图层 1285 拷贝 2
+	bounds: 1947, 180, 22, 22
+	offsets: 1, 1, 25, 24
+金_图层 1285 拷贝 3
+	bounds: 1899, 177, 24, 25
+	offsets: 1, 1, 27, 27
+金_图层 1285 拷贝 4
+	bounds: 0, 0, 202, 202
+	offsets: 2, 2, 205, 206
+金_图层 1285 拷贝 5
+	bounds: 1435, 79, 122, 123
+	offsets: 1, 1, 124, 125
+金_图层 1285 拷贝 6
+	bounds: 1121, 26, 176, 176
+	offsets: 1, 1, 178, 178
+金_图层 1292
+	bounds: 1694, 140, 61, 62
+	offsets: 4, 4, 68, 69
+金_图层 1293
+	bounds: 1815, 160, 42, 42
+	offsets: 3, 3, 49, 48
+金_图层 6
+	bounds: 394, 11, 191, 191
+	offsets: 1, 1, 193, 193

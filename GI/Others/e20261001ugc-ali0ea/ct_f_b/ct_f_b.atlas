@@ -1,0 +1,16 @@
+ct_f_b.png
+size:354,510
+filter:Linear,Linear
+a
+bounds:0,0,147,242
+offsets:10,10,167,262
+rotate:90
+泡_a
+bounds:246,63,24,25
+offsets:10,10,44,45
+泡_b
+bounds:246,92,71,55
+offsets:10,10,91,75
+泡_c
+bounds:0,151,354,359
+offsets:10,10,374,379

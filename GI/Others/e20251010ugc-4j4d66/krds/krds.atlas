@@ -1,0 +1,135 @@
+krds.png
+size:721,520
+filter:Linear,Linear
+scale:0.5
+bi tie
+bounds:202,497,23,18
+cheng se bang dai
+bounds:246,462,21,53
+offsets:2,0,23,53
+da tui
+bounds:5,381,187,134
+er huan 1
+bounds:346,471,29,44
+offsets:0,0,29,45
+er huan 2
+bounds:270,17,27,18
+hou da bi
+bounds:650,439,63,59
+rotate:90
+hou jian bang
+bounds:641,162,53,71
+hou xiao bi
+bounds:339,30,112,60
+offsets:0,0,112,61
+lan se bang dai
+bounds:129,291,41,22
+offsets:0,0,41,23
+lan se pi feng
+bounds:530,59,138,150
+offsets:7,0,145,150
+rotate:270
+lian shang yan pi yin ying
+bounds:209,21,51,28
+lian shang yin ying
+bounds:143,58,34,66
+shen ti
+bounds:264,170,149,145
+shou bi
+bounds:9,209,108,262
+offsets:0,12,108,274
+rotate:270
+tou
+bounds:533,289,120,140
+tou fa10
+bounds:78,81,44,28
+offsets:1,0,45,28
+tou fa11
+bounds:663,370,42,41
+tou fa12
+bounds:291,141,15,28
+tou fa123
+bounds:291,45,34,46
+t右飘发1 fa9
+bounds:649,94,58,59
+offsets:0,0,58,60
+rotate:90
+xiang lian
+bounds:419,15,72,103
+offsets:1,0,74,105
+rotate:90
+xiao pian pi feng
+bounds:279,433,57,82
+xiao tui
+bounds:21,117,166,112
+offsets:0,0,174,112
+you bian pi feng
+bounds:389,58,197,210
+offsets:0,0,204,210
+rotate:270
+you bian shang yan kuang
+bounds:637,5,21,22
+you bian xia yan kuang
+bounds:5,162,13,11
+you bian yan bai
+bounds:179,349,17,22
+offsets:0,0,19,22
+you bian yan pi
+bounds:346,448,9,15
+you bian yan zhu zi
+bounds:204,341,14,20
+you bian yi fu shang bu fen
+bounds:538,439,73,103
+offsets:0,0,75,103
+rotate:270
+zuo bian pi feng 1
+bounds:291,85,228,101
+offsets:0,2,239,111
+zuo bian pi feng 2
+bounds:5,48,128,92
+rotate:180
+zuo bian shang yan kuang
+bounds:297,6,34,20
+zuo bian xia yan kuang
+bounds:179,295,17,9
+zuo bian yan bai
+bounds:62,209,26,19
+zuo bian yan pi
+bounds:65,102,19,5
+zuo bian yan zhu zi
+bounds:97,208,20,17
+刘海
+bounds:289,393,28,75
+rotate:270
+发鬓
+bounds:196,159,57,41
+右垂发1
+bounds:527,5,47,78
+rotate:90
+右大腿
+bounds:196,59,85,90
+右头发
+bounds:5,331,44,40
+右小腿
+bounds:423,193,136,208
+offsets:0,0,145,208
+rotate:90
+左垂发
+bounds:592,17,44,96
+rotate:90
+左垂发2
+bounds:663,242,42,118
+左垂发3
+bounds:5,20,27,103
+offsets:1,3,28,107
+rotate:90
+左垂发4
+bounds:674,24,42,66
+帽子
+bounds:369,336,179,159
+rotate:90
+披风后
+bounds:67,287,346,193
+rotate:180
+眉毛
+bounds:142,16,57,32

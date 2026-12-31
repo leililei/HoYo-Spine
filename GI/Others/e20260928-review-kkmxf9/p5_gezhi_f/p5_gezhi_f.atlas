@@ -1,0 +1,13 @@
+p5_gezhi_f.png
+size:138,53
+filter:Linear,Linear
+scale:0.35
+翅1
+bounds:37,10,57,41
+offsets:1,2,60,44
+翅2
+bounds:96,2,40,49
+offsets:1,1,43,51
+身
+bounds:2,20,31,31
+offsets:2,2,35,35

@@ -1,0 +1,17 @@
+p6_biao.png
+size:281,357
+filter:Linear,Linear
+scale:0.35
+a_a
+bounds:0,0,185,130
+offsets:3,3,191,136
+a_b
+bounds:189,2,128,92
+offsets:3,3,134,98
+rotate:90
+a_c
+bounds:226,134,55,15
+offsets:3,3,61,21
+light
+bounds:0,134,222,223
+offsets:6,6,233,233

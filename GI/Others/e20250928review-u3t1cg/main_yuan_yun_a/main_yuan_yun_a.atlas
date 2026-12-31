@@ -1,0 +1,15 @@
+main_yuan_yun_a.png
+size:393,244
+filter:Linear,Linear
+scale:0.8
+c
+bounds:0,0,145,93
+offsets:1,3,150,100
+rotate:180
+亮面
+bounds:239,33,211,154
+offsets:0,3,212,157
+rotate:270
+暗面
+bounds:0,60,250,184
+offsets:0,2,253,189

@@ -1,0 +1,13 @@
+02_louge.png
+	size: 333, 236
+	filter: Linear, Linear
+	scale: 0.35
+y_A
+	bounds: 213, 2, 92, 109
+	offsets: 1, 2, 94, 112
+y_B
+	bounds: 213, 113, 118, 121
+	offsets: 1, 2, 120, 124
+y_C
+	bounds: 2, 24, 209, 210
+	offsets: 5, 1, 215, 212

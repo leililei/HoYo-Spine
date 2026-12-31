@@ -1,0 +1,10 @@
+p4_fengcao_a.png
+size:35,47
+filter:Linear,Linear
+scale:0.35
+a
+bounds:0,14,34,33
+offsets:3,3,40,39
+b
+bounds:0,0,35,10
+offsets:3,3,42,16

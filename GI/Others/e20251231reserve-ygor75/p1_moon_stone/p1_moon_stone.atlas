@@ -1,0 +1,6 @@
+p1_moon_stone.png
+	size: 2048, 512
+	filter: MipMapLinearLinear, MipMapLinearLinear
+	scale: 0.75
+月亮前
+	bounds: 0, 0, 1026, 336

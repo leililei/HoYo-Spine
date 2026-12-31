@@ -1,0 +1,1370 @@
+{
+  "skeleton": {
+    "hash": "nr2ETNZM0Iw",
+    "spine": "4.2.43",
+    "x": -228.2,
+    "y": -80.85,
+    "width": 456.4,
+    "height": 161.7
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.7,
+      "scaleY": 0.7
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "icon_E",
+      "parent": "bone",
+      "x": 163.63,
+      "y": 85.47
+    },
+    {
+      "name": "bg_A",
+      "parent": "bone",
+      "x": 299.53,
+      "y": 66.13
+    },
+    {
+      "name": "icon_K",
+      "parent": "bone",
+      "x": 304.69,
+      "y": -33.75
+    },
+    {
+      "name": "bg_F",
+      "parent": "bone",
+      "x": -172.99,
+      "y": 83.31
+    },
+    {
+      "name": "bg_B",
+      "parent": "bone",
+      "x": -298.23,
+      "y": -29.53
+    },
+    {
+      "name": "icon_F",
+      "parent": "bone",
+      "x": -248.55,
+      "y": 60.6
+    },
+    {
+      "name": "icon_C",
+      "parent": "bone",
+      "x": -170.68,
+      "y": -89.19
+    },
+    {
+      "name": "icon_J",
+      "parent": "bone",
+      "x": -268.14,
+      "y": -4.62
+    },
+    {
+      "name": "bg_E",
+      "parent": "bone",
+      "x": -228.22,
+      "y": -58.33
+    },
+    {
+      "name": "bg_D",
+      "parent": "bone",
+      "x": 251.41,
+      "y": 61.95
+    },
+    {
+      "name": "bone2",
+      "parent": "root",
+      "x": 194.01,
+      "y": -8.46
+    },
+    {
+      "name": "icon_A",
+      "parent": "bone2",
+      "length": 72.13,
+      "rotation": 54.23,
+      "x": 0.99,
+      "y": -0.74
+    },
+    {
+      "name": "icon_A2",
+      "parent": "icon_A",
+      "x": 86.17,
+      "y": 0.03
+    },
+    {
+      "name": "icon_B",
+      "parent": "bone2",
+      "length": 58.59,
+      "rotation": 87.33,
+      "x": 0.99,
+      "y": 2.48
+    },
+    {
+      "name": "icon_B2",
+      "parent": "icon_B",
+      "x": 70.99,
+      "y": 0.33
+    },
+    {
+      "name": "icon_H",
+      "parent": "root",
+      "length": 39.93,
+      "rotation": -1.07,
+      "x": 67.03,
+      "y": -70.71
+    },
+    {
+      "name": "icon_H2",
+      "parent": "icon_H",
+      "length": 44.79,
+      "rotation": 8.7,
+      "x": 39.93
+    },
+    {
+      "name": "icon_H3",
+      "parent": "icon_H2",
+      "length": 46.53,
+      "rotation": 12.63,
+      "x": 44.79
+    },
+    {
+      "name": "icon_H4",
+      "parent": "icon_H3",
+      "length": 37.02,
+      "rotation": -10.24,
+      "x": 46.53
+    },
+    {
+      "name": "icon_H5",
+      "parent": "icon_H4",
+      "length": 34.06,
+      "rotation": -17.98,
+      "x": 37.02
+    },
+    {
+      "name": "icon_H6",
+      "parent": "icon_H5",
+      "length": 37.57,
+      "rotation": -30.88,
+      "x": 34.06
+    },
+    {
+      "name": "icon_I",
+      "parent": "root",
+      "length": 37.71,
+      "rotation": -178.49,
+      "x": -42.65,
+      "y": 64.1
+    },
+    {
+      "name": "icon_I2",
+      "parent": "icon_I",
+      "length": 39.92,
+      "rotation": -19.6,
+      "x": 23.76,
+      "y": -2.11
+    },
+    {
+      "name": "icon_I3",
+      "parent": "icon_I2",
+      "length": 40.27,
+      "rotation": 29.82,
+      "x": 39.92
+    },
+    {
+      "name": "icon_I4",
+      "parent": "icon_I3",
+      "length": 42.79,
+      "rotation": 32.81,
+      "x": 40.27
+    },
+    {
+      "name": "icon_I5",
+      "parent": "icon_I4",
+      "length": 42.33,
+      "rotation": 22.36,
+      "x": 42.79
+    },
+    {
+      "name": "icon_I6",
+      "parent": "icon_I5",
+      "length": 34.33,
+      "rotation": -16.91,
+      "x": 42.33
+    },
+    {
+      "name": "icon_I7",
+      "parent": "icon_I6",
+      "length": 33.28,
+      "rotation": -24.37,
+      "x": 34.33
+    },
+    {
+      "name": "icon_I8",
+      "parent": "icon_I7",
+      "length": 39.41,
+      "rotation": -19.47,
+      "x": 33.28
+    },
+    {
+      "name": "icon_D",
+      "parent": "bone2",
+      "length": 8.48,
+      "rotation": -69.44,
+      "x": -387.44,
+      "y": -34.82
+    }
+  ],
+  "slots": [
+    {
+      "name": "bg_C",
+      "bone": "root",
+      "attachment": "bg_C"
+    },
+    {
+      "name": "bg_F",
+      "bone": "bg_F",
+      "attachment": "bg_F"
+    },
+    {
+      "name": "bg_E",
+      "bone": "bg_E",
+      "attachment": "bg_E"
+    },
+    {
+      "name": "bg_D",
+      "bone": "bg_D",
+      "attachment": "bg_D"
+    },
+    {
+      "name": "bg_B",
+      "bone": "bg_B",
+      "attachment": "bg_B"
+    },
+    {
+      "name": "bg_A",
+      "bone": "bg_A",
+      "attachment": "bg_A"
+    },
+    {
+      "name": "btn",
+      "bone": "root",
+      "attachment": "btn"
+    },
+    {
+      "name": "icon_I",
+      "bone": "icon_I",
+      "attachment": "icon_I"
+    },
+    {
+      "name": "icon_H",
+      "bone": "icon_H",
+      "attachment": "icon_H"
+    },
+    {
+      "name": "icon_K",
+      "bone": "icon_K",
+      "attachment": "icon_K"
+    },
+    {
+      "name": "icon_J",
+      "bone": "icon_J",
+      "attachment": "icon_J"
+    },
+    {
+      "name": "icon_F",
+      "bone": "icon_F",
+      "attachment": "icon_F"
+    },
+    {
+      "name": "icon_E",
+      "bone": "icon_E",
+      "attachment": "icon_E"
+    },
+    {
+      "name": "icon_D",
+      "bone": "icon_D",
+      "attachment": "icon_D"
+    },
+    {
+      "name": "icon_C",
+      "bone": "icon_C",
+      "attachment": "icon_C"
+    },
+    {
+      "name": "icon_B",
+      "bone": "icon_B2",
+      "attachment": "icon_B"
+    },
+    {
+      "name": "icon_A",
+      "bone": "icon_A2",
+      "attachment": "icon_A"
+    },
+    {
+      "name": "mian_btn_text",
+      "bone": "root"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "bg_A": {
+          "bg_A": {
+            "x": 1.47,
+            "y": -0.63,
+            "width": 50,
+            "height": 52
+          }
+        },
+        "bg_B": {
+          "bg_B": {
+            "x": -1.27,
+            "y": 0.03,
+            "width": 53,
+            "height": 52
+          }
+        },
+        "bg_C": {
+          "bg_C": {
+            "x": 17,
+            "y": 1,
+            "width": 602,
+            "height": 181
+          }
+        },
+        "bg_D": {
+          "bg_D": {
+            "x": 1.09,
+            "y": -0.45,
+            "width": 71,
+            "height": 66
+          }
+        },
+        "bg_E": {
+          "bg_E": {
+            "x": -3.28,
+            "y": -1.17,
+            "width": 85,
+            "height": 74
+          }
+        },
+        "bg_F": {
+          "bg_F": {
+            "x": 0.99,
+            "y": 0.19,
+            "width": 40,
+            "height": 38
+          }
+        },
+        "btn": {
+          "btn": {
+            "x": 20.5,
+            "y": -3.5,
+            "width": 573,
+            "height": 154
+          }
+        },
+        "icon_A": {
+          "icon_A": {
+            "x": -3.28,
+            "y": -4.4,
+            "rotation": -54.23,
+            "width": 100,
+            "height": 120
+          }
+        },
+        "icon_B": {
+          "icon_B": {
+            "x": -2.9,
+            "y": -1.16,
+            "rotation": -87.33,
+            "width": 78,
+            "height": 91
+          }
+        },
+        "icon_C": {
+          "icon_C": {
+            "x": -0.32,
+            "y": -0.81,
+            "width": 48,
+            "height": 51
+          }
+        },
+        "icon_D": {
+          "icon_D": {
+            "x": -0.29,
+            "y": 0.04,
+            "rotation": 69.44,
+            "width": 61,
+            "height": 65
+          }
+        },
+        "icon_E": {
+          "icon_E": {
+            "x": -1.63,
+            "y": -0.47,
+            "width": 48,
+            "height": 51
+          }
+        },
+        "icon_F": {
+          "icon_F": {
+            "x": 0.05,
+            "y": -1.1,
+            "width": 63,
+            "height": 64
+          }
+        },
+        "icon_H": {
+          "icon_H": {
+            "type": "mesh",
+            "uvs": [
+              0.06559,
+              0.66457,
+              0.22466,
+              0.61717,
+              0.32943,
+              0.5135,
+              0.43803,
+              0.28246,
+              0.54586,
+              0.10177,
+              0.6621,
+              0.04845,
+              0.76764,
+              0.08696,
+              0.88388,
+              0.22321,
+              1,
+              0.59348,
+              0.90377,
+              0.71789,
+              0.81429,
+              0.94004,
+              0.79211,
+              0.72677,
+              0.75387,
+              0.48684,
+              0.70952,
+              0.43352,
+              0.62386,
+              0.52831,
+              0.53515,
+              0.66161,
+              0.41508,
+              0.77713,
+              0.32178,
+              0.80379,
+              0.21625,
+              0.81267,
+              0.09006,
+              0.76824
+            ],
+            "triangles": [
+              10,
+              11,
+              9,
+              18,
+              1,
+              17,
+              18,
+              19,
+              1,
+              17,
+              2,
+              16,
+              17,
+              1,
+              2,
+              16,
+              3,
+              15,
+              16,
+              2,
+              3,
+              19,
+              0,
+              1,
+              9,
+              11,
+              7,
+              11,
+              12,
+              7,
+              9,
+              7,
+              8,
+              15,
+              4,
+              14,
+              15,
+              3,
+              4,
+              14,
+              5,
+              13,
+              14,
+              4,
+              5,
+              12,
+              6,
+              7,
+              12,
+              13,
+              6,
+              13,
+              5,
+              6
+            ],
+            "vertices": [
+              1,
+              17,
+              -4.01,
+              0.95,
+              1,
+              2,
+              17,
+              39.66,
+              5.13,
+              0.42142,
+              18,
+              0.5,
+              5.11,
+              0.57858,
+              2,
+              18,
+              30.04,
+              8.58,
+              0.99207,
+              19,
+              -12.52,
+              11.6,
+              0.00793,
+              1,
+              19,
+              21.18,
+              16.64,
+              1,
+              2,
+              19,
+              53.44,
+              18.4,
+              0.2647,
+              20,
+              3.53,
+              19.33,
+              0.7353,
+              2,
+              20,
+              35.67,
+              17.49,
+              0.7018,
+              21,
+              -6.69,
+              16.22,
+              0.2982,
+              2,
+              21,
+              22.44,
+              17.53,
+              0.99237,
+              22,
+              -18.97,
+              9.08,
+              0.00763,
+              2,
+              21,
+              55.43,
+              12.37,
+              0.00812,
+              22,
+              12,
+              21.59,
+              0.99188,
+              1,
+              22,
+              53.35,
+              21.14,
+              1,
+              1,
+              22,
+              38.28,
+              -2.34,
+              1,
+              1,
+              22,
+              29,
+              -30.05,
+              1,
+              2,
+              21,
+              35.39,
+              -26.53,
+              0.06286,
+              22,
+              14.76,
+              -22.08,
+              0.93714,
+              2,
+              21,
+              22.61,
+              -11.11,
+              0.79351,
+              22,
+              -4.12,
+              -15.41,
+              0.20649,
+              3,
+              20,
+              43.75,
+              -11.7,
+              0.07447,
+              21,
+              10.01,
+              -9.05,
+              0.92472,
+              22,
+              -15.99,
+              -20.11,
+              0.00082,
+              3,
+              19,
+              63.07,
+              -17.44,
+              0.01252,
+              20,
+              19.38,
+              -14.22,
+              0.98537,
+              21,
+              -12.39,
+              -18.97,
+              0.00211,
+              2,
+              19,
+              36.91,
+              -17.87,
+              0.85324,
+              20,
+              -6.29,
+              -19.29,
+              0.14676,
+              2,
+              18,
+              50.9,
+              -13.1,
+              0.192,
+              19,
+              3.09,
+              -14.12,
+              0.808,
+              1,
+              18,
+              25.22,
+              -11.57,
+              1,
+              2,
+              17,
+              37.61,
+              -8.79,
+              0.7454,
+              18,
+              -3.63,
+              -8.34,
+              0.2546,
+              1,
+              17,
+              2.85,
+              -6.29,
+              1
+            ],
+            "hull": 20
+          }
+        },
+        "icon_I": {
+          "icon_I": {
+            "type": "mesh",
+            "uvs": [
+              0.96533,
+              0.17606,
+              0.80662,
+              0.17366,
+              0.74799,
+              0.1352,
+              0.66433,
+              0.12799,
+              0.58537,
+              0.19049,
+              0.51969,
+              0.31307,
+              0.48139,
+              0.51016,
+              0.43917,
+              0.70484,
+              0.34691,
+              0.8767,
+              0.20775,
+              0.95361,
+              0.03653,
+              0.97164,
+              0.06624,
+              0.79017,
+              0,
+              0.56303,
+              0.15693,
+              0.59668,
+              0.26639,
+              0.56183,
+              0.33675,
+              0.45608,
+              0.37897,
+              0.29864,
+              0.44464,
+              0.17967,
+              0.53924,
+              0.08954,
+              0.64244,
+              0.04267,
+              0.75346,
+              0.04627,
+              0.83711,
+              0.07391,
+              0.92937,
+              0.11477
+            ],
+            "triangles": [
+              10,
+              11,
+              9,
+              11,
+              13,
+              9,
+              9,
+              14,
+              8,
+              9,
+              13,
+              14,
+              8,
+              14,
+              7,
+              11,
+              12,
+              13,
+              14,
+              15,
+              7,
+              7,
+              15,
+              6,
+              15,
+              16,
+              6,
+              6,
+              16,
+              5,
+              16,
+              17,
+              5,
+              4,
+              17,
+              18,
+              4,
+              5,
+              17,
+              4,
+              19,
+              3,
+              4,
+              18,
+              19,
+              0,
+              1,
+              22,
+              1,
+              21,
+              22,
+              1,
+              2,
+              21,
+              2,
+              20,
+              21,
+              2,
+              3,
+              20,
+              3,
+              19,
+              20
+            ],
+            "vertices": [
+              1,
+              23,
+              -4.26,
+              2.52,
+              1,
+              1,
+              23,
+              38.41,
+              0.98,
+              1,
+              3,
+              23,
+              54,
+              -6.16,
+              0.013,
+              24,
+              29.84,
+              6.33,
+              0.97131,
+              25,
+              -5.59,
+              10.51,
+              0.01569,
+              1,
+              25,
+              16.19,
+              4.7,
+              1,
+              2,
+              25,
+              39.21,
+              11.09,
+              0.2885,
+              26,
+              5.11,
+              9.9,
+              0.7115,
+              2,
+              26,
+              32.75,
+              12.8,
+              0.81813,
+              27,
+              -4.42,
+              15.66,
+              0.18187,
+              2,
+              27,
+              31.35,
+              19.72,
+              0.92416,
+              28,
+              -16.24,
+              15.67,
+              0.07584,
+              3,
+              27,
+              67.14,
+              22.65,
+              0.01514,
+              28,
+              17.15,
+              28.88,
+              0.93337,
+              29,
+              -27.56,
+              19.22,
+              0.0515,
+              3,
+              28,
+              56.14,
+              29.21,
+              0.14682,
+              29,
+              7.82,
+              35.61,
+              0.84002,
+              30,
+              -35.87,
+              25.09,
+              0.01316,
+              2,
+              29,
+              47.39,
+              31.57,
+              0.34912,
+              30,
+              2.79,
+              34.47,
+              0.65088,
+              1,
+              30,
+              48.92,
+              32.68,
+              1,
+              1,
+              30,
+              37.57,
+              1.96,
+              1,
+              1,
+              30,
+              51.04,
+              -39.47,
+              1,
+              3,
+              28,
+              51.48,
+              -41.43,
+              0.00142,
+              29,
+              32.72,
+              -30.66,
+              0.32149,
+              30,
+              9.7,
+              -29.1,
+              0.6771,
+              4,
+              27,
+              62.37,
+              -29.93,
+              0.007,
+              28,
+              27.87,
+              -22.81,
+              0.42738,
+              29,
+              3.53,
+              -23.44,
+              0.53818,
+              30,
+              -20.23,
+              -32.01,
+              0.02744,
+              3,
+              27,
+              37.92,
+              -19.78,
+              0.59009,
+              28,
+              1.53,
+              -20.21,
+              0.39637,
+              29,
+              -21.53,
+              -31.94,
+              0.01355,
+              2,
+              26,
+              57.97,
+              -15.55,
+              0.09073,
+              27,
+              8.12,
+              -20.15,
+              0.90927,
+              2,
+              26,
+              30.77,
+              -18,
+              0.97231,
+              27,
+              -17.96,
+              -12.07,
+              0.02769,
+              2,
+              25,
+              47.77,
+              -8.73,
+              0.13568,
+              26,
+              1.57,
+              -11.4,
+              0.86432,
+              1,
+              25,
+              18.92,
+              -11.12,
+              1,
+              1,
+              24,
+              33.28,
+              -8.92,
+              1,
+              1,
+              24,
+              10.39,
+              -11.31,
+              1,
+              2,
+              23,
+              5.13,
+              -8.45,
+              0.93371,
+              24,
+              -15.42,
+              -12.22,
+              0.06629
+            ],
+            "hull": 23
+          }
+        },
+        "icon_J": {
+          "icon_J": {
+            "x": 1.64,
+            "y": -7.38,
+            "width": 37,
+            "height": 51
+          }
+        },
+        "icon_K": {
+          "icon_K": {
+            "x": -0.19,
+            "y": -0.25,
+            "width": 39,
+            "height": 41
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {}
+  },
+  "extra": {
+    "bg_A": {
+      "rootBoneName": "bg_A",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3.3,
+          "moveXAmp": 5,
+          "moveXOctaves": 0,
+          "moveXDelay": 1.7984036878193164,
+          "moveXCenter": 0,
+          "moveXSeed": 2960.187182738006,
+          "scaleXFreq": 2.3,
+          "scaleXAmp": 0.15,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 3.0249459437057573,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "bg_F": {
+      "rootBoneName": "bg_F",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 5,
+          "moveXOctaves": 0,
+          "moveXDelay": -2.2151869900456993,
+          "moveXCenter": 0,
+          "moveXSeed": 2904.541055897121,
+          "scaleXFreq": 2,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -3.4303671766460018,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "bg_B": {
+      "rootBoneName": "bg_B",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 5,
+          "moveXOctaves": 0,
+          "moveXDelay": 3.864633177709725,
+          "moveXCenter": 0,
+          "moveXSeed": 2909.0971969993443,
+          "scaleXFreq": 2,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 4.80484994094444,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_K": {
+      "rootBoneName": "icon_K",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3,
+          "moveXAmp": 5,
+          "moveXOctaves": 0,
+          "moveXDelay": -1.931680025170748,
+          "moveXCenter": 0,
+          "moveXSeed": 2912.770580218793,
+          "scaleXFreq": 2,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 3.65931543435075,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_C": {
+      "rootBoneName": "icon_C",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3.3,
+          "moveXAmp": 5,
+          "moveXOctaves": 0,
+          "moveXDelay": 4.410148093506394,
+          "moveXCenter": 0,
+          "moveXSeed": 2907.6928798550925,
+          "scaleXFreq": 2.3,
+          "scaleXAmp": 0.05,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0.9362087329665496,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_F": {
+      "rootBoneName": "icon_F",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3.3,
+          "moveXAmp": 5,
+          "moveXOctaves": 0,
+          "moveXDelay": 6.18574052736314,
+          "moveXCenter": 0,
+          "moveXSeed": 2912.7551838841932,
+          "scaleXFreq": 2.3,
+          "scaleXAmp": 0.05,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -4.657703740383578,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_E": {
+      "rootBoneName": "icon_E",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3.3,
+          "moveXAmp": 5,
+          "moveXOctaves": 0,
+          "moveXDelay": 3.5419943819057123,
+          "moveXCenter": 0,
+          "moveXSeed": 2909.2326499954243,
+          "scaleXFreq": 2.3,
+          "scaleXAmp": 0.05,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -2.6497505655964266,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_B2": {
+      "rootBoneName": "icon_B2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3.3,
+          "moveXAmp": 5,
+          "moveXOctaves": 0,
+          "moveXDelay": -1.9542207320975953,
+          "moveXCenter": 0,
+          "moveXSeed": 2909.813512586859,
+          "scaleXFreq": 0.7,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 3.695622092130748,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_A2": {
+      "rootBoneName": "icon_A2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3.3,
+          "moveXAmp": 5,
+          "moveXOctaves": 0,
+          "moveXDelay": -5.3404312911245215,
+          "moveXCenter": 0,
+          "moveXSeed": 2900.784756729921,
+          "scaleXFreq": 0.7,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 5.156687805202858,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_D": {
+      "rootBoneName": "icon_D",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3.3,
+          "moveXAmp": 5,
+          "moveXOctaves": 0,
+          "moveXDelay": -2.598563076929429,
+          "moveXCenter": 0,
+          "moveXSeed": 2910.683023328172,
+          "scaleXFreq": 0.7,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -2.5914376355182625,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "icon_I2": {
+      "rootBoneName": "icon_I2",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 1,
+          "rotateCenter": 0,
+          "rotateTime": 3,
+          "rotateRange": 2,
+          "rotateOffset": 2.5,
+          "childOffset": 0.25,
+          "spring": -0.1,
+          "affectByLevel": 0.3,
+          "springLevel": 0
+        }
+      }
+    },
+    "icon_H2": {
+      "rootBoneName": "icon_H2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 1,
+          "rotateCenter": 0,
+          "rotateTime": 2.5,
+          "rotateRange": 3,
+          "rotateOffset": 1.9802052282636844,
+          "childOffset": 0.25,
+          "spring": -0.1,
+          "affectByLevel": 0.3,
+          "springLevel": 0
+        }
+      }
+    },
+    "bg_E": {
+      "rootBoneName": "bg_E",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3.3,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": 4.931672385544779,
+          "moveXCenter": 0,
+          "moveXSeed": 2905.1899373348692,
+          "scaleXFreq": 2.3,
+          "scaleXAmp": 0.05,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -2.4041160428442336,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "bg_D": {
+      "rootBoneName": "bg_D",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 3.3,
+          "moveXAmp": 2,
+          "moveXOctaves": 0,
+          "moveXDelay": 6.089939816461184,
+          "moveXCenter": 0,
+          "moveXSeed": 2904.107965600928,
+          "scaleXFreq": 2.3,
+          "scaleXAmp": 0.05,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 3.842453080608983,
+          "scaleXCenter": 0
+        }
+      }
+    }
+  },
+  "extraSlot": {},
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

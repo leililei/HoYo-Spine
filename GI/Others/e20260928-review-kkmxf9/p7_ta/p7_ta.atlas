@@ -1,0 +1,21 @@
+p7_ta.png
+size:1054,432
+filter:Linear,Linear
+scale:0.35
+l_a
+bounds:711,292,225,120
+offsets:4,3,233,127
+l_b
+bounds:909,0,257,145
+offsets:3,3,264,152
+rotate:90
+l_c
+bounds:940,261,98,63
+offsets:3,3,104,69
+l_d
+bounds:711,0,288,194
+offsets:3,3,294,200
+rotate:90
+图层 59
+bounds:0,0,707,432
+offsets:4,3,714,438

@@ -1,0 +1,7 @@
+loading_jiguang.png
+	size: 2048, 1024
+	filter: MipMapLinearLinear, MipMapLinearLinear
+	scale: 0.75
+loading_jiguang
+	bounds: 0, 0, 1944, 731
+	offsets: 0, 162, 1944, 893

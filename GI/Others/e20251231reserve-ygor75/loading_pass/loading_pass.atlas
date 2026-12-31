@@ -1,0 +1,22 @@
+loading_pass.png
+	size: 64, 256
+	filter: MipMapLinearLinear, MipMapLinearLinear
+粒子_1
+	bounds: 0, 165, 82, 56
+	offsets: 3, 2, 87, 60
+	rotate: 90
+粒子_3
+	bounds: 0, 103, 62, 56
+	offsets: 3, 2, 67, 61
+	rotate: 90
+粒子_5
+	bounds: 0, 65, 39, 38
+	offsets: 3, 2, 45, 42
+粒子_7
+	bounds: 0, 30, 35, 40
+	offsets: 2, 3, 40, 46
+	rotate: 90
+粒子_9
+	bounds: 0, 0, 30, 32
+	offsets: 2, 3, 34, 38
+	rotate: 90

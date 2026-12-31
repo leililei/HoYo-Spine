@@ -1,0 +1,9 @@
+loading_water.png
+	size: 2048, 1024
+	filter: MipMapLinearLinear, MipMapLinearLinear
+loading_waterL
+	bounds: 0, 0, 1592, 456
+	offsets: 0, 0, 2908, 456
+loading_waterR
+	bounds: 0, 456, 1592, 456
+	offsets: 1316, 0, 2908, 456

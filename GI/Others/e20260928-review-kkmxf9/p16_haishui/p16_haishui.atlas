@@ -1,0 +1,21 @@
+p16_haishui.png
+	size: 911, 1024
+	filter: Linear, Linear
+	scale: 0.35
+水b
+	bounds: 2, 214, 840, 357
+湿
+	bounds: 2, 2, 834, 210
+	offsets: 3, 3, 840, 216
+白_a
+	bounds: 2, 573, 708, 148
+	offsets: 3, 3, 714, 154
+白_b
+	bounds: 2, 723, 834, 169
+	offsets: 3, 11, 840, 183
+白_c
+	bounds: 2, 894, 840, 128
+白_d
+	bounds: 843, 628, 394, 66
+	offsets: 3, 4, 400, 73
+	rotate: 90

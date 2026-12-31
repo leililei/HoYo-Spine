@@ -1,0 +1,17 @@
+p2_light_zhuguan.png
+size:232,139
+filter:Linear,Linear
+guan
+bounds:145,52,82,82
+offsets:19,19,120,120
+light
+bounds:5,5,129,130
+offsets:19,19,167,168
+rotate:90
+p2_light_zhuguan_a
+bounds:145,10,32,51
+offsets:11,12,56,71
+rotate:90
+图层 1
+bounds:206,31,8,11
+offsets:19,19,46,49

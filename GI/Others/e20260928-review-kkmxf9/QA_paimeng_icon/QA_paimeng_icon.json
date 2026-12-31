@@ -1,0 +1,320 @@
+{
+  "skeleton": {
+    "hash": "lcQM1jfz7PM",
+    "spine": "4.2.43",
+    "x": -226.5,
+    "y": -65,
+    "width": 453,
+    "height": 130
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "星星a",
+      "parent": "root",
+      "length": 73.41,
+      "rotation": -114.48,
+      "x": 174.31,
+      "y": 11
+    },
+    {
+      "name": "星星b",
+      "parent": "root",
+      "length": 39.28,
+      "rotation": -64.46,
+      "x": -191.08,
+      "y": -31.66
+    },
+    {
+      "name": "星星a2",
+      "parent": "星星a"
+    },
+    {
+      "name": "星星b2",
+      "parent": "星星b"
+    }
+  ],
+  "slots": [
+    {
+      "name": "星星b",
+      "bone": "星星b2",
+      "attachment": "星星b"
+    },
+    {
+      "name": "星星a",
+      "bone": "星星a2",
+      "attachment": "星星a"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "星星a": {
+          "星星a": {
+            "x": -0.58,
+            "y": -1.15,
+            "rotation": 114.48,
+            "width": 106,
+            "height": 106
+          }
+        },
+        "星星b": {
+          "星星b": {
+            "x": -1.22,
+            "y": 0.12,
+            "rotation": 64.46,
+            "width": 70,
+            "height": 69
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "0": {
+      "slots": {
+        "星星a": {
+          "attachment": [
+            {}
+          ]
+        },
+        "星星b": {
+          "attachment": [
+            {}
+          ]
+        }
+      },
+      "bones": {
+        "星星a": {
+          "scale": [
+            {
+              "x": 0.078,
+              "y": 0.078
+            }
+          ]
+        },
+        "星星b": {
+          "scale": [
+            {
+              "x": 0.078,
+              "y": 0.078
+            }
+          ]
+        }
+      }
+    },
+    "in": {
+      "bones": {
+        "星星a": {
+          "scale": [
+            {
+              "x": 0.078,
+              "y": 0.078,
+              "curve": [
+                0.073,
+                0.407,
+                0.094,
+                1.438,
+                0.073,
+                0.407,
+                0.094,
+                1.438
+              ]
+            },
+            {
+              "time": 0.1667,
+              "x": 1.438,
+              "y": 1.438,
+              "curve": [
+                0.242,
+                1.438,
+                0.292,
+                0.852,
+                0.242,
+                1.438,
+                0.292,
+                0.852
+              ]
+            },
+            {
+              "time": 0.3667,
+              "x": 0.852,
+              "y": 0.852,
+              "curve": [
+                0.478,
+                0.852,
+                0.589,
+                0.951,
+                0.478,
+                0.852,
+                0.589,
+                0.951
+              ]
+            },
+            {
+              "time": 0.7
+            }
+          ]
+        },
+        "星星b": {
+          "scale": [
+            {
+              "x": 0.078,
+              "y": 0.078,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0.078,
+              "y": 0.078,
+              "curve": [
+                0.239,
+                0.407,
+                0.261,
+                1.438,
+                0.239,
+                0.407,
+                0.261,
+                1.438
+              ]
+            },
+            {
+              "time": 0.3333,
+              "x": 1.438,
+              "y": 1.438,
+              "curve": [
+                0.408,
+                1.438,
+                0.458,
+                0.852,
+                0.408,
+                1.438,
+                0.458,
+                0.852
+              ]
+            },
+            {
+              "time": 0.5333,
+              "x": 0.852,
+              "y": 0.852,
+              "curve": [
+                0.644,
+                0.852,
+                0.756,
+                0.951,
+                0.644,
+                0.852,
+                0.756,
+                0.951
+              ]
+            },
+            {
+              "time": 0.8667
+            }
+          ]
+        }
+      }
+    },
+    "loop": {},
+    "out": {
+      "slots": {
+        "星星a": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "星星b": {
+          "rgba": [
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "星星b": {
+          "scale": [
+            {
+              "time": 0.1667
+            },
+            {
+              "time": 0.3667,
+              "x": 1.997,
+              "y": 1.997
+            }
+          ]
+        },
+        "星星a": {
+          "scale": [
+            {},
+            {
+              "time": 0.2333,
+              "x": 1.997,
+              "y": 1.997
+            }
+          ]
+        }
+      }
+    }
+  },
+  "extra": {
+    "星星b2": {
+      "rootBoneName": "星星b2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 4,
+          "moveXAmp": 15,
+          "moveXOctaves": 0,
+          "moveXDelay": 0,
+          "moveXCenter": 0,
+          "moveXSeed": 9119,
+          "scaleXFreq": 0.4,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "星星a2": {
+      "rootBoneName": "星星a2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 4,
+          "moveXAmp": 15,
+          "moveXOctaves": 0,
+          "moveXDelay": 5.999491864739017,
+          "moveXCenter": 0,
+          "moveXSeed": 9115.530232084375,
+          "scaleXFreq": 0.4,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -2.040264150878136,
+          "scaleXCenter": 0
+        }
+      }
+    }
+  },
+  "extraSlot": {},
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

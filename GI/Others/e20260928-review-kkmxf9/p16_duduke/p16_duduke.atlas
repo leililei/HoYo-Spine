@@ -1,0 +1,36 @@
+p16_duduke.png
+	size: 262, 439
+	filter: Linear, Linear
+	scale: 0.35
+icon_a
+	bounds: 172, 126, 75, 88
+	offsets: 3, 3, 81, 94
+icon_b
+	bounds: 215, 81, 36, 43
+	offsets: 3, 4, 42, 50
+icon_c
+	bounds: 139, 23, 74, 101
+	offsets: 4, 3, 81, 107
+icon_d
+	bounds: 215, 51, 34, 28
+	offsets: 3, 3, 40, 35
+icon_e
+	bounds: 215, 21, 18, 28
+	offsets: 4, 4, 25, 35
+light_a
+	bounds: 2, 247, 183, 190
+	offsets: 10, 7, 201, 203
+嘟嘟
+	bounds: 2, 2, 135, 122
+	offsets: 3, 3, 141, 128
+点_a
+	bounds: 187, 330, 73, 78
+	offsets: 3, 3, 79, 84
+点_b
+	bounds: 187, 216, 112, 55
+	offsets: 3, 3, 118, 61
+	rotate: 90
+点_c
+	bounds: 2, 126, 119, 168
+	offsets: 6, 3, 132, 177
+	rotate: 90

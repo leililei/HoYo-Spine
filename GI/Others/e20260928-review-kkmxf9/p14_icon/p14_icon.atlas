@@ -1,0 +1,32 @@
+p14_icon.png
+	size: 63, 205
+	filter: Linear, Linear
+	scale: 0.35
+icon_A
+	bounds: 2, 2, 25, 30
+	offsets: 3, 3, 31, 36
+	rotate: 90
+icon_B
+	bounds: 42, 56, 19, 20
+	offsets: 3, 3, 25, 26
+icon_C
+	bounds: 40, 29, 21, 25
+	offsets: 3, 3, 27, 31
+icon_D
+	bounds: 2, 66, 34, 38
+	offsets: 3, 3, 40, 44
+	rotate: 90
+icon_E
+	bounds: 2, 142, 50, 61
+	offsets: 3, 3, 56, 67
+icon_F
+	bounds: 2, 29, 35, 36
+	offsets: 3, 3, 41, 42
+	rotate: 90
+icon_G
+	bounds: 2, 102, 38, 40
+	offsets: 3, 3, 44, 46
+	rotate: 90
+icon_H
+	bounds: 34, 3, 22, 24
+	offsets: 3, 3, 28, 30

@@ -1,0 +1,23 @@
+p3_moon.png
+	size: 2048, 512
+	filter: MipMapLinearLinear, MipMapLinearLinear
+	scale: 0.8
+L
+	bounds: 370, 169, 302, 178
+R
+	bounds: 0, 0, 560, 347
+	offsets: 82, 14, 642, 361
+star1
+	bounds: 2001, 448, 20, 23
+	offsets: 0, 0, 21, 23
+star2
+	bounds: 2001, 430, 18, 27
+	offsets: 0, 0, 31, 46
+	rotate: 90
+star3
+	bounds: 2021, 453, 18, 18
+月亮
+	bounds: 848, 142, 1154, 329
+	offsets: 0, 0, 1154, 884
+粒子
+	bounds: 0, 347, 848, 124

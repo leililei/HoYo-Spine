@@ -157,6 +157,21 @@ https://genshin.hoyoverse.com/en/
 - https://act.hoyoverse.com/ys/event/e20240822new-w0suak/index.html
 - https://act.hoyoverse.com/ys/event/20240927gift-delivery-xmyq9b/index.html
 - https://act.mihoyo.com/ys/event/e20241005music-td5l6q/index.html <OST cn only>
+- https://act.mihoyo.com/ys/event/e20250618return-lw5jy8/index.html <「彼时今日」>
+- https://act.mihoyo.com/ys/event/e20250829reserve-6htzhx/index.html <「始于挪德卡莱」>
+- https://act.mihoyo.com/ys/event/e20250928review-u3t1cg/index.html <「追迹寻心」>
+- https://act.mihoyo.com/ys/event/e20251010ugc-4j4d66/index.html <「启星之约」>
+- https://act.mihoyo.com/ys/event/e20251022ugc-9x16wi/index.html <「绘境之旅」>
+- https://act.mihoyo.com/ys/event/e20251203ugc-0315w9/index.html <「千“雪”度假村，派对聚奇域！」>
+- https://act.mihoyo.com/ys/event/e20251231reserve-ygor75/index.html <「月之拾忆」>
+- https://act.mihoyo.com/ys/event/e20260114invite-kst075/index.html <「去月的归处」>
+- https://act.mihoyo.com/ys/event/e20260408land-gmdt0n/index.html <「履迹寻路」>
+- https://act.mihoyo.com/ys/event/e20260520invite-19ccy4/index.html <「魔女尼可的茶会」>
+- https://act.mihoyo.com/ys/event/e20260731reserve-y2xckt/index.html <「至冬将至」>
+- https://act.mihoyo.com/ys/event/e20260812winter-1npovj/index.html <「至冬漫游手册」>
+- https://act.mihoyo.com/ys/event/e20260928-review-kkmxf9/index.html <「周年拾光册」>
+- https://act.mihoyo.com/ys/event/e20261001ugc-ali0ea/index.html <「绮星盛会」>
+- https://act.mihoyo.com/ys/event/ys73preview7dlgjw/index.html <「长夜」>
 
 ## hoyofest
 - 2023 https://act.hoyoverse.com/ys/event/hoyofest2023-xrdqyw/index.html

@@ -1,0 +1,17 @@
+p1_c_icon_b.png
+size:597,318
+filter:Linear,Linear
+a
+bounds:446,55,146,258
+offsets:31,63,179,323
+b
+bounds:326,5,188,308
+offsets:5,7,193,316
+rotate:180
+c
+bounds:5,30,121,417
+offsets:6,17,127,434
+rotate:270
+x
+bounds:5,87,211,226
+offsets:9,9,229,244

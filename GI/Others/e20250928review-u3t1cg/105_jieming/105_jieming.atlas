@@ -1,0 +1,14 @@
+105_jieming.png
+size:489,278
+filter:Linear,Linear
+scale:0.7
+bg
+bounds:0,0,426,278
+offsets:5,7,438,292
+btn
+bounds:430,187,91,59
+offsets:7,7,104,72
+rotate:90
+mouse
+bounds:430,144,35,39
+offsets:7,7,49,53

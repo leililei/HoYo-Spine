@@ -1,0 +1,117 @@
+p16_kuang_c.png
+	size: 1622, 739
+	filter: Linear, Linear
+	scale: 0.35
+bg_e
+	bounds: 535, 13, 522, 724
+	offsets: 3, 3, 528, 730
+bg_icon_a
+	bounds: 1512, 11, 83, 112
+	offsets: 3, 3, 89, 118
+bg_icon_b
+	bounds: 1406, 7, 104, 116
+	offsets: 3, 3, 110, 122
+bg_icon_c
+	bounds: 1059, 8, 93, 73
+	offsets: 3, 3, 99, 79
+bg_icon_d
+	bounds: 1059, 83, 178, 187
+	offsets: 3, 3, 184, 193
+icon_a
+	bounds: 1561, 239, 34, 49
+	offsets: 3, 3, 40, 55
+	rotate: 90
+icon_b
+	bounds: 1581, 715, 26, 16
+	offsets: 3, 3, 32, 22
+icon_c
+	bounds: 1571, 441, 28, 28
+	offsets: 3, 3, 34, 34
+icon_d
+	bounds: 1597, 92, 23, 31
+	offsets: 3, 3, 29, 37
+icon_e
+	bounds: 1581, 641, 28, 35
+	offsets: 3, 3, 34, 41
+icon_f
+	bounds: 1571, 385, 54, 38
+	offsets: 3, 3, 60, 44
+	rotate: 90
+icon_g
+	bounds: 1551, 715, 28, 16
+	offsets: 3, 3, 34, 22
+icon_h
+	bounds: 1597, 69, 16, 21
+	offsets: 3, 3, 22, 27
+icon_i
+	bounds: 1498, 385, 71, 89
+	offsets: 3, 3, 77, 95
+icon_j
+	bounds: 1471, 670, 108, 34
+	offsets: 3, 3, 114, 40
+框
+	bounds: 2, 2, 531, 735
+	offsets: 3, 3, 537, 741
+水滴A_a
+	bounds: 1557, 587, 47, 52
+	offsets: 3, 3, 53, 58
+水滴A_b
+	bounds: 1557, 536, 50, 49
+	offsets: 3, 3, 56, 55
+水滴A_c
+	bounds: 1406, 125, 153, 153
+	offsets: 3, 3, 159, 159
+水滴A_特效_a
+	bounds: 1557, 476, 58, 57
+	offsets: 3, 3, 64, 63
+	rotate: 90
+水滴A_特效_b
+	bounds: 1238, 11, 71, 70
+	offsets: 3, 3, 77, 76
+水滴B_a
+	bounds: 1561, 125, 50, 53
+	offsets: 3, 3, 56, 59
+水滴B_b
+	bounds: 1561, 180, 43, 57
+	offsets: 3, 3, 49, 63
+水滴B_c
+	bounds: 1400, 511, 157, 155
+	offsets: 3, 3, 163, 161
+	rotate: 90
+水滴B_特效_a
+	bounds: 1581, 678, 24, 35
+	offsets: 3, 3, 30, 41
+水滴B_特效_b
+	bounds: 1400, 670, 65, 69
+	offsets: 3, 3, 71, 75
+	rotate: 90
+水滴B_特效_c
+	bounds: 1426, 280, 70, 182
+	offsets: 3, 3, 76, 188
+水滴B_特效_d
+	bounds: 1311, 15, 75, 66
+	offsets: 3, 3, 81, 72
+水滴B_特效_e
+	bounds: 1154, 9, 72, 82
+	offsets: 3, 3, 78, 88
+	rotate: 90
+水滴_碎A_a
+	bounds: 1287, 280, 229, 137
+	offsets: 3, 3, 235, 143
+	rotate: 90
+水滴_碎A_b
+	bounds: 1288, 511, 226, 110
+	offsets: 3, 3, 232, 116
+	rotate: 90
+水滴_碎B_a
+	bounds: 1498, 280, 99, 103
+	offsets: 3, 3, 105, 109
+水滴_碎B_b
+	bounds: 1239, 83, 195, 165
+	offsets: 3, 3, 201, 171
+	rotate: 90
+箭头
+	bounds: 1059, 472, 227, 265
+	offsets: 3, 3, 233, 271
+箱子
+	bounds: 1059, 272, 222, 198

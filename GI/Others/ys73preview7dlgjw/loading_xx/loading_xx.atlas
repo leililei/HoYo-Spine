@@ -1,0 +1,10 @@
+loading_xx.png
+size:172,213
+filter:Linear,Linear
+x_a
+bounds:0,0,135,213
+offsets:0,0,135,221
+x_b
+bounds:64,155,58,108
+offsets:5,5,68,118
+rotate:90

@@ -1,0 +1,11 @@
+217_bg.png
+size:428,794
+filter:Linear,Linear
+scale:0.3
+bg
+bounds:5,304,418,485
+x
+bounds:5,5,289,312
+rotate:90
+星
+bounds:327,241,39,53

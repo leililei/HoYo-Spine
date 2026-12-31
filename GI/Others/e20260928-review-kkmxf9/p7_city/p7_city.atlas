@@ -1,0 +1,11 @@
+p7_city.png
+size:491,304
+filter:Linear,Linear
+scale:0.35
+a
+bounds:0,0,431,304
+offsets:3,3,437,310
+光
+bounds:435,231,73,56
+offsets:3,4,80,63
+rotate:90

@@ -1,0 +1,16 @@
+p12_csjl.png
+size:800,577
+filter:Linear,Linear
+scale:0.35
+a_a
+bounds:652,104,124,134
+offsets:3,3,134,140
+a_b
+bounds:652,240,128,135
+offsets:2,7,135,150
+a_c
+bounds:652,377,147,199
+offsets:2,2,151,204
+b_a
+bounds:1,1,575,649
+rotate:90

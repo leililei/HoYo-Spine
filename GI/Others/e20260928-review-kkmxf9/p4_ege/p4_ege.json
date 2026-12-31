@@ -1,0 +1,136 @@
+{
+  "skeleton": {
+    "hash": "jB8aaJqHdkE",
+    "spine": "4.2.43",
+    "x": -84,
+    "y": -64.22,
+    "width": 168,
+    "height": 128.45
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "b",
+      "parent": "root",
+      "x": 3.77,
+      "y": -14.7
+    }
+  ],
+  "slots": [
+    {
+      "name": "q",
+      "bone": "root",
+      "attachment": "q"
+    },
+    {
+      "name": "蛋",
+      "bone": "root"
+    },
+    {
+      "name": "a",
+      "bone": "root",
+      "attachment": "a"
+    },
+    {
+      "name": "b",
+      "bone": "b",
+      "attachment": "b"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "a": {
+          "a": {
+            "x": 0.5,
+            "y": -24.5,
+            "width": 249,
+            "height": 166
+          }
+        },
+        "b": {
+          "b": {
+            "x": -4.77,
+            "y": 135.2,
+            "width": 324,
+            "height": 126
+          }
+        },
+        "q": {
+          "q": {
+            "y": -54.5,
+            "width": 480,
+            "height": 258
+          }
+        },
+        "蛋": {
+          "蛋": {
+            "x": 1.5,
+            "y": -28.5,
+            "width": 245,
+            "height": 172
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {}
+  },
+  "extra": {
+    "b": {
+      "rootBoneName": "b",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 2,
+          "scaleXAmp": 0.05,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0
+        }
+      }
+    }
+  },
+  "extraSlot": {
+    "a": {
+      "slotName": "a",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 1,
+          "delay": 0,
+          "min": 0.8,
+          "max": 1
+        }
+      }
+    },
+    "b": {
+      "slotName": "b",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 1,
+          "delay": 0.25,
+          "min": 0.8,
+          "max": 1
+        }
+      }
+    }
+  },
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

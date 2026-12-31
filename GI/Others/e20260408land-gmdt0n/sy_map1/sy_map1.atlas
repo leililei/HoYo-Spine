@@ -1,0 +1,8 @@
+sy_map1.png
+	size: 512, 512
+	filter: Linear, Linear
+图
+	bounds: 5, 174, 471, 293
+	offsets: 7, 8, 485, 308
+线
+	bounds: 5, 5, 328, 159

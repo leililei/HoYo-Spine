@@ -1,0 +1,91 @@
+guiye.png
+size:593,37
+filter:Linear,Linear
+scale:0.5
+bei hou die die jie 1
+bounds:514,21,11,7
+rotate:90
+bei hou die die jie 2
+bounds:476,18,14,8
+rotate:90
+dou mao di
+bounds:170,13,18,19
+dou mao qian mian
+bounds:139,9,22,23
+rotate:180
+hou shou
+bounds:359,6,26,13
+rotate:90
+hou tui
+bounds:274,11,21,21
+offsets:0,1,21,26
+lian
+bounds:250,14,14,18
+pi feng 1
+bounds:334,6,26,17
+offsets:0,0,29,17
+rotate:90
+pi feng 2
+bounds:430,7,25,17
+rotate:90
+qian shou
+bounds:301,14,26,18
+rotate:180
+qian tui
+bounds:45,12,20,49
+offsets:0,0,20,54
+rotate:90
+qun zi 1
+bounds:103,12,28,20
+rotate:180
+qun zi 2
+bounds:5,7,32,25
+tou fa1
+bounds:579,24,6,6
+tou fa2
+bounds:39,6,6,15
+rotate:90
+tou fa3
+bounds:513,5,6,9
+rotate:90
+tou fa4
+bounds:406,16,15,16
+tou fa5
+bounds:224,15,17,16
+rotate:90
+xiong kou chu die die jie 1
+bounds:583,8,6,5
+rotate:90
+xiong kou chu die die jie 2
+bounds:456,19,13,10
+rotate:90
+xiong kou chu die die jie 3
+bounds:493,7,15,11
+rotate:90
+xiong qian piao dai
+bounds:198,14,18,16
+rotate:90
+xiong qiang
+bounds:381,11,16,16
+you bian bian er duo mao qiu
+bounds:564,8,6,9
+rotate:90
+you bian mao zi er duo
+bounds:546,7,9,14
+rotate:180
+you bian yan jing
+bounds:330,7,3,4
+rotate:90
+you bian yan kuang
+bounds:456,6,5,3
+zui ba
+bounds:63,6,5,4
+zuo bian er duo mao qiu
+bounds:562,24,7,8
+zuo bian mao zi er duo
+bounds:531,16,8,16
+zuo bian yan jing
+bounds:272,6,3,4
+rotate:90
+zuo bian yan kuang
+bounds:425,6,5,3

@@ -1,0 +1,12 @@
+p5_yumao_a.png
+size:107,39
+filter:Linear,Linear
+b_a
+bounds:49,11,23,26
+offsets:9,9,41,44
+b_b
+bounds:77,19,28,18
+offsets:10,9,47,36
+b_c
+bounds:2,2,42,35
+offsets:9,9,60,54

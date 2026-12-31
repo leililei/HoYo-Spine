@@ -1,0 +1,27 @@
+p1_starline.png
+	size: 512, 128
+	filter: MipMapLinearLinear, MipMapLinearLinear
+line_a
+	bounds: 0, 37, 364, 17
+line_b
+	bounds: 0, 71, 378, 17
+line_c
+	bounds: 0, 54, 367, 17
+星星a
+	bounds: 469, 32, 14, 21
+	offsets: 1, 1, 16, 23
+	rotate: 90
+星星b
+	bounds: 469, 32, 14, 21
+	offsets: 1, 1, 16, 23
+	rotate: 90
+星星c
+	bounds: 469, 46, 28, 42
+	offsets: 1, 1, 30, 44
+点a
+	bounds: 0, 0, 125, 37
+点b
+	bounds: 125, 11, 26, 65
+	rotate: 90
+点c
+	bounds: 378, 21, 91, 67

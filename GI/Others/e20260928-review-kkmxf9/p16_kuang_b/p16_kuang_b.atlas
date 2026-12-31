@@ -1,0 +1,53 @@
+p16_kuang_b.png
+	size: 724, 1998
+	filter: Linear, Linear
+	scale: 0.35
+icon_a
+	bounds: 128, 9, 39, 43
+	offsets: 3, 3, 45, 49
+icon_b
+	bounds: 2, 4, 19, 13
+	offsets: 3, 3, 25, 19
+icon_c
+	bounds: 84, 9, 42, 43
+	offsets: 3, 3, 49, 49
+icon_d
+	bounds: 655, 451, 37, 83
+	offsets: 3, 3, 43, 89
+k
+	bounds: 2, 1106, 625, 890
+	offsets: 3, 3, 631, 896
+帽子
+	bounds: 2, 54, 229, 171
+	offsets: 3, 3, 235, 177
+底
+	bounds: 2, 227, 619, 877
+	offsets: 3, 3, 625, 883
+手_a
+	bounds: 625, 310, 80, 64
+手_b
+	bounds: 636, 375, 70, 74
+	offsets: 0, 0, 71, 74
+拖尾
+	bounds: 623, 1039, 99, 125
+椰壳
+	bounds: 450, 2, 223, 141
+	offsets: 3, 3, 229, 147
+	rotate: 90
+燃素_a
+	bounds: 593, 43, 266, 110
+	offsets: 0, 0, 267, 110
+	rotate: 270
+燃素_b
+	bounds: 169, 31, 39, 21
+	offsets: 4, 3, 47, 28
+燃素_c
+	bounds: 2, 19, 80, 33
+	offsets: 3, 3, 86, 40
+燃素_d
+	bounds: 23, 10, 13, 7
+	offsets: 3, 4, 19, 15
+身体
+	bounds: 233, 26, 199, 215
+	offsets: 14, 0, 214, 215
+	rotate: 90

@@ -1,0 +1,37 @@
+report_ct_bg.png
+size:1501,1560
+filter:Linear,Linear
+bg_a
+bounds:0,1450,814,89
+offsets:10,10,834,109
+bg_b
+bounds:0,0,1125,721
+offsets:10,10,1145,741
+分割
+bounds:0,1545,1333,15
+offsets:10,10,1353,35
+带_a
+bounds:1131,85,200,169
+offsets:1,1,208,172
+带_b
+bounds:1131,477,187,244
+offsets:0,0,187,249
+星_a
+bounds:1262,21,222,223
+offsets:2,0,227,226
+rotate:270
+星_b
+bounds:1297,370,98,95
+offsets:10,10,118,115
+星_c
+bounds:1325,249,114,115
+offsets:10,10,134,135
+矩形 682
+bounds:0,727,1501,717
+offsets:10,10,1521,737
+闪光 _a
+bounds:1401,370,76,97
+offsets:10,10,96,117
+闪光 _b
+bounds:1131,260,160,213
+offsets:10,10,180,233

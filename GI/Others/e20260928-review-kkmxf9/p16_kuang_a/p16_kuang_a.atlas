@@ -1,0 +1,78 @@
+p16_kuang_a.png
+	size: 1747, 847
+	filter: Linear, Linear
+	scale: 0.35
+A_后腿_A
+	bounds: 1244, 10, 67, 82
+	offsets: 1, 2, 69, 85
+A_后腿_B
+	bounds: 1307, 5, 66, 82
+	offsets: 2, 2, 172, 85
+A_头
+	bounds: 1481, 681, 164, 159
+A_头顶
+	bounds: 2, 21, 107, 54
+	offsets: 3, 3, 113, 60
+A_点点
+	bounds: 1498, 324, 187, 192
+	offsets: 3, 4, 197, 203
+B_后腿_A
+	bounds: 1447, 7, 52, 78
+	offsets: 0, 1, 52, 80
+B_后腿_B
+	bounds: 1673, 23, 55, 75
+	offsets: 0, 0, 56, 76
+B_头
+	bounds: 1113, 59, 135, 148
+	rotate: 270
+B_头顶
+	bounds: 111, 27, 86, 48
+	offsets: 3, 3, 92, 54
+B_点点
+	bounds: 1541, 139, 132, 183
+	offsets: 3, 3, 143, 189
+B_肚子
+	bounds: 1048, 11, 104, 75
+	offsets: 2, 0, 106, 75
+C_后腿_A
+	bounds: 398, 11, 53, 64
+	offsets: 1, 2, 55, 67
+C_后腿_B
+	bounds: 449, 8, 52, 66
+	offsets: 1, 2, 135, 68
+C_头
+	bounds: 1586, 517, 124, 119
+	offsets: 0, 0, 124, 120
+	rotate: 180
+C_头顶
+	bounds: 199, 34, 80, 41
+	offsets: 3, 3, 86, 47
+底
+	bounds: 541, 78, 529, 767
+	offsets: 3, 3, 535, 774
+树
+	bounds: 1072, 549, 290, 296
+框
+	bounds: 2, 77, 537, 768
+	offsets: 3, 3, 543, 774
+荷叶_a
+	bounds: 1072, 234, 374, 293
+	rotate: 90
+荷叶_b
+	bounds: 1072, 65, 311, 382
+	rotate: 270
+荷叶_c
+	bounds: 1317, 134, 284, 556
+	rotate: 180
+音符_a
+	bounds: 339, 23, 57, 52
+	offsets: 3, 3, 63, 58
+音符_b
+	bounds: 503, 19, 31, 56
+	offsets: 3, 3, 37, 62
+音符_c
+	bounds: 281, 20, 56, 55
+	offsets: 3, 3, 62, 61
+音符_d
+	bounds: 1469, 2, 303, 276
+	rotate: 270

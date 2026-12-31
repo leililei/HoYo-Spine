@@ -1,0 +1,14 @@
+p9_maodian.png
+size:324,266
+filter:Linear,Linear
+scale:0.35
+上
+bounds:0,0,136,266
+offsets:3,3,142,272
+光柱
+bounds:140,38,138,228
+offsets:3,4,144,235
+锚点
+bounds:282,102,164,42
+offsets:3,3,170,48
+rotate:90

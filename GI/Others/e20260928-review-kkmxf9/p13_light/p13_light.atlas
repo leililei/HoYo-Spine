@@ -1,0 +1,16 @@
+p13_light.png
+size:269,215
+filter:Linear,Linear
+scale:0.35
+a_a
+bounds:1,137,77,267
+offsets:6,3,86,277
+rotate:90
+a_b
+bounds:1,73,62,264
+offsets:6,3,79,278
+rotate:90
+a_c
+bounds:1,1,70,225
+offsets:6,38,89,268
+rotate:90

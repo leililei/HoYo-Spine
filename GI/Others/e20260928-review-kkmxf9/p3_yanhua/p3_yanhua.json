@@ -1,0 +1,5375 @@
+{
+  "skeleton": {
+    "hash": "/2NWTfnW6PQ",
+    "spine": "4.2.43",
+    "x": -384.99,
+    "y": -288.92,
+    "width": 765.09,
+    "height": 577.15
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "烟花1b_light",
+      "parent": "root",
+      "x": 885.52,
+      "y": -585.37
+    },
+    {
+      "name": "面具_light",
+      "parent": "root",
+      "x": 576.51,
+      "y": -14.83
+    },
+    {
+      "name": "烟花3_light",
+      "parent": "root",
+      "x": 353.58,
+      "y": 514.28
+    },
+    {
+      "name": "樱花b",
+      "parent": "root",
+      "x": -617.38,
+      "y": -233.31
+    },
+    {
+      "name": "烟花2_light",
+      "parent": "root",
+      "x": -918.83,
+      "y": -544.74
+    },
+    {
+      "name": "烟花3_light2",
+      "parent": "烟花3_light"
+    },
+    {
+      "name": "烟花3_light3",
+      "parent": "烟花3_light"
+    },
+    {
+      "name": "烟花3a_light",
+      "parent": "烟花3_light",
+      "length": 434.87,
+      "rotation": 90.33,
+      "x": 7.86,
+      "y": -766.19
+    },
+    {
+      "name": "樱花b2",
+      "parent": "樱花b"
+    },
+    {
+      "name": "樱花b3",
+      "parent": "樱花b"
+    },
+    {
+      "name": "樱花b4",
+      "parent": "樱花b"
+    },
+    {
+      "name": "樱花b5",
+      "parent": "樱花b"
+    },
+    {
+      "name": "樱花d",
+      "parent": "樱花b",
+      "length": 304.63,
+      "rotation": 89.22,
+      "x": -1.42,
+      "y": -448.64
+    },
+    {
+      "name": "烟花1b_light2",
+      "parent": "烟花1b_light"
+    },
+    {
+      "name": "烟花1b_light3",
+      "parent": "烟花1b_light"
+    },
+    {
+      "name": "烟花1b_light4",
+      "parent": "烟花1b_light"
+    },
+    {
+      "name": "烟花1c",
+      "parent": "烟花1b_light",
+      "length": 186.96,
+      "rotation": 89.49,
+      "x": 2.64,
+      "y": -232.66
+    },
+    {
+      "name": "烟花2_light2",
+      "parent": "烟花2_light"
+    },
+    {
+      "name": "烟花2_light3",
+      "parent": "烟花2_light"
+    },
+    {
+      "name": "烟花2_light4",
+      "parent": "烟花2_light"
+    },
+    {
+      "name": "烟花2c",
+      "parent": "烟花2_light",
+      "length": 147.29,
+      "rotation": 89.81,
+      "x": 0.86,
+      "y": -197.07
+    },
+    {
+      "name": "面具_light2",
+      "parent": "面具_light"
+    },
+    {
+      "name": "面具_light3",
+      "parent": "面具_light"
+    },
+    {
+      "name": "面具_light4",
+      "parent": "面具_light"
+    },
+    {
+      "name": "面具_light6",
+      "parent": "面具_light"
+    },
+    {
+      "name": "面具_light7",
+      "parent": "面具_light"
+    },
+    {
+      "name": "烟花3_light5",
+      "parent": "烟花3_light"
+    },
+    {
+      "name": "面具d_light",
+      "parent": "面具_light",
+      "length": 375,
+      "rotation": 90,
+      "x": -7.63,
+      "y": -535.54
+    }
+  ],
+  "slots": [
+    {
+      "name": "烟花3c",
+      "bone": "烟花3_light3",
+      "attachment": "烟花3c"
+    },
+    {
+      "name": "烟花3b",
+      "bone": "烟花3_light2",
+      "attachment": "烟花3b"
+    },
+    {
+      "name": "烟花3a",
+      "bone": "烟花3a_light",
+      "attachment": "烟花3a"
+    },
+    {
+      "name": "烟花3c_light",
+      "bone": "烟花3_light3",
+      "attachment": "烟花3c_light",
+      "blend": "additive"
+    },
+    {
+      "name": "烟花3b_light",
+      "bone": "烟花3_light2",
+      "attachment": "烟花3b_light",
+      "blend": "additive"
+    },
+    {
+      "name": "烟花3a_light",
+      "bone": "烟花3a_light",
+      "attachment": "烟花3a_light",
+      "blend": "additive"
+    },
+    {
+      "name": "烟花3_light",
+      "bone": "烟花3_light5",
+      "attachment": "烟花3_light",
+      "blend": "additive"
+    },
+    {
+      "name": "烟花3_light2",
+      "bone": "烟花2_light4",
+      "attachment": "烟花3_light",
+      "blend": "additive"
+    },
+    {
+      "name": "烟花2c",
+      "bone": "烟花2c",
+      "attachment": "烟花2c"
+    },
+    {
+      "name": "烟花2b",
+      "bone": "烟花2_light3",
+      "attachment": "烟花2b"
+    },
+    {
+      "name": "烟花2a",
+      "bone": "烟花2_light2",
+      "attachment": "烟花2a"
+    },
+    {
+      "name": "烟花2c_light",
+      "bone": "烟花2c",
+      "attachment": "烟花2c_light",
+      "blend": "additive"
+    },
+    {
+      "name": "烟花2b_light",
+      "bone": "烟花2_light3",
+      "attachment": "烟花2b_light",
+      "blend": "additive"
+    },
+    {
+      "name": "烟花2a_light",
+      "bone": "烟花2_light2",
+      "attachment": "烟花2a_light",
+      "blend": "additive"
+    },
+    {
+      "name": "烟花1c",
+      "bone": "烟花1c",
+      "attachment": "烟花1c"
+    },
+    {
+      "name": "烟花1b",
+      "bone": "烟花1b_light3",
+      "attachment": "烟花1b"
+    },
+    {
+      "name": "烟花1a",
+      "bone": "烟花1b_light2",
+      "attachment": "烟花1a"
+    },
+    {
+      "name": "烟花1c_light",
+      "bone": "烟花1c",
+      "attachment": "烟花1c_light",
+      "blend": "additive"
+    },
+    {
+      "name": "烟花1b_light",
+      "bone": "烟花1b_light3",
+      "attachment": "烟花1b_light",
+      "blend": "additive"
+    },
+    {
+      "name": "烟花1a_light",
+      "bone": "烟花1b_light2",
+      "attachment": "烟花1a_light",
+      "blend": "additive"
+    },
+    {
+      "name": "烟花1_light",
+      "bone": "烟花1b_light4",
+      "attachment": "烟花1_light",
+      "blend": "additive"
+    },
+    {
+      "name": "樱花d",
+      "bone": "樱花d",
+      "attachment": "樱花d"
+    },
+    {
+      "name": "樱花c",
+      "bone": "樱花b4",
+      "attachment": "樱花c"
+    },
+    {
+      "name": "樱花b",
+      "bone": "樱花b3",
+      "attachment": "樱花b"
+    },
+    {
+      "name": "樱花a",
+      "bone": "樱花b2",
+      "attachment": "樱花a"
+    },
+    {
+      "name": "樱花d_light",
+      "bone": "樱花d",
+      "attachment": "樱花d_light",
+      "blend": "additive"
+    },
+    {
+      "name": "樱花c_light",
+      "bone": "樱花b4",
+      "attachment": "樱花c_light",
+      "blend": "additive"
+    },
+    {
+      "name": "樱花b_light",
+      "bone": "樱花b3",
+      "attachment": "樱花b_light",
+      "blend": "additive"
+    },
+    {
+      "name": "樱花a_light",
+      "bone": "樱花b2",
+      "attachment": "樱花a_light",
+      "blend": "additive"
+    },
+    {
+      "name": "樱花_light",
+      "bone": "樱花b5",
+      "attachment": "樱花_light",
+      "blend": "additive"
+    },
+    {
+      "name": "面具e",
+      "bone": "面具_light6",
+      "attachment": "面具e"
+    },
+    {
+      "name": "面具d",
+      "bone": "面具d_light",
+      "attachment": "面具d"
+    },
+    {
+      "name": "面具c",
+      "bone": "面具_light4",
+      "attachment": "面具c"
+    },
+    {
+      "name": "面具b",
+      "bone": "面具_light3",
+      "attachment": "面具b"
+    },
+    {
+      "name": "面具a",
+      "bone": "面具_light2",
+      "attachment": "面具a"
+    },
+    {
+      "name": "面具e_light",
+      "bone": "面具_light6",
+      "attachment": "面具e_light",
+      "blend": "additive"
+    },
+    {
+      "name": "面具d_light",
+      "bone": "面具d_light",
+      "attachment": "面具d_light",
+      "blend": "additive"
+    },
+    {
+      "name": "面具c_light",
+      "bone": "面具_light4",
+      "attachment": "面具c_light",
+      "blend": "additive"
+    },
+    {
+      "name": "面具b_light",
+      "bone": "面具_light3",
+      "attachment": "面具b_light",
+      "blend": "additive"
+    },
+    {
+      "name": "面具_light",
+      "bone": "面具_light7",
+      "attachment": "面具_light",
+      "blend": "additive"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "樱花a": {
+          "樱花a": {
+            "x": 6.88,
+            "y": -23.19,
+            "width": 517,
+            "height": 500
+          }
+        },
+        "樱花a_light": {
+          "樱花a_light": {
+            "x": 6.88,
+            "y": -23.19,
+            "width": 553,
+            "height": 538
+          }
+        },
+        "樱花b": {
+          "樱花b": {
+            "x": 2.38,
+            "y": -29.69,
+            "width": 514,
+            "height": 385
+          }
+        },
+        "樱花b_light": {
+          "樱花b_light": {
+            "x": 1.88,
+            "y": -28.69,
+            "width": 551,
+            "height": 421
+          }
+        },
+        "樱花c": {
+          "樱花c": {
+            "x": 2.38,
+            "y": 9.31,
+            "width": 340,
+            "height": 325
+          }
+        },
+        "樱花c_light": {
+          "樱花c_light": {
+            "x": 1.88,
+            "y": 8.81,
+            "width": 367,
+            "height": 352
+          }
+        },
+        "樱花d": {
+          "樱花d": {
+            "x": 159.46,
+            "y": -0.11,
+            "rotation": -89.22,
+            "width": 33,
+            "height": 332
+          }
+        },
+        "樱花d_light": {
+          "樱花d_light": {
+            "x": 165.96,
+            "y": -0.02,
+            "rotation": -89.22,
+            "width": 71,
+            "height": 355
+          }
+        },
+        "樱花_light": {
+          "樱花_light": {
+            "x": 4.38,
+            "y": 15.81,
+            "width": 402,
+            "height": 442
+          }
+        },
+        "烟花1a": {
+          "烟花1a": {
+            "x": -23.52,
+            "y": 20.87,
+            "width": 296,
+            "height": 316
+          }
+        },
+        "烟花1a_light": {
+          "烟花1a_light": {
+            "x": -23.52,
+            "y": 22.37,
+            "width": 330,
+            "height": 351
+          }
+        },
+        "烟花1b": {
+          "烟花1b": {
+            "x": 6.48,
+            "y": -3.63,
+            "width": 352,
+            "height": 341
+          }
+        },
+        "烟花1b_light": {
+          "烟花1b_light": {
+            "x": 6.98,
+            "y": -3.13,
+            "width": 387,
+            "height": 376
+          }
+        },
+        "烟花1c": {
+          "烟花1c": {
+            "x": 128.03,
+            "y": 0.8,
+            "rotation": -89.49,
+            "width": 33,
+            "height": 251
+          }
+        },
+        "烟花1c_light": {
+          "烟花1c_light": {
+            "x": 132.04,
+            "y": -0.66,
+            "rotation": -89.49,
+            "width": 72,
+            "height": 279
+          }
+        },
+        "烟花1_light": {
+          "烟花1_light": {
+            "x": 4.48,
+            "y": -10.13,
+            "width": 388,
+            "height": 388
+          }
+        },
+        "烟花2a": {
+          "烟花2a": {
+            "x": -15.17,
+            "y": 16.74,
+            "width": 216,
+            "height": 231
+          }
+        },
+        "烟花2a_light": {
+          "烟花2a_light": {
+            "x": -14.67,
+            "y": 18.24,
+            "width": 251,
+            "height": 266
+          }
+        },
+        "烟花2b": {
+          "烟花2b": {
+            "x": 6.33,
+            "y": -0.76,
+            "width": 217,
+            "height": 212
+          }
+        },
+        "烟花2b_light": {
+          "烟花2b_light": {
+            "x": 6.33,
+            "y": -0.26,
+            "width": 253,
+            "height": 245
+          }
+        },
+        "烟花2c": {
+          "烟花2c": {
+            "x": 103.31,
+            "y": 0.36,
+            "rotation": -89.81,
+            "width": 32,
+            "height": 212
+          }
+        },
+        "烟花2c_light": {
+          "烟花2c_light": {
+            "x": 107.32,
+            "y": -0.12,
+            "rotation": -89.81,
+            "width": 71,
+            "height": 242
+          }
+        },
+        "烟花3a": {
+          "烟花3a": {
+            "x": 223.41,
+            "y": -0.36,
+            "rotation": -90.33,
+            "width": 33,
+            "height": 458
+          }
+        },
+        "烟花3a_light": {
+          "烟花3a_light": {
+            "x": 232.41,
+            "y": -0.41,
+            "rotation": -90.33,
+            "width": 73,
+            "height": 476
+          }
+        },
+        "烟花3b": {
+          "烟花3b": {
+            "x": -31.08,
+            "y": 29.22,
+            "width": 489,
+            "height": 524
+          }
+        },
+        "烟花3b_light": {
+          "烟花3b_light": {
+            "x": -31.08,
+            "y": 29.72,
+            "width": 521,
+            "height": 559
+          }
+        },
+        "烟花3c": {
+          "烟花3c": {
+            "x": 21.92,
+            "y": -14.78,
+            "width": 585,
+            "height": 568
+          }
+        },
+        "烟花3c_light": {
+          "烟花3c_light": {
+            "x": 21.92,
+            "y": -13.78,
+            "width": 619,
+            "height": 600
+          }
+        },
+        "烟花3_light": {
+          "烟花3_light": {
+            "x": -3.08,
+            "y": 41.22,
+            "width": 527,
+            "height": 528
+          }
+        },
+        "烟花3_light2": {
+          "烟花3_light": {
+            "scaleX": 0.6874,
+            "scaleY": 0.6874,
+            "width": 527,
+            "height": 528
+          }
+        },
+        "面具a": {
+          "面具a": {
+            "x": 32.99,
+            "y": 48.83,
+            "width": 575,
+            "height": 591
+          }
+        },
+        "面具b": {
+          "面具b": {
+            "x": 14.99,
+            "y": -1.17,
+            "width": 617,
+            "height": 603
+          }
+        },
+        "面具b_light": {
+          "面具b_light": {
+            "x": 14.99,
+            "y": -1.67,
+            "width": 653,
+            "height": 638
+          }
+        },
+        "面具c": {
+          "面具c": {
+            "x": 1.49,
+            "y": 14.83,
+            "width": 426,
+            "height": 457
+          }
+        },
+        "面具c_light": {
+          "面具c_light": {
+            "x": 1.49,
+            "y": 15.33,
+            "width": 462,
+            "height": 494
+          }
+        },
+        "面具d": {
+          "面具d": {
+            "x": 193.87,
+            "y": 0.38,
+            "rotation": -90,
+            "width": 33,
+            "height": 388
+          }
+        },
+        "面具d_light": {
+          "面具d_light": {
+            "x": 201.37,
+            "y": 0.38,
+            "rotation": -90,
+            "width": 71,
+            "height": 409
+          }
+        },
+        "面具e": {
+          "面具e": {
+            "x": 16.99,
+            "y": 21.83,
+            "width": 253,
+            "height": 303
+          }
+        },
+        "面具e_light": {
+          "面具e_light": {
+            "x": 16.99,
+            "y": 21.33,
+            "width": 293,
+            "height": 342
+          }
+        },
+        "面具_light": {
+          "面具_light": {
+            "x": -0.51,
+            "y": 8.33,
+            "width": 646,
+            "height": 646
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "0": {
+      "slots": {
+        "樱花a": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花a_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花b": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花b_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花c": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花c_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花d": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花d_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1a": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1a_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1b": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1b_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1c": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1c_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花2a": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花2a_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花2b": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花2b_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花2c": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花2c_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3a": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3a_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3b": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3b_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3c": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3c_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3_light2": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具a": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具b": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具b_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具c": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具c_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具d": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具d_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具e": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具e_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "烟花1c": {
+          "translate": [
+            {
+              "y": -414.22
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        },
+        "樱花b2": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "樱花b3": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "樱花b4": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "樱花d": {
+          "translate": [
+            {
+              "y": -414.22
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        },
+        "樱花b5": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        },
+        "烟花2c": {
+          "translate": [
+            {
+              "y": -414.22
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        },
+        "面具d_light": {
+          "translate": [
+            {
+              "y": -687.18
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        },
+        "烟花3a_light": {
+          "translate": [
+            {
+              "y": -766.79
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        },
+        "烟花2_light4": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        },
+        "烟花3_light5": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        },
+        "面具_light7": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        },
+        "烟花1b_light2": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花1b_light3": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花1b_light4": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花2_light2": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花2_light3": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花3_light2": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花3_light3": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light2": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light3": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light4": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light6": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        }
+      }
+    },
+    "a": {
+      "slots": {
+        "樱花a": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "value": 0,
+              "curve": [
+                0.489,
+                0.33,
+                0.541,
+                1
+              ]
+            },
+            {
+              "time": 0.6,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "value": 1,
+              "curve": [
+                1.205,
+                1,
+                1.462,
+                0
+              ]
+            },
+            {
+              "time": 1.7333,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "value": 0
+            }
+          ]
+        },
+        "樱花a_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "value": 0,
+              "curve": [
+                0.489,
+                0.33,
+                0.541,
+                1
+              ]
+            },
+            {
+              "time": 0.6,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "value": 1
+            },
+            {
+              "time": 1.0333,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.1,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.1667,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.2667,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.3333,
+              "value": 0.18750614
+            },
+            {
+              "time": 1.4667,
+              "value": 0.56726235
+            },
+            {
+              "time": 1.5333,
+              "value": 0.09139054
+            },
+            {
+              "time": 1.6333,
+              "value": 0.20288888
+            },
+            {
+              "time": 1.7333,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "value": 0
+            }
+          ]
+        },
+        "樱花b": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "value": 0,
+              "curve": [
+                0.633,
+                0.33,
+                0.702,
+                1
+              ]
+            },
+            {
+              "time": 0.7667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1333,
+              "value": 1,
+              "curve": [
+                1.429,
+                1,
+                1.738,
+                0
+              ]
+            },
+            {
+              "time": 2.0333,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "value": 0
+            }
+          ]
+        },
+        "樱花b_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "value": 0,
+              "curve": [
+                0.633,
+                0.33,
+                0.702,
+                1
+              ]
+            },
+            {
+              "time": 0.7667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1333,
+              "value": 1
+            },
+            {
+              "time": 1.2333,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.3,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.3667,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.5333,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.6,
+              "value": 0.18750614
+            },
+            {
+              "time": 1.7,
+              "value": 0.56726235
+            },
+            {
+              "time": 1.7667,
+              "value": 0.09139054
+            },
+            {
+              "time": 1.8667,
+              "value": 0.20288888
+            },
+            {
+              "time": 2.0333,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "value": 0
+            }
+          ]
+        },
+        "樱花c": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "value": 0,
+              "curve": [
+                0.622,
+                0.33,
+                0.714,
+                1
+              ]
+            },
+            {
+              "time": 0.8,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2667,
+              "value": 1,
+              "curve": [
+                1.662,
+                1,
+                2.038,
+                0
+              ]
+            },
+            {
+              "time": 2.4333,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "value": 0
+            }
+          ]
+        },
+        "樱花c_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "value": 0,
+              "curve": [
+                0.622,
+                0.33,
+                0.714,
+                1
+              ]
+            },
+            {
+              "time": 0.8,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2667,
+              "value": 1
+            },
+            {
+              "time": 1.4333,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.5333,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.6333,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.7667,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.8667,
+              "value": 0.18750614
+            },
+            {
+              "time": 2.0667,
+              "value": 0.56726235
+            },
+            {
+              "time": 2.1333,
+              "value": 0.09139054
+            },
+            {
+              "time": 2.3,
+              "value": 0.20288888
+            },
+            {
+              "time": 2.4333,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "value": 0
+            }
+          ]
+        },
+        "樱花d": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": [
+                0.071,
+                0,
+                0.129,
+                1
+              ]
+            },
+            {
+              "time": 0.2,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "value": 1,
+              "curve": [
+                0.797,
+                1,
+                0.937,
+                0
+              ]
+            },
+            {
+              "time": 1.0667,
+              "value": 0.0011,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "value": 0
+            }
+          ]
+        },
+        "樱花d_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": [
+                0.071,
+                0,
+                0.129,
+                1
+              ]
+            },
+            {
+              "time": 0.2,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "value": 1,
+              "curve": [
+                0.797,
+                1,
+                0.937,
+                0
+              ]
+            },
+            {
+              "time": 1.0667,
+              "value": 0.0011,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "value": 0
+            }
+          ]
+        },
+        "樱花_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "value": 0,
+              "curve": [
+                0.512,
+                0.11,
+                0.522,
+                1
+              ]
+            },
+            {
+              "time": 0.5333,
+              "value": 1,
+              "curve": [
+                0.71,
+                1,
+                0.89,
+                0
+              ]
+            },
+            {
+              "time": 1.0667,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "樱花b2": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6,
+              "curve": [
+                0.978,
+                0,
+                1.256,
+                0,
+                0.978,
+                0,
+                1.407,
+                -33.02
+              ]
+            },
+            {
+              "time": 1.6333,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.422,
+                0.452,
+                0.511,
+                0.908,
+                0.422,
+                0.452,
+                0.511,
+                0.908
+              ]
+            },
+            {
+              "time": 0.6,
+              "curve": [
+                0.944,
+                1.355,
+                1.256,
+                1.518,
+                0.944,
+                1.355,
+                1.256,
+                1.518
+              ]
+            },
+            {
+              "time": 1.6333,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "樱花b3": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7667,
+              "curve": [
+                1.178,
+                0,
+                1.455,
+                0,
+                1.178,
+                0,
+                1.62,
+                -33.02
+              ]
+            },
+            {
+              "time": 1.8667,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.0333,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.567,
+                0.452,
+                0.667,
+                0.904,
+                0.567,
+                0.452,
+                0.667,
+                0.904
+              ]
+            },
+            {
+              "time": 0.7667,
+              "curve": [
+                1.133,
+                1.351,
+                1.455,
+                1.518,
+                1.133,
+                1.351,
+                1.455,
+                1.518
+              ]
+            },
+            {
+              "time": 1.8667,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.0333,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "樱花b4": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "curve": [
+                1.35,
+                0,
+                1.75,
+                0,
+                1.35,
+                0,
+                1.97,
+                -33.02
+              ]
+            },
+            {
+              "time": 2.3,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4333,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.533,
+                0.452,
+                0.667,
+                0.906,
+                0.533,
+                0.452,
+                0.667,
+                0.906
+              ]
+            },
+            {
+              "time": 0.8,
+              "curve": [
+                1.3,
+                1.353,
+                1.75,
+                1.518,
+                1.3,
+                1.353,
+                1.75,
+                1.518
+              ]
+            },
+            {
+              "time": 2.3,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4333,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "樱花b5": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "x": 0.1,
+              "y": 0.1
+            },
+            {
+              "time": 0.5667,
+              "x": 1.797,
+              "y": 1.797
+            },
+            {
+              "time": 1.0667,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        },
+        "樱花d": {
+          "translate": [
+            {
+              "y": -414.22,
+              "curve": [
+                0.165,
+                0,
+                0.335,
+                0,
+                0.165,
+                -276.14,
+                0.335,
+                -92.35
+              ]
+            },
+            {
+              "time": 0.5,
+              "curve": [
+                0.689,
+                0,
+                0.878,
+                0,
+                0.689,
+                105.54,
+                0.878,
+                119.64
+              ]
+            },
+            {
+              "time": 1.0667,
+              "y": 179.46,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "y": -414.22
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324,
+              "curve": [
+                0.165,
+                0.55,
+                0.335,
+                1,
+                0.165,
+                0.55,
+                0.335,
+                1
+              ]
+            },
+            {
+              "time": 0.5,
+              "curve": [
+                0.689,
+                1,
+                0.878,
+                0.827,
+                0.689,
+                1,
+                0.878,
+                1
+              ]
+            },
+            {
+              "time": 1.0667,
+              "x": 0.741,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7,
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        }
+      }
+    },
+    "a0": {
+      "slots": {
+        "樱花a": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花a_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花b": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花b_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花c": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花c_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花d": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花d_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "樱花_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "樱花b2": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "樱花b3": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "樱花b4": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "樱花b5": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        },
+        "樱花d": {
+          "translate": [
+            {
+              "y": -414.22
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        }
+      }
+    },
+    "b": {
+      "slots": {
+        "烟花1a": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "value": 0,
+              "curve": [
+                0.489,
+                0.33,
+                0.544,
+                1
+              ]
+            },
+            {
+              "time": 0.6,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9,
+              "value": 1,
+              "curve": [
+                1.156,
+                1,
+                1.411,
+                0
+              ]
+            },
+            {
+              "time": 1.6667,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "value": 0
+            }
+          ]
+        },
+        "烟花1a_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "value": 0,
+              "curve": [
+                0.489,
+                0.33,
+                0.544,
+                1
+              ]
+            },
+            {
+              "time": 0.6,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9,
+              "value": 1
+            },
+            {
+              "time": 1,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.0667,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.1333,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.2333,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.3,
+              "value": 0.18750614
+            },
+            {
+              "time": 1.4,
+              "value": 0.56726235
+            },
+            {
+              "time": 1.4667,
+              "value": 0.09139054
+            },
+            {
+              "time": 1.5667,
+              "value": 0.20288888
+            },
+            {
+              "time": 1.6667,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "value": 0
+            }
+          ]
+        },
+        "烟花1b": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "value": 0,
+              "curve": [
+                0.567,
+                0.33,
+                0.641,
+                1
+              ]
+            },
+            {
+              "time": 0.7,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "value": 1,
+              "curve": [
+                1.271,
+                1,
+                1.563,
+                0
+              ]
+            },
+            {
+              "time": 1.8333,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "value": 0
+            }
+          ]
+        },
+        "烟花1b_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "value": 0,
+              "curve": [
+                0.567,
+                0.33,
+                0.641,
+                1
+              ]
+            },
+            {
+              "time": 0.7,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "value": 1
+            },
+            {
+              "time": 1.1,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.2,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.2667,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.3667,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.4333,
+              "value": 0.18750614
+            },
+            {
+              "time": 1.5333,
+              "value": 0.56726235
+            },
+            {
+              "time": 1.6,
+              "value": 0.09139054
+            },
+            {
+              "time": 1.7,
+              "value": 0.20288888
+            },
+            {
+              "time": 1.8333,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "value": 0
+            }
+          ]
+        },
+        "烟花1c": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": [
+                0.047,
+                0,
+                0.086,
+                1
+              ]
+            },
+            {
+              "time": 0.1333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "value": 1,
+              "curve": [
+                0.414,
+                1,
+                0.486,
+                0
+              ]
+            },
+            {
+              "time": 0.5667,
+              "value": 0.0011,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "value": 0
+            }
+          ]
+        },
+        "烟花1c_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": [
+                0.047,
+                0,
+                0.086,
+                1
+              ]
+            },
+            {
+              "time": 0.1333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "value": 1,
+              "curve": [
+                0.414,
+                1,
+                0.486,
+                0
+              ]
+            },
+            {
+              "time": 0.5667,
+              "value": 0.0011,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "value": 0
+            }
+          ]
+        },
+        "烟花1_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "value": 0,
+              "curve": [
+                0.51,
+                0.11,
+                0.523,
+                1
+              ]
+            },
+            {
+              "time": 0.5333,
+              "value": 1,
+              "curve": [
+                0.69,
+                1,
+                0.844,
+                0
+              ]
+            },
+            {
+              "time": 1,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "烟花1b_light2": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6,
+              "curve": [
+                0.956,
+                0,
+                1.211,
+                0,
+                0.956,
+                0,
+                1.353,
+                -33.02
+              ]
+            },
+            {
+              "time": 1.5667,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.6667,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.422,
+                0.452,
+                0.511,
+                0.903,
+                0.422,
+                0.452,
+                0.511,
+                0.903
+              ]
+            },
+            {
+              "time": 0.6,
+              "curve": [
+                0.922,
+                1.35,
+                1.211,
+                1.518,
+                0.922,
+                1.35,
+                1.211,
+                1.518
+              ]
+            },
+            {
+              "time": 1.5667,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.6667,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花1b_light3": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "curve": [
+                1.076,
+                0,
+                1.324,
+                0,
+                1.076,
+                0,
+                1.474,
+                -33.02
+              ]
+            },
+            {
+              "time": 1.7,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.8333,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.5,
+                0.452,
+                0.6,
+                0.897,
+                0.5,
+                0.452,
+                0.6,
+                0.897
+              ]
+            },
+            {
+              "time": 0.7,
+              "curve": [
+                1.033,
+                1.344,
+                1.324,
+                1.518,
+                1.033,
+                1.344,
+                1.324,
+                1.518
+              ]
+            },
+            {
+              "time": 1.7,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.8333,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花1b_light4": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "curve": [
+                1.034,
+                0,
+                1.266,
+                0,
+                1.034,
+                0,
+                1.4,
+                -33.02
+              ]
+            },
+            {
+              "time": 1.6,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.544,
+                0.452,
+                0.622,
+                0.908,
+                0.544,
+                0.452,
+                0.622,
+                0.908
+              ]
+            },
+            {
+              "time": 0.7,
+              "curve": [
+                1,
+                1.355,
+                1.266,
+                1.518,
+                1,
+                1.355,
+                1.266,
+                1.518
+              ]
+            },
+            {
+              "time": 1.6,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花1c": {
+          "translate": [
+            {
+              "y": -414.22,
+              "curve": [
+                0.111,
+                0,
+                0.222,
+                0,
+                0.111,
+                -276.14,
+                0.222,
+                -138.07
+              ]
+            },
+            {
+              "time": 0.3333
+            },
+            {
+              "time": 0.5667,
+              "y": 57.58,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "y": -414.22
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324,
+              "curve": [
+                0.111,
+                0.55,
+                0.222,
+                0.775,
+                0.111,
+                0.55,
+                0.222,
+                0.775
+              ]
+            },
+            {
+              "time": 0.3333
+            },
+            {
+              "time": 0.5667,
+              "x": 0.741,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        }
+      }
+    },
+    "b0": {
+      "slots": {
+        "烟花1a": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1a_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1b": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1b_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1c": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1c_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花1_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "烟花1b_light2": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花1b_light3": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花1b_light4": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花1c": {
+          "translate": [
+            {
+              "y": -414.22
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        }
+      }
+    },
+    "c": {
+      "slots": {
+        "烟花2a": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "value": 0,
+              "curve": [
+                0.589,
+                0.33,
+                0.644,
+                1
+              ]
+            },
+            {
+              "time": 0.7,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "value": 1,
+              "curve": [
+                1.256,
+                1,
+                1.511,
+                0
+              ]
+            },
+            {
+              "time": 1.7667,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "value": 0
+            }
+          ]
+        },
+        "烟花2a_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "value": 0,
+              "curve": [
+                0.589,
+                0.33,
+                0.644,
+                1
+              ]
+            },
+            {
+              "time": 0.7,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "value": 1
+            },
+            {
+              "time": 1.1,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.1667,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.2333,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.3333,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.4,
+              "value": 0.18750614
+            },
+            {
+              "time": 1.5,
+              "value": 0.56726235
+            },
+            {
+              "time": 1.5667,
+              "value": 0.09139054
+            },
+            {
+              "time": 1.6667,
+              "value": 0.20288888
+            },
+            {
+              "time": 1.7667,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "value": 0
+            }
+          ]
+        },
+        "烟花2b": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "value": 0,
+              "curve": [
+                0.756,
+                0.33,
+                0.808,
+                1
+              ]
+            },
+            {
+              "time": 0.8667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "value": 1,
+              "curve": [
+                1.438,
+                1,
+                1.729,
+                0
+              ]
+            },
+            {
+              "time": 2,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "value": 0
+            }
+          ]
+        },
+        "烟花2b_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "value": 0,
+              "curve": [
+                0.756,
+                0.33,
+                0.808,
+                1
+              ]
+            },
+            {
+              "time": 0.8667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "value": 1
+            },
+            {
+              "time": 1.3,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.3667,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.4333,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.5333,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.6,
+              "value": 0.18750614
+            },
+            {
+              "time": 1.7,
+              "value": 0.56726235
+            },
+            {
+              "time": 1.7667,
+              "value": 0.09139054
+            },
+            {
+              "time": 1.9,
+              "value": 0.20288888
+            },
+            {
+              "time": 2,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "value": 0
+            }
+          ]
+        },
+        "烟花2c": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": [
+                0.067,
+                0,
+                0.133,
+                1
+              ]
+            },
+            {
+              "time": 0.2,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "value": 1,
+              "curve": [
+                0.589,
+                1,
+                0.711,
+                0
+              ]
+            },
+            {
+              "time": 0.8333,
+              "value": 0.0011,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "value": 0
+            }
+          ]
+        },
+        "烟花2c_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": [
+                0.067,
+                0,
+                0.133,
+                1
+              ]
+            },
+            {
+              "time": 0.2,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "value": 1,
+              "curve": [
+                0.589,
+                1,
+                0.711,
+                0
+              ]
+            },
+            {
+              "time": 0.8333,
+              "value": 0.0011,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "value": 0
+            }
+          ]
+        },
+        "烟花3_light2": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "value": 0,
+              "curve": [
+                0.478,
+                0.11,
+                0.489,
+                1
+              ]
+            },
+            {
+              "time": 0.5,
+              "value": 1,
+              "curve": [
+                0.667,
+                1,
+                0.833,
+                0
+              ]
+            },
+            {
+              "time": 1,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "烟花2c": {
+          "translate": [
+            {
+              "y": -414.22,
+              "curve": [
+                0.156,
+                0,
+                0.311,
+                0,
+                0.156,
+                -276.14,
+                0.311,
+                -138.07
+              ]
+            },
+            {
+              "time": 0.4667
+            },
+            {
+              "time": 0.8333,
+              "y": 57.58,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "y": -414.22
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324,
+              "curve": [
+                0.156,
+                0.55,
+                0.311,
+                0.775,
+                0.156,
+                0.55,
+                0.311,
+                0.775
+              ]
+            },
+            {
+              "time": 0.4667
+            },
+            {
+              "time": 0.8333,
+              "x": 0.741,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        },
+        "烟花2_light2": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "curve": [
+                1.056,
+                0,
+                1.311,
+                0,
+                1.056,
+                0,
+                1.453,
+                -33.02
+              ]
+            },
+            {
+              "time": 1.6667,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7667,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.522,
+                0.452,
+                0.611,
+                0.903,
+                0.522,
+                0.452,
+                0.611,
+                0.903
+              ]
+            },
+            {
+              "time": 0.7,
+              "curve": [
+                1.022,
+                1.35,
+                1.311,
+                1.518,
+                1.022,
+                1.35,
+                1.311,
+                1.518
+              ]
+            },
+            {
+              "time": 1.6667,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7667,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花2_light3": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "curve": [
+                1.244,
+                0,
+                1.523,
+                0,
+                1.244,
+                0,
+                1.674,
+                -33.02
+              ]
+            },
+            {
+              "time": 1.9,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.667,
+                0.452,
+                0.767,
+                0.9,
+                0.667,
+                0.452,
+                0.767,
+                0.9
+              ]
+            },
+            {
+              "time": 0.8667,
+              "curve": [
+                1.211,
+                1.346,
+                1.523,
+                1.518,
+                1.211,
+                1.346,
+                1.523,
+                1.518
+              ]
+            },
+            {
+              "time": 1.9,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花2_light4": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": 0.1,
+              "y": 0.1
+            },
+            {
+              "time": 0.5333,
+              "x": 1.797,
+              "y": 1.797
+            },
+            {
+              "time": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        }
+      }
+    },
+    "c0": {
+      "slots": {
+        "烟花2a": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花2a_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花2b": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花2b_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花2c": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花2c_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3_light2": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "烟花2c": {
+          "translate": [
+            {
+              "y": -414.22
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        },
+        "烟花2_light2": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花2_light3": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花2_light4": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        }
+      }
+    },
+    "d": {
+      "slots": {
+        "烟花3a": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": [
+                0.075,
+                0,
+                0.158,
+                1
+              ]
+            },
+            {
+              "time": 0.2333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "value": 1,
+              "curve": [
+                0.671,
+                1,
+                0.795,
+                0
+              ]
+            },
+            {
+              "time": 0.9333,
+              "value": 0.0011,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "value": 0
+            }
+          ]
+        },
+        "烟花3a_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": [
+                0.075,
+                0,
+                0.158,
+                1
+              ]
+            },
+            {
+              "time": 0.2333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "value": 1,
+              "curve": [
+                0.671,
+                1,
+                0.795,
+                0
+              ]
+            },
+            {
+              "time": 0.9333,
+              "value": 0.0011,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "value": 0
+            }
+          ]
+        },
+        "烟花3b": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "value": 0,
+              "curve": [
+                0.867,
+                0.33,
+                0.928,
+                1
+              ]
+            },
+            {
+              "time": 1,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.4,
+              "value": 1,
+              "curve": [
+                1.733,
+                1,
+                2.067,
+                0
+              ]
+            },
+            {
+              "time": 2.4,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "value": 0
+            }
+          ]
+        },
+        "烟花3b_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "value": 0,
+              "curve": [
+                0.867,
+                0.33,
+                0.928,
+                1
+              ]
+            },
+            {
+              "time": 1,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1,
+              "value": 1
+            },
+            {
+              "time": 1.2667,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.4,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.5333,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.7,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.8,
+              "value": 0.18750614
+            },
+            {
+              "time": 1.9667,
+              "value": 0.56726235
+            },
+            {
+              "time": 2.1,
+              "value": 0.09139054
+            },
+            {
+              "time": 2.2667,
+              "value": 0.20288888
+            },
+            {
+              "time": 2.4,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "value": 0
+            }
+          ]
+        },
+        "烟花3c": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6,
+              "value": 0,
+              "curve": [
+                0.667,
+                0.33,
+                0.737,
+                1
+              ]
+            },
+            {
+              "time": 0.8,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1333,
+              "value": 1,
+              "curve": [
+                1.422,
+                1,
+                1.712,
+                0
+              ]
+            },
+            {
+              "time": 2,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "value": 0
+            }
+          ]
+        },
+        "烟花3c_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6,
+              "value": 0,
+              "curve": [
+                0.667,
+                0.33,
+                0.737,
+                1
+              ]
+            },
+            {
+              "time": 0.8,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1333,
+              "value": 1
+            },
+            {
+              "time": 1.2333,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.3,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.4,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.5,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.5667,
+              "value": 0.18750614
+            },
+            {
+              "time": 1.7,
+              "value": 0.56726235
+            },
+            {
+              "time": 1.7667,
+              "value": 0.09139054
+            },
+            {
+              "time": 1.8667,
+              "value": 0.20288888
+            },
+            {
+              "time": 2,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "value": 0
+            }
+          ]
+        },
+        "烟花3_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "value": 0,
+              "curve": [
+                0.546,
+                0.11,
+                0.554,
+                1
+              ]
+            },
+            {
+              "time": 0.5667,
+              "value": 1,
+              "curve": [
+                0.755,
+                1,
+                0.945,
+                0
+              ]
+            },
+            {
+              "time": 1.1333,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "烟花3a_light": {
+          "translate": [
+            {
+              "y": -766.79,
+              "curve": [
+                0.175,
+                0,
+                0.358,
+                0,
+                0.175,
+                -628.72,
+                0.358,
+                -92.35
+              ]
+            },
+            {
+              "time": 0.5333,
+              "curve": [
+                0.671,
+                0,
+                0.795,
+                0,
+                0.671,
+                72.56,
+                0.795,
+                138.33
+              ]
+            },
+            {
+              "time": 0.9333,
+              "y": 179.46,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "y": -766.79
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324,
+              "curve": [
+                0.175,
+                0.55,
+                0.358,
+                1,
+                0.175,
+                0.55,
+                0.358,
+                1
+              ]
+            },
+            {
+              "time": 0.5333,
+              "curve": [
+                0.671,
+                1,
+                0.795,
+                0.801,
+                0.671,
+                1,
+                0.795,
+                1
+              ]
+            },
+            {
+              "time": 0.9333,
+              "x": 0.741,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        },
+        "烟花3_light2": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "curve": [
+                1.464,
+                0,
+                1.803,
+                0,
+                1.464,
+                0,
+                1.988,
+                -33.02
+              ]
+            },
+            {
+              "time": 2.2667,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.778,
+                0.452,
+                0.889,
+                0.907,
+                0.778,
+                0.452,
+                0.889,
+                0.907
+              ]
+            },
+            {
+              "time": 1,
+              "curve": [
+                1.422,
+                1.354,
+                1.803,
+                1.518,
+                1.422,
+                1.354,
+                1.803,
+                1.518
+              ]
+            },
+            {
+              "time": 2.2667,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花3_light3": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "curve": [
+                1.201,
+                0,
+                1.466,
+                0,
+                1.201,
+                0,
+                1.626,
+                -33.02
+              ]
+            },
+            {
+              "time": 1.8667,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.6,
+                0.452,
+                0.7,
+                0.902,
+                0.6,
+                0.452,
+                0.7,
+                0.902
+              ]
+            },
+            {
+              "time": 0.8,
+              "curve": [
+                1.156,
+                1.349,
+                1.466,
+                1.518,
+                1.156,
+                1.349,
+                1.466,
+                1.518
+              ]
+            },
+            {
+              "time": 1.8667,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花3_light5": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 0.1,
+              "y": 0.1
+            },
+            {
+              "time": 0.6,
+              "x": 1.797,
+              "y": 1.797
+            },
+            {
+              "time": 1.1333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        }
+      }
+    },
+    "d0": {
+      "slots": {
+        "烟花3a": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3a_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3b": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3b_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3c": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3c_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "烟花3_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "烟花3a_light": {
+          "translate": [
+            {
+              "y": -766.79
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        },
+        "烟花3_light2": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花3_light3": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "烟花3_light5": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        }
+      }
+    },
+    "e": {
+      "slots": {
+        "面具a": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "value": 0,
+              "curve": [
+                0.767,
+                0.33,
+                0.863,
+                1
+              ]
+            },
+            {
+              "time": 0.9667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5667,
+              "value": 1,
+              "curve": [
+                2.043,
+                1,
+                2.49,
+                0
+              ]
+            },
+            {
+              "time": 2.9667,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "value": 0
+            }
+          ]
+        },
+        "面具b": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "value": 0,
+              "curve": [
+                0.678,
+                0.33,
+                0.712,
+                1
+              ]
+            },
+            {
+              "time": 0.7667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0667,
+              "value": 1,
+              "curve": [
+                1.316,
+                1,
+                1.551,
+                0
+              ]
+            },
+            {
+              "time": 1.8,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "value": 0
+            }
+          ]
+        },
+        "面具b_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "value": 0,
+              "curve": [
+                0.678,
+                0.33,
+                0.712,
+                1
+              ]
+            },
+            {
+              "time": 0.7667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0667,
+              "value": 1
+            },
+            {
+              "time": 1.2,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.2333,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.3,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.4,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.4667,
+              "value": 0.18750614
+            },
+            {
+              "time": 1.5667,
+              "value": 0.56726235
+            },
+            {
+              "time": 1.6333,
+              "value": 0.09139054
+            },
+            {
+              "time": 1.7333,
+              "value": 0.20288888
+            },
+            {
+              "time": 1.8,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "value": 0
+            }
+          ]
+        },
+        "面具c": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "value": 0,
+              "curve": [
+                0.678,
+                0.33,
+                0.714,
+                1
+              ]
+            },
+            {
+              "time": 0.7667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0333,
+              "value": 1,
+              "curve": [
+                1.275,
+                1,
+                1.525,
+                0
+              ]
+            },
+            {
+              "time": 1.7667,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "value": 0
+            }
+          ]
+        },
+        "面具c_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "value": 0,
+              "curve": [
+                0.678,
+                0.33,
+                0.714,
+                1
+              ]
+            },
+            {
+              "time": 0.7667,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0333,
+              "value": 1
+            },
+            {
+              "time": 1.1333,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.2333,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.2667,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.3667,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.4333,
+              "value": 0.18750614
+            },
+            {
+              "time": 1.5333,
+              "value": 0.56726235
+            },
+            {
+              "time": 1.6,
+              "value": 0.09139054
+            },
+            {
+              "time": 1.6667,
+              "value": 0.20288888
+            },
+            {
+              "time": 1.7667,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "value": 0
+            }
+          ]
+        },
+        "面具d": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": [
+                0.074,
+                0,
+                0.159,
+                1
+              ]
+            },
+            {
+              "time": 0.2333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "value": 1,
+              "curve": [
+                0.836,
+                1,
+                0.964,
+                0
+              ]
+            },
+            {
+              "time": 1.1,
+              "value": 0.0011,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "value": 0
+            }
+          ]
+        },
+        "面具d_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": [
+                0.074,
+                0,
+                0.159,
+                1
+              ]
+            },
+            {
+              "time": 0.2333,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "value": 1,
+              "curve": [
+                0.836,
+                1,
+                0.964,
+                0
+              ]
+            },
+            {
+              "time": 1.1,
+              "value": 0.0011,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "value": 0
+            }
+          ]
+        },
+        "面具e": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "value": 0,
+              "curve": [
+                0.767,
+                0.33,
+                0.838,
+                1
+              ]
+            },
+            {
+              "time": 0.9,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2333,
+              "value": 1,
+              "curve": [
+                1.517,
+                1,
+                1.783,
+                0
+              ]
+            },
+            {
+              "time": 2.0667,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "value": 0
+            }
+          ]
+        },
+        "面具e_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "value": 0,
+              "curve": [
+                0.767,
+                0.33,
+                0.838,
+                1
+              ]
+            },
+            {
+              "time": 0.9,
+              "value": 1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2333,
+              "value": 1
+            },
+            {
+              "time": 1.3333,
+              "value": 0.73039705
+            },
+            {
+              "time": 1.4,
+              "value": 0.87405556
+            },
+            {
+              "time": 1.4667,
+              "value": 0.44609994
+            },
+            {
+              "time": 1.6,
+              "value": 0.7315152
+            },
+            {
+              "time": 1.6667,
+              "value": 0.18750614
+            },
+            {
+              "time": 1.7667,
+              "value": 0.56726235
+            },
+            {
+              "time": 1.8667,
+              "value": 0.09139054
+            },
+            {
+              "time": 1.9667,
+              "value": 0.20288888
+            },
+            {
+              "time": 2.0667,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "value": 0
+            }
+          ]
+        },
+        "面具_light": {
+          "alpha": [
+            {
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "value": 0,
+              "curve": [
+                0.546,
+                0.11,
+                0.554,
+                1
+              ]
+            },
+            {
+              "time": 0.5667,
+              "value": 1,
+              "curve": [
+                0.752,
+                1,
+                0.915,
+                0
+              ]
+            },
+            {
+              "time": 1.1,
+              "value": 0,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "面具d_light": {
+          "translate": [
+            {
+              "y": -687.18,
+              "curve": [
+                0.173,
+                0,
+                0.361,
+                0,
+                0.173,
+                -549.11,
+                0.361,
+                -92.35
+              ]
+            },
+            {
+              "time": 0.5333,
+              "curve": [
+                0.731,
+                0,
+                0.903,
+                0,
+                0.731,
+                105.54,
+                0.903,
+                119.64
+              ]
+            },
+            {
+              "time": 1.1,
+              "y": 179.46,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "y": -687.18
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324,
+              "curve": [
+                0.173,
+                0.55,
+                0.361,
+                1,
+                0.173,
+                0.55,
+                0.361,
+                1
+              ]
+            },
+            {
+              "time": 0.5333,
+              "curve": [
+                0.731,
+                1,
+                0.903,
+                0.827,
+                0.731,
+                1,
+                0.903,
+                1
+              ]
+            },
+            {
+              "time": 1.1,
+              "x": 0.741,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        },
+        "面具_light2": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9667,
+              "curve": [
+                1.629,
+                0,
+                2.104,
+                0,
+                1.629,
+                0,
+                2.369,
+                -33.02
+              ]
+            },
+            {
+              "time": 2.7667,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.633,
+                0.452,
+                0.8,
+                0.903,
+                0.633,
+                0.452,
+                0.8,
+                0.903
+              ]
+            },
+            {
+              "time": 0.9667,
+              "curve": [
+                1.567,
+                1.35,
+                2.104,
+                1.518,
+                1.567,
+                1.35,
+                2.104,
+                1.518
+              ]
+            },
+            {
+              "time": 2.7667,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light3": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7667,
+              "curve": [
+                1.114,
+                0,
+                1.386,
+                0,
+                1.114,
+                0,
+                1.525,
+                -33.02
+              ]
+            },
+            {
+              "time": 1.7333,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.611,
+                0.452,
+                0.689,
+                0.913,
+                0.611,
+                0.452,
+                0.689,
+                0.913
+              ]
+            },
+            {
+              "time": 0.7667,
+              "curve": [
+                1.089,
+                1.36,
+                1.386,
+                1.518,
+                1.089,
+                1.36,
+                1.386,
+                1.518
+              ]
+            },
+            {
+              "time": 1.7333,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light4": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7667,
+              "curve": [
+                1.103,
+                0,
+                1.331,
+                0,
+                1.103,
+                0,
+                1.465,
+                -33.02
+              ]
+            },
+            {
+              "time": 1.6667,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.611,
+                0.452,
+                0.689,
+                0.908,
+                0.611,
+                0.452,
+                0.689,
+                0.908
+              ]
+            },
+            {
+              "time": 0.7667,
+              "curve": [
+                1.067,
+                1.355,
+                1.331,
+                1.518,
+                1.067,
+                1.355,
+                1.331,
+                1.518
+              ]
+            },
+            {
+              "time": 1.6667,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light6": {
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9,
+              "curve": [
+                1.295,
+                0,
+                1.572,
+                0,
+                1.295,
+                0,
+                1.73,
+                -33.02
+              ]
+            },
+            {
+              "time": 1.9667,
+              "y": -49.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6,
+              "x": 0.178,
+              "y": 0.178,
+              "curve": [
+                0.7,
+                0.452,
+                0.8,
+                0.902,
+                0.7,
+                0.452,
+                0.8,
+                0.902
+              ]
+            },
+            {
+              "time": 0.9,
+              "curve": [
+                1.256,
+                1.349,
+                1.572,
+                1.518,
+                1.256,
+                1.349,
+                1.572,
+                1.518
+              ]
+            },
+            {
+              "time": 1.9667,
+              "x": 1.518,
+              "y": 1.518,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light7": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 0.1,
+              "y": 0.1
+            },
+            {
+              "time": 0.6,
+              "x": 1.797,
+              "y": 1.797
+            },
+            {
+              "time": 1.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        }
+      }
+    },
+    "e0": {
+      "slots": {
+        "面具a": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具b": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具b_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具c": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具c_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具d": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具d_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具e": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具e_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        },
+        "面具_light": {
+          "alpha": [
+            {
+              "value": 0
+            }
+          ]
+        }
+      },
+      "bones": {
+        "面具d_light": {
+          "translate": [
+            {
+              "y": -687.18
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.324,
+              "y": 0.324
+            }
+          ]
+        },
+        "面具_light2": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light3": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light4": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light6": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.178,
+              "y": 0.178
+            }
+          ]
+        },
+        "面具_light7": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        }
+      }
+    }
+  }
+}

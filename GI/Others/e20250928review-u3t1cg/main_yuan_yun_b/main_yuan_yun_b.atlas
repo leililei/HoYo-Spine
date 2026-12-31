@@ -1,0 +1,15 @@
+main_yuan_yun_b.png
+size:320,520
+filter:Linear,Linear
+scale:0.8
+main_yuan_yun_a
+bounds:80,67,353,240
+offsets:0,0,355,245
+rotate:90
+main_yuan_yun_b
+bounds:18,0,258,256
+offsets:1,21,259,278
+rotate:90
+main_yuan_yun_f
+bounds:0,206,317,314
+offsets:0,0,317,317

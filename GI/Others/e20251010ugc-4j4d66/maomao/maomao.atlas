@@ -1,0 +1,67 @@
+maomao.png
+size:440,164
+filter:Linear,Linear
+scale:0.5
+前大腿
+bounds:346,12,43,53
+前小腿
+bounds:255,89,70,53
+offsets:1,0,71,53
+rotate:270
+右侧后手 副本 3
+bounds:5,5,26,32
+rotate:90
+右侧小臂 副本
+bounds:86,134,36,25
+后披风2 副本
+bounds:306,71,76,74
+rotate:180
+后披风21
+bounds:171,7,53,102
+offsets:67,0,120,102
+rotate:180
+后披风3 副本
+bounds:233,11,46,43
+rotate:90
+后腿
+bounds:5,73,133,86
+图层 128 副本
+bounds:421,97,11,21
+图层 21 副本 2
+bounds:392,101,19,29
+图层 22 副本 2
+bounds:5,102,9,11
+图层 46 副本
+bounds:398,23,18,30
+图层 47 副本
+bounds:390,140,15,25
+rotate:90
+头
+bounds:99,8,61,73
+offsets:0,0,61,74
+rotate:270
+尾巴
+bounds:186,78,81,88
+offsets:2,0,83,88
+rotate:270
+左侧后手
+bounds:283,18,63,62
+offsets:0,0,64,62
+rotate:270
+左侧肩膀
+bounds:382,63,28,22
+rotate:90
+手套前 副本
+bounds:5,41,43,78
+rotate:90
+手套后 副本
+bounds:47,12,19,33
+rotate:90
+腰部装饰 副本
+bounds:414,63,24,21
+offsets:0,0,25,21
+rotate:90
+身体
+bounds:137,62,78,56
+offsets:4,0,82,56
+rotate:90

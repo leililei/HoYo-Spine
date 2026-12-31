@@ -1,0 +1,3216 @@
+{
+  "skeleton": {
+    "hash": "z0t1EDGA4e4",
+    "spine": "4.2.43",
+    "x": -202.62,
+    "y": -170.8,
+    "width": 431.83,
+    "height": 370.86
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "rotation": 6.18,
+      "x": 64.93,
+      "y": -536.53
+    },
+    {
+      "name": "烟_c",
+      "parent": "bone",
+      "length": 214.71,
+      "rotation": 56.18,
+      "x": 0.89,
+      "y": -3.57
+    },
+    {
+      "name": "烟_d",
+      "parent": "bone",
+      "length": 549,
+      "rotation": 58.35,
+      "x": 3.57,
+      "y": 2.68
+    },
+    {
+      "name": "烟_e",
+      "parent": "bone",
+      "length": 499.15,
+      "rotation": 119.31,
+      "x": -7.14,
+      "y": 2.68
+    },
+    {
+      "name": "烟_f",
+      "parent": "bone",
+      "length": 818.83,
+      "rotation": 90.81,
+      "x": -4.46,
+      "y": 10.7
+    },
+    {
+      "name": "烟_b",
+      "parent": "bone",
+      "length": 827.42,
+      "rotation": 58.26,
+      "x": 0.89,
+      "y": 21.41
+    },
+    {
+      "name": "烟_a",
+      "parent": "bone",
+      "length": 872.45,
+      "rotation": 123.58,
+      "x": -11.59,
+      "y": 35.68
+    },
+    {
+      "name": "叹_c",
+      "parent": "root",
+      "x": 26.26,
+      "y": 152.35
+    },
+    {
+      "name": "叹_d",
+      "parent": "叹_c",
+      "length": 229.22,
+      "rotation": -112.17,
+      "x": 1.78,
+      "y": -411.16
+    },
+    {
+      "name": "叹_a",
+      "parent": "叹_c",
+      "length": 312.95,
+      "rotation": 34.55,
+      "x": 120.3,
+      "y": 209.35
+    },
+    {
+      "name": "叹_b",
+      "parent": "叹_c",
+      "length": 300.74,
+      "rotation": 126.8,
+      "x": -69.67,
+      "y": 165.65
+    },
+    {
+      "name": "叹_c2",
+      "parent": "叹_c",
+      "length": 159.69,
+      "rotation": 178.72,
+      "x": -122.29,
+      "y": 208.46
+    },
+    {
+      "name": "烟_a2",
+      "parent": "烟_a",
+      "x": 796.69,
+      "y": -7.47
+    },
+    {
+      "name": "烟_b2",
+      "parent": "烟_b",
+      "x": 664.26,
+      "y": -1.89
+    },
+    {
+      "name": "烟_c2",
+      "parent": "烟_c",
+      "rotation": 2.17,
+      "x": 197.06,
+      "y": 9.16
+    },
+    {
+      "name": "烟_e2",
+      "parent": "烟_e",
+      "x": 450.84,
+      "y": -3.14
+    },
+    {
+      "name": "烟_f2",
+      "parent": "烟_f",
+      "x": 653.1,
+      "y": -7.21
+    },
+    {
+      "name": "烟_d2",
+      "parent": "烟_d",
+      "x": 506.84,
+      "y": 4.92
+    },
+    {
+      "name": "bone2",
+      "parent": "root",
+      "rotation": -9.21,
+      "x": 64.93,
+      "y": -536.53
+    },
+    {
+      "name": "烟_c3",
+      "parent": "bone2",
+      "length": 214.71,
+      "rotation": 56.18,
+      "x": 0.89,
+      "y": -3.57
+    },
+    {
+      "name": "烟_c4",
+      "parent": "烟_c3",
+      "rotation": 2.17,
+      "x": 328.16,
+      "y": 13.19
+    },
+    {
+      "name": "烟_d3",
+      "parent": "bone2",
+      "length": 549,
+      "rotation": 58.35,
+      "x": 3.57,
+      "y": 2.68
+    },
+    {
+      "name": "烟_d4",
+      "parent": "烟_d3",
+      "x": 506.84,
+      "y": 4.92
+    },
+    {
+      "name": "烟_e3",
+      "parent": "bone2",
+      "length": 499.15,
+      "rotation": 119.31,
+      "x": -7.14,
+      "y": 2.68
+    },
+    {
+      "name": "烟_e4",
+      "parent": "烟_e3",
+      "x": 470.82,
+      "y": -8.21
+    },
+    {
+      "name": "烟_f3",
+      "parent": "bone2",
+      "length": 818.83,
+      "rotation": 90.81,
+      "x": -4.46,
+      "y": 10.7
+    },
+    {
+      "name": "烟_f4",
+      "parent": "烟_f3",
+      "x": 703.02,
+      "y": -5.88
+    },
+    {
+      "name": "烟_b3",
+      "parent": "bone2",
+      "length": 827.42,
+      "rotation": 58.26,
+      "x": 0.89,
+      "y": 21.41
+    },
+    {
+      "name": "烟_b4",
+      "parent": "烟_b3",
+      "x": 786.12,
+      "y": 5.52
+    },
+    {
+      "name": "烟_a3",
+      "parent": "bone2",
+      "length": 872.45,
+      "rotation": 123.58,
+      "x": -11.59,
+      "y": 35.68
+    },
+    {
+      "name": "烟_a4",
+      "parent": "烟_a3",
+      "x": 668.36,
+      "y": 18.15
+    },
+    {
+      "name": "叹_c3",
+      "parent": "root",
+      "rotation": -241.24,
+      "x": 40.01,
+      "y": -59.81
+    },
+    {
+      "name": "叹_d2",
+      "parent": "叹_c3",
+      "length": 229.22,
+      "rotation": -120.39,
+      "x": -17.82,
+      "y": -326.45
+    },
+    {
+      "name": "叹_a2",
+      "parent": "叹_c3",
+      "length": 312.95,
+      "rotation": 61.84,
+      "x": 218.27,
+      "y": 185.84
+    },
+    {
+      "name": "叹_b2",
+      "parent": "叹_c3",
+      "length": 300.74,
+      "rotation": 108.74,
+      "x": 48.23,
+      "y": 289.32
+    },
+    {
+      "name": "叹_c4",
+      "parent": "叹_c3",
+      "length": 159.69,
+      "rotation": 193.96,
+      "x": -57.55,
+      "y": -161.48
+    },
+    {
+      "name": "烟_f5",
+      "parent": "bone",
+      "length": 487.86,
+      "rotation": 85.55,
+      "x": -4.46,
+      "y": 10.7
+    },
+    {
+      "name": "烟_f6",
+      "parent": "烟_f5",
+      "x": 386.27,
+      "y": 26.57,
+      "scaleX": 1.1067,
+      "scaleY": 1.1067
+    },
+    {
+      "name": "烟_f7",
+      "parent": "bone",
+      "length": 487.86,
+      "rotation": 74.73,
+      "x": -4.46,
+      "y": 10.7
+    },
+    {
+      "name": "烟_f8",
+      "parent": "烟_f7",
+      "x": 476.1,
+      "y": -1.21,
+      "scaleX": 0.9826,
+      "scaleY": 0.9826
+    }
+  ],
+  "slots": [
+    {
+      "name": "烟_f",
+      "bone": "烟_f2",
+      "attachment": "烟_f"
+    },
+    {
+      "name": "烟_f3",
+      "bone": "烟_f6",
+      "attachment": "烟_f"
+    },
+    {
+      "name": "烟_f4",
+      "bone": "烟_f8",
+      "attachment": "烟_f"
+    },
+    {
+      "name": "烟_f2",
+      "bone": "烟_f4",
+      "attachment": "烟_f"
+    },
+    {
+      "name": "烟_e",
+      "bone": "烟_e2",
+      "attachment": "烟_e"
+    },
+    {
+      "name": "烟_e2",
+      "bone": "烟_e4",
+      "attachment": "烟_e"
+    },
+    {
+      "name": "烟_d",
+      "bone": "烟_d2",
+      "attachment": "烟_d"
+    },
+    {
+      "name": "烟_d2",
+      "bone": "烟_d4",
+      "attachment": "烟_d"
+    },
+    {
+      "name": "烟_c",
+      "bone": "烟_c2",
+      "attachment": "烟_c"
+    },
+    {
+      "name": "烟_c2",
+      "bone": "烟_c4",
+      "attachment": "烟_c"
+    },
+    {
+      "name": "烟_b",
+      "bone": "烟_b2",
+      "attachment": "烟_b"
+    },
+    {
+      "name": "烟_b2",
+      "bone": "烟_b4",
+      "attachment": "烟_b"
+    },
+    {
+      "name": "烟_a",
+      "bone": "烟_a2",
+      "attachment": "烟_a"
+    },
+    {
+      "name": "烟_a2",
+      "bone": "烟_a4",
+      "attachment": "烟_a"
+    },
+    {
+      "name": "叹_d",
+      "bone": "叹_d",
+      "attachment": "叹_d"
+    },
+    {
+      "name": "叹_d2",
+      "bone": "叹_d2",
+      "attachment": "叹_d"
+    },
+    {
+      "name": "叹_c",
+      "bone": "叹_c2",
+      "attachment": "叹_c"
+    },
+    {
+      "name": "叹_c2",
+      "bone": "叹_c4",
+      "attachment": "叹_c"
+    },
+    {
+      "name": "叹_b",
+      "bone": "叹_b",
+      "attachment": "叹_b"
+    },
+    {
+      "name": "叹_b2",
+      "bone": "叹_b2",
+      "attachment": "叹_b"
+    },
+    {
+      "name": "叹_a",
+      "bone": "叹_a",
+      "attachment": "叹_a"
+    },
+    {
+      "name": "叹_a2",
+      "bone": "叹_a2",
+      "attachment": "叹_a"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "叹_a": {
+          "叹_a": {
+            "x": 267.09,
+            "y": 1.72,
+            "rotation": -34.55,
+            "width": 86,
+            "height": 86
+          }
+        },
+        "叹_a2": {
+          "叹_a": {
+            "x": 267.09,
+            "y": 1.72,
+            "rotation": -34.55,
+            "width": 86,
+            "height": 86
+          }
+        },
+        "叹_b": {
+          "叹_b": {
+            "x": 248.78,
+            "y": 9.35,
+            "rotation": -126.8,
+            "width": 89,
+            "height": 120
+          }
+        },
+        "叹_b2": {
+          "叹_b": {
+            "x": 248.78,
+            "y": 9.35,
+            "rotation": -126.8,
+            "width": 89,
+            "height": 120
+          }
+        },
+        "叹_c": {
+          "叹_c": {
+            "x": 158.82,
+            "y": 5.26,
+            "rotation": -178.72,
+            "width": 67,
+            "height": 59
+          }
+        },
+        "叹_c2": {
+          "叹_c": {
+            "x": 158.82,
+            "y": 5.26,
+            "rotation": -178.72,
+            "width": 67,
+            "height": 59
+          }
+        },
+        "叹_d": {
+          "叹_d": {
+            "x": 200.8,
+            "y": -7.3,
+            "rotation": 112.17,
+            "width": 77,
+            "height": 92
+          }
+        },
+        "叹_d2": {
+          "叹_d": {
+            "x": 200.8,
+            "y": -7.3,
+            "rotation": 112.17,
+            "width": 77,
+            "height": 92
+          }
+        },
+        "烟_a": {
+          "烟_a": {
+            "x": -5.46,
+            "y": 2.03,
+            "rotation": -123.58,
+            "width": 231,
+            "height": 220
+          }
+        },
+        "烟_a2": {
+          "烟_a": {
+            "x": -5.46,
+            "y": 2.03,
+            "rotation": -123.58,
+            "width": 231,
+            "height": 220
+          }
+        },
+        "烟_b": {
+          "烟_b": {
+            "x": -3.53,
+            "y": 5.04,
+            "rotation": -58.26,
+            "width": 141,
+            "height": 140
+          }
+        },
+        "烟_b2": {
+          "烟_b": {
+            "x": -3.53,
+            "y": 5.04,
+            "rotation": -58.26,
+            "width": 141,
+            "height": 140
+          }
+        },
+        "烟_c": {
+          "烟_c": {
+            "x": 1.45,
+            "y": -2.63,
+            "rotation": -58.35,
+            "width": 188,
+            "height": 181
+          }
+        },
+        "烟_c2": {
+          "烟_c": {
+            "x": 1.45,
+            "y": -2.63,
+            "rotation": -58.35,
+            "width": 188,
+            "height": 181
+          }
+        },
+        "烟_d": {
+          "烟_d": {
+            "x": 1.74,
+            "y": -5.08,
+            "rotation": -58.35,
+            "width": 367,
+            "height": 352
+          }
+        },
+        "烟_d2": {
+          "烟_d": {
+            "x": 1.74,
+            "y": -5.08,
+            "rotation": -58.35,
+            "width": 367,
+            "height": 352
+          }
+        },
+        "烟_e": {
+          "烟_e": {
+            "x": -3.58,
+            "y": 4.25,
+            "rotation": -119.31,
+            "width": 463,
+            "height": 465
+          }
+        },
+        "烟_e2": {
+          "烟_e": {
+            "x": -3.58,
+            "y": 4.25,
+            "rotation": -119.31,
+            "width": 463,
+            "height": 465
+          }
+        },
+        "烟_f": {
+          "烟_f": {
+            "x": -0.91,
+            "y": -6.06,
+            "rotation": -90.81,
+            "width": 589,
+            "height": 547
+          }
+        },
+        "烟_f2": {
+          "烟_f": {
+            "x": -0.91,
+            "y": -6.06,
+            "rotation": -90.81,
+            "width": 589,
+            "height": 547
+          }
+        },
+        "烟_f3": {
+          "烟_f": {
+            "x": -0.91,
+            "y": -6.06,
+            "rotation": -90.81,
+            "width": 589,
+            "height": 547
+          }
+        },
+        "烟_f4": {
+          "烟_f": {
+            "x": -0.91,
+            "y": -6.06,
+            "rotation": -90.81,
+            "width": 589,
+            "height": 547
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "0": {
+      "slots": {
+        "叹_a": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "叹_a2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "叹_b": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "叹_b2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "叹_c": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "叹_c2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "叹_d": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "叹_d2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_a": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_a2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_b": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_b2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_c": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_c2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_d": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_d2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_e": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_e2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_f": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_f2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_f3": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_f4": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "烟_c": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_d": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_e": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_f": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_b": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_a": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "叹_d": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "叹_a": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "叹_b": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "叹_c2": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_a2": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_b2": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_c2": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_e2": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_f2": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_d2": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_c3": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_c4": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_d3": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_d4": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_e3": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_e4": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_f3": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_f4": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_b3": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_b4": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_a3": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_a4": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "叹_d2": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "叹_a2": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "叹_b2": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "叹_c4": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_f6": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_f5": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_f8": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_f7": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        }
+      }
+    },
+    "animation": {
+      "slots": {
+        "叹_a": {
+          "rgba": [
+            {
+              "color": "ffffffe3"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.4667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.9667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffffe3"
+            }
+          ]
+        },
+        "叹_a2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "叹_b": {
+          "rgba": [
+            {
+              "color": "ffffff8e"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff7f"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffff7f"
+            },
+            {
+              "time": 0.8667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffff8e"
+            }
+          ]
+        },
+        "叹_b2": {
+          "rgba": [
+            {
+              "color": "ffffff7f"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff7f"
+            },
+            {
+              "time": 0.6,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.9,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1,
+              "color": "ffffff7f"
+            }
+          ]
+        },
+        "叹_c": {
+          "rgba": [
+            {
+              "color": "ffffff39"
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffff39"
+            }
+          ]
+        },
+        "叹_c2": {
+          "rgba": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.8,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "叹_d": {
+          "rgba": [
+            {
+              "color": "ffffff55"
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff80"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.6333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffff80"
+            },
+            {
+              "time": 0.9333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1,
+              "color": "ffffff55"
+            }
+          ]
+        },
+        "叹_d2": {
+          "rgba": [
+            {
+              "color": "ffffff80"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff80"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.8667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffff80"
+            }
+          ]
+        },
+        "烟_a": {
+          "rgba": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "烟_a2": {
+          "rgba": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "烟_b": {
+          "rgba": [
+            {
+              "color": "ffffff3b"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffff3b"
+            }
+          ]
+        },
+        "烟_b2": {
+          "rgba": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.8667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "烟_c": {
+          "rgba": [
+            {
+              "color": "ffffffeb"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff60"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffffeb"
+            }
+          ]
+        },
+        "烟_c2": {
+          "rgba": [
+            {
+              "color": "ffffff60"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.9,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1,
+              "color": "ffffff60"
+            }
+          ]
+        },
+        "烟_d": {
+          "rgba": [
+            {
+              "color": "ffffffb1"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffffbf"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffffb1"
+            }
+          ]
+        },
+        "烟_d2": {
+          "rgba": [
+            {
+              "color": "ffffffbf"
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.8,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1,
+              "color": "ffffffbf"
+            }
+          ]
+        },
+        "烟_e": {
+          "rgba": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff62"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.9333,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "烟_e2": {
+          "rgba": [
+            {
+              "color": "ffffff62"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffff62"
+            }
+          ]
+        },
+        "烟_f": {
+          "rgba": [
+            {
+              "color": "ffffff7f"
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffffd1"
+            },
+            {
+              "time": 0.8,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 1,
+              "color": "ffffff7f"
+            }
+          ]
+        },
+        "烟_f2": {
+          "rgba": [
+            {
+              "color": "ffffffd1"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.6333,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffffd1"
+            }
+          ]
+        },
+        "烟_f3": {
+          "rgba": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffd1"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffff7f"
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "color": "ffffffff"
+            }
+          ]
+        },
+        "烟_f4": {
+          "rgba": [
+            {
+              "color": "ffffff2e"
+            },
+            {
+              "time": 0.0667,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff7f"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffffd1"
+            },
+            {
+              "time": 1,
+              "color": "ffffff2e"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "烟_a": {
+          "scale": [
+            {
+              "x": 1.049,
+              "y": 1.049,
+              "curve": [
+                0.156,
+                1.163,
+                0.313,
+                1.337,
+                0.156,
+                1.163,
+                0.313,
+                1.337
+              ]
+            },
+            {
+              "time": 0.4667,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "x": 0.162,
+              "y": 0.162,
+              "curve": [
+                0.633,
+                0.162,
+                0.744,
+                0.679,
+                0.633,
+                0.162,
+                0.744,
+                0.679
+              ]
+            },
+            {
+              "time": 0.8667,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.911,
+                0.975,
+                0.956,
+                1.017,
+                0.911,
+                0.975,
+                0.956,
+                1.017
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.049,
+              "y": 1.049
+            }
+          ]
+        },
+        "烟_e": {
+          "scale": [
+            {
+              "x": 0.836,
+              "y": 0.836,
+              "curve": [
+                0.011,
+                0.858,
+                0.022,
+                0.886,
+                0.011,
+                0.858,
+                0.022,
+                0.886
+              ]
+            },
+            {
+              "time": 0.0333,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.189,
+                1.044,
+                0.344,
+                1.172,
+                0.189,
+                1.044,
+                0.344,
+                1.172
+              ]
+            },
+            {
+              "time": 0.5,
+              "x": 1.31,
+              "y": 1.31,
+              "curve": [
+                0.544,
+                1.337,
+                0.589,
+                1.337,
+                0.544,
+                1.337,
+                0.589,
+                1.337
+              ]
+            },
+            {
+              "time": 0.6333,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "x": 0.087,
+              "y": 0.087,
+              "curve": [
+                0.788,
+                0.087,
+                0.891,
+                0.607,
+                0.788,
+                0.087,
+                0.891,
+                0.607
+              ]
+            },
+            {
+              "time": 1,
+              "x": 0.836,
+              "y": 0.836
+            }
+          ]
+        },
+        "烟_f": {
+          "scale": [
+            {
+              "x": 0.267,
+              "y": 0.267,
+              "curve": [
+                0.08,
+                0.461,
+                0.156,
+                0.754,
+                0.08,
+                0.461,
+                0.156,
+                0.754
+              ]
+            },
+            {
+              "time": 0.2333,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.322,
+                1.059,
+                0.411,
+                1.089,
+                0.322,
+                1.059,
+                0.411,
+                1.089
+              ]
+            },
+            {
+              "time": 0.5,
+              "x": 1.185,
+              "y": 1.185,
+              "curve": [
+                0.611,
+                1.266,
+                0.723,
+                1.337,
+                0.611,
+                1.266,
+                0.723,
+                1.337
+              ]
+            },
+            {
+              "time": 0.8333,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "x": 0.087,
+              "y": 0.087,
+              "curve": [
+                0.914,
+                0.087,
+                0.958,
+                0.162,
+                0.914,
+                0.087,
+                0.958,
+                0.162
+              ]
+            },
+            {
+              "time": 1,
+              "x": 0.267,
+              "y": 0.267
+            }
+          ]
+        },
+        "烟_b": {
+          "scale": [
+            {
+              "x": 1.325,
+              "y": 1.325,
+              "curve": [
+                0.022,
+                1.329,
+                0.045,
+                1.337,
+                0.022,
+                1.329,
+                0.045,
+                1.337
+              ]
+            },
+            {
+              "time": 0.0667,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "x": 0.171,
+              "y": 0.171,
+              "curve": [
+                0.233,
+                0.171,
+                0.344,
+                0.663,
+                0.233,
+                0.171,
+                0.344,
+                0.663
+              ]
+            },
+            {
+              "time": 0.4667,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.478,
+                0.918,
+                0.489,
+                0.923,
+                0.478,
+                0.918,
+                0.489,
+                0.923
+              ]
+            },
+            {
+              "time": 0.5,
+              "x": 0.936,
+              "y": 0.936,
+              "curve": [
+                0.667,
+                1.058,
+                0.836,
+                1.276,
+                0.667,
+                1.058,
+                0.836,
+                1.276
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.325,
+              "y": 1.325
+            }
+          ]
+        },
+        "烟_d": {
+          "scale": [
+            {
+              "x": 1.226,
+              "y": 1.226,
+              "curve": [
+                0.089,
+                1.291,
+                0.179,
+                1.337,
+                0.089,
+                1.291,
+                0.179,
+                1.337
+              ]
+            },
+            {
+              "time": 0.2667,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": 0.087,
+              "y": 0.087,
+              "curve": [
+                0.371,
+                0.087,
+                0.436,
+                0.274,
+                0.371,
+                0.087,
+                0.436,
+                0.274
+              ]
+            },
+            {
+              "time": 0.5,
+              "x": 0.472,
+              "y": 0.472,
+              "curve": [
+                0.556,
+                0.643,
+                0.611,
+                0.813,
+                0.556,
+                0.643,
+                0.611,
+                0.813
+              ]
+            },
+            {
+              "time": 0.6667,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.778,
+                1.064,
+                0.889,
+                1.144,
+                0.778,
+                1.064,
+                0.889,
+                1.144
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.226,
+              "y": 1.226
+            }
+          ]
+        },
+        "烟_c": {
+          "scale": [
+            {
+              "x": 1.157,
+              "y": 1.157,
+              "curve": [
+                0.122,
+                1.247,
+                0.246,
+                1.337,
+                0.122,
+                1.247,
+                0.246,
+                1.337
+              ]
+            },
+            {
+              "time": 0.3667,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4,
+              "x": 0.087,
+              "y": 0.087,
+              "curve": [
+                0.435,
+                0.087,
+                0.469,
+                0.133,
+                0.435,
+                0.087,
+                0.469,
+                0.133
+              ]
+            },
+            {
+              "time": 0.5,
+              "x": 0.202,
+              "y": 0.202,
+              "curve": [
+                0.592,
+                0.396,
+                0.678,
+                0.727,
+                0.592,
+                0.396,
+                0.678,
+                0.727
+              ]
+            },
+            {
+              "time": 0.7667,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.844,
+                1.045,
+                0.922,
+                1.1,
+                0.844,
+                1.045,
+                0.922,
+                1.1
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.157,
+              "y": 1.157
+            }
+          ]
+        },
+        "烟_c3": {
+          "scale": [
+            {
+              "x": 0.202,
+              "y": 0.202,
+              "curve": [
+                0.092,
+                0.396,
+                0.178,
+                0.78,
+                0.092,
+                0.396,
+                0.178,
+                0.78
+              ]
+            },
+            {
+              "time": 0.2667,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.467,
+                1.158,
+                0.669,
+                1.337,
+                0.467,
+                1.158,
+                0.669,
+                1.337
+              ]
+            },
+            {
+              "time": 0.8667,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9,
+              "x": 0.087,
+              "y": 0.087,
+              "curve": [
+                0.935,
+                0.087,
+                0.969,
+                0.133,
+                0.935,
+                0.087,
+                0.969,
+                0.133
+              ]
+            },
+            {
+              "time": 1,
+              "x": 0.202,
+              "y": 0.202
+            }
+          ]
+        },
+        "烟_d3": {
+          "scale": [
+            {
+              "x": 0.472,
+              "y": 0.472,
+              "curve": [
+                0.056,
+                0.643,
+                0.111,
+                0.834,
+                0.056,
+                0.643,
+                0.111,
+                0.834
+              ]
+            },
+            {
+              "time": 0.1667,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.367,
+                1.122,
+                0.569,
+                1.337,
+                0.367,
+                1.122,
+                0.569,
+                1.337
+              ]
+            },
+            {
+              "time": 0.7667,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "x": 0.087,
+              "y": 0.087,
+              "curve": [
+                0.871,
+                0.087,
+                0.936,
+                0.274,
+                0.871,
+                0.087,
+                0.936,
+                0.274
+              ]
+            },
+            {
+              "time": 1,
+              "x": 0.472,
+              "y": 0.472
+            }
+          ]
+        },
+        "烟_e3": {
+          "scale": [
+            {
+              "x": 1.31,
+              "y": 1.31,
+              "curve": [
+                0.044,
+                1.337,
+                0.089,
+                1.337,
+                0.044,
+                1.337,
+                0.089,
+                1.337
+              ]
+            },
+            {
+              "time": 0.1333,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": 0.087,
+              "y": 0.087,
+              "curve": [
+                0.3,
+                0.087,
+                0.411,
+                0.717,
+                0.3,
+                0.087,
+                0.411,
+                0.717
+              ]
+            },
+            {
+              "time": 0.5333,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.689,
+                1.125,
+                0.844,
+                1.215,
+                0.689,
+                1.125,
+                0.844,
+                1.215
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.31,
+              "y": 1.31
+            }
+          ]
+        },
+        "烟_f3": {
+          "scale": [
+            {
+              "x": 1.185,
+              "y": 1.185,
+              "curve": [
+                0.111,
+                1.266,
+                0.223,
+                1.337,
+                0.111,
+                1.266,
+                0.223,
+                1.337
+              ]
+            },
+            {
+              "time": 0.3333,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "x": 0.087,
+              "y": 0.087,
+              "curve": [
+                0.5,
+                0.087,
+                0.611,
+                0.685,
+                0.5,
+                0.087,
+                0.611,
+                0.685
+              ]
+            },
+            {
+              "time": 0.7333,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.822,
+                1.05,
+                0.911,
+                1.12,
+                0.822,
+                1.05,
+                0.911,
+                1.12
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.185,
+              "y": 1.185
+            }
+          ]
+        },
+        "烟_b3": {
+          "scale": [
+            {
+              "x": 0.936,
+              "y": 0.936,
+              "curve": [
+                0.189,
+                1.074,
+                0.38,
+                1.337,
+                0.189,
+                1.074,
+                0.38,
+                1.337
+              ]
+            },
+            {
+              "time": 0.5667,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6,
+              "x": 0.171,
+              "y": 0.171,
+              "curve": [
+                0.733,
+                0.171,
+                0.844,
+                0.663,
+                0.733,
+                0.171,
+                0.844,
+                0.663
+              ]
+            },
+            {
+              "time": 0.9667,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.978,
+                0.918,
+                0.989,
+                0.928,
+                0.978,
+                0.918,
+                0.989,
+                0.928
+              ]
+            },
+            {
+              "time": 1,
+              "x": 0.936,
+              "y": 0.936
+            }
+          ]
+        },
+        "烟_a3": {
+          "scale": [
+            {
+              "x": 0.162,
+              "y": 0.162,
+              "curve": [
+                0.133,
+                0.162,
+                0.244,
+                0.748,
+                0.133,
+                0.162,
+                0.244,
+                0.748
+              ]
+            },
+            {
+              "time": 0.3667,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.567,
+                1.139,
+                0.769,
+                1.337,
+                0.567,
+                1.139,
+                0.769,
+                1.337
+              ]
+            },
+            {
+              "time": 0.9667,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "x": 0.162,
+              "y": 0.162
+            }
+          ]
+        },
+        "叹_d": {
+          "scale": [
+            {
+              "x": 0.376,
+              "y": 0.376
+            },
+            {
+              "time": 0.2667,
+              "x": 1.15,
+              "y": 1.15
+            },
+            {
+              "time": 0.3667,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.4333,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 0.7667,
+              "x": 1.15,
+              "y": 1.15
+            },
+            {
+              "time": 0.8667,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.9333,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 1,
+              "x": 0.376,
+              "y": 0.376
+            }
+          ]
+        },
+        "叹_c2": {
+          "scale": [
+            {
+              "x": 1.34,
+              "y": 1.34
+            },
+            {
+              "time": 0.0333,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.0667,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 0.2667,
+              "x": 0.735,
+              "y": 0.735
+            },
+            {
+              "time": 0.5333,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.5667,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 0.7667,
+              "x": 0.735,
+              "y": 0.735
+            },
+            {
+              "time": 1,
+              "x": 1.34,
+              "y": 1.34
+            }
+          ]
+        },
+        "叹_b": {
+          "scale": [
+            {
+              "x": 1.074,
+              "y": 1.074
+            },
+            {
+              "time": 0.1333,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.1667,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 0.2667,
+              "x": 0.459,
+              "y": 0.459
+            },
+            {
+              "time": 0.6333,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.6667,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 0.7667,
+              "x": 0.459,
+              "y": 0.459
+            },
+            {
+              "time": 1,
+              "x": 1.074,
+              "y": 1.074
+            }
+          ]
+        },
+        "叹_a": {
+          "scale": [
+            {
+              "x": 0.804,
+              "y": 0.804
+            },
+            {
+              "time": 0.2333,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.2667,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 0.7333,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.7667,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 1,
+              "x": 0.804,
+              "y": 0.804
+            }
+          ]
+        },
+        "叹_d2": {
+          "scale": [
+            {
+              "x": 1.15,
+              "y": 1.15
+            },
+            {
+              "time": 0.1,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.1667,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 0.5,
+              "x": 1.15,
+              "y": 1.15
+            },
+            {
+              "time": 0.6,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.6667,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 1,
+              "x": 1.15,
+              "y": 1.15
+            }
+          ]
+        },
+        "叹_a2": {
+          "scale": [
+            {
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 0.4667,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.5,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 0.9667,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 1,
+              "x": 0.183,
+              "y": 0.183
+            }
+          ]
+        },
+        "叹_b2": {
+          "scale": [
+            {
+              "x": 0.459,
+              "y": 0.459
+            },
+            {
+              "time": 0.3667,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.4,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 0.5,
+              "x": 0.459,
+              "y": 0.459
+            },
+            {
+              "time": 0.8667,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.9,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 1,
+              "x": 0.459,
+              "y": 0.459
+            }
+          ]
+        },
+        "叹_c4": {
+          "scale": [
+            {
+              "x": 0.735,
+              "y": 0.735
+            },
+            {
+              "time": 0.2667,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.3,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 0.5,
+              "x": 0.735,
+              "y": 0.735
+            },
+            {
+              "time": 0.7667,
+              "x": 1.426,
+              "y": 1.426
+            },
+            {
+              "time": 0.8,
+              "x": 0.183,
+              "y": 0.183
+            },
+            {
+              "time": 1,
+              "x": 0.735,
+              "y": 0.735
+            }
+          ]
+        },
+        "烟_f5": {
+          "scale": [
+            {
+              "x": 0.996,
+              "y": 0.996,
+              "curve": [
+                0.067,
+                1.068,
+                0.133,
+                1.122,
+                0.067,
+                1.068,
+                0.133,
+                1.122
+              ]
+            },
+            {
+              "time": 0.2,
+              "x": 1.185,
+              "y": 1.185,
+              "curve": [
+                0.311,
+                1.266,
+                0.423,
+                1.337,
+                0.311,
+                1.266,
+                0.423,
+                1.337
+              ]
+            },
+            {
+              "time": 0.5333,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "x": 0.087,
+              "y": 0.087,
+              "curve": [
+                0.614,
+                0.087,
+                0.658,
+                0.162,
+                0.614,
+                0.087,
+                0.658,
+                0.162
+              ]
+            },
+            {
+              "time": 0.7,
+              "x": 0.267,
+              "y": 0.267,
+              "curve": [
+                0.78,
+                0.461,
+                0.856,
+                0.707,
+                0.78,
+                0.461,
+                0.856,
+                0.707
+              ]
+            },
+            {
+              "time": 0.9333,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.956,
+                0.95,
+                0.978,
+                0.972,
+                0.956,
+                0.95,
+                0.978,
+                0.972
+              ]
+            },
+            {
+              "time": 1,
+              "x": 0.996,
+              "y": 0.996
+            }
+          ]
+        },
+        "烟_f7": {
+          "scale": [
+            {
+              "x": 1.319,
+              "y": 1.319,
+              "curve": [
+                0.034,
+                1.33,
+                0.067,
+                1.337,
+                0.034,
+                1.33,
+                0.067,
+                1.337
+              ]
+            },
+            {
+              "time": 0.1,
+              "x": 1.337,
+              "y": 1.337,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1333,
+              "x": 0.087,
+              "y": 0.087,
+              "curve": [
+                0.18,
+                0.087,
+                0.225,
+                0.162,
+                0.18,
+                0.087,
+                0.225,
+                0.162
+              ]
+            },
+            {
+              "time": 0.2667,
+              "x": 0.267,
+              "y": 0.267,
+              "curve": [
+                0.346,
+                0.461,
+                0.422,
+                0.754,
+                0.346,
+                0.461,
+                0.422,
+                0.754
+              ]
+            },
+            {
+              "time": 0.5,
+              "x": 0.896,
+              "y": 0.896,
+              "curve": [
+                0.589,
+                1.059,
+                0.678,
+                1.089,
+                0.589,
+                1.059,
+                0.678,
+                1.089
+              ]
+            },
+            {
+              "time": 0.7667,
+              "x": 1.185,
+              "y": 1.185,
+              "curve": [
+                0.844,
+                1.242,
+                0.922,
+                1.274,
+                0.844,
+                1.242,
+                0.922,
+                1.274
+              ]
+            },
+            {
+              "time": 1,
+              "x": 1.319,
+              "y": 1.319
+            }
+          ]
+        }
+      }
+    }
+  },
+  "extra": {
+    "烟_c2": {
+      "rootBoneName": "烟_c2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 0,
+          "moveXCenter": 0,
+          "moveXSeed": 8180,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0,
+          "rotateSpeed": -0.2
+        }
+      }
+    },
+    "烟_d2": {
+      "rootBoneName": "烟_d2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 5.523003309892261,
+          "moveXCenter": 0,
+          "moveXSeed": 8181.801669752736,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 5.7415821906576125,
+          "scaleXCenter": 0,
+          "rotateSpeed": -0.2
+        }
+      }
+    },
+    "烟_e2": {
+      "rootBoneName": "烟_e2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": -1.1605296065936528,
+          "moveXCenter": 0,
+          "moveXSeed": 8182.092209337931,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -0.6616483402936404,
+          "scaleXCenter": 0,
+          "rotateSpeed": -0.2
+        }
+      }
+    },
+    "烟_f2": {
+      "rootBoneName": "烟_f2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 3.4977600288083925,
+          "moveXCenter": 0,
+          "moveXSeed": 8176.0005284430845,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 4.536275315062769,
+          "scaleXCenter": 0,
+          "rotateSpeed": 0.3
+        }
+      }
+    },
+    "烟_b2": {
+      "rootBoneName": "烟_b2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 4.9230608412122265,
+          "moveXCenter": 0,
+          "moveXSeed": 8183.347946297522,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 2.3240505699720115,
+          "scaleXCenter": 0,
+          "rotateSpeed": -0.2
+        }
+      }
+    },
+    "烟_a2": {
+      "rootBoneName": "烟_a2",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": -2.779841475777216,
+          "moveXCenter": 0,
+          "moveXSeed": 8176.6323671758455,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 5.248818408552355,
+          "scaleXCenter": 0,
+          "rotateSpeed": 0.3
+        }
+      }
+    },
+    "烟_a4": {
+      "rootBoneName": "烟_a4",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 4.4452698862074005,
+          "moveXCenter": 0,
+          "moveXSeed": 8182.668164653591,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -5.774940830399101,
+          "scaleXCenter": 0,
+          "rotateSpeed": 0.3
+        }
+      }
+    },
+    "烟_b4": {
+      "rootBoneName": "烟_b4",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 0.0800241291794698,
+          "moveXCenter": 0,
+          "moveXSeed": 8185.371206577072,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 3.5467738221299294,
+          "scaleXCenter": 0,
+          "rotateSpeed": 0.3
+        }
+      }
+    },
+    "烟_f4": {
+      "rootBoneName": "烟_f4",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": -1.6525148889374823,
+          "moveXCenter": 0,
+          "moveXSeed": 8174.808712171734,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 5.223151951927415,
+          "scaleXCenter": 0,
+          "rotateSpeed": -0.2
+        }
+      }
+    },
+    "烟_e4": {
+      "rootBoneName": "烟_e4",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": -0.5341695058694294,
+          "moveXCenter": 0,
+          "moveXSeed": 8180.513289074073,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 4.31343076771734,
+          "scaleXCenter": 0,
+          "rotateSpeed": -0.2
+        }
+      }
+    },
+    "烟_d4": {
+      "rootBoneName": "烟_d4",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": 5.051984819276191,
+          "moveXCenter": 0,
+          "moveXSeed": 8175.616231973251,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 4.958447697840618,
+          "scaleXCenter": 0,
+          "rotateSpeed": 0.3
+        }
+      }
+    },
+    "烟_c4": {
+      "rootBoneName": "烟_c4",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 3,
+          "moveXFreq": 1,
+          "moveXAmp": 10,
+          "moveXOctaves": 0,
+          "moveXDelay": -1.5948953309947633,
+          "moveXCenter": 0,
+          "moveXSeed": 8183.012498844588,
+          "scaleXFreq": 1,
+          "scaleXAmp": 0.2,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 3.74953149429968,
+          "scaleXCenter": 0,
+          "rotateSpeed": 0.3
+        }
+      }
+    }
+  },
+  "extraSlot": {},
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

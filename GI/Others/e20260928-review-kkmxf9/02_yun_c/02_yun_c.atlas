@@ -1,0 +1,15 @@
+02_yun_c.png
+	size: 586, 215
+	filter: Linear, Linear
+y_A
+	bounds: 151, 11, 165, 48
+	offsets: 10, 10, 185, 68
+y_B
+	bounds: 2, 12, 81, 23
+	offsets: 11, 10, 102, 43
+y_C
+	bounds: 2, 37, 147, 70
+	offsets: 11, 10, 168, 90
+y_D
+	bounds: 2, 2, 582, 211
+	offsets: 0, 1, 582, 212

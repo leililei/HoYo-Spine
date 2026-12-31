@@ -1,0 +1,18 @@
+loading_jindu.png
+	size: 1024, 64
+	filter: MipMapLinearLinear, MipMapLinearLinear
+base
+	bounds: 0, 29, 649, 8
+	offsets: 1, 1, 651, 10
+white
+	bounds: 0, 21, 648, 8
+	offsets: 1, 1, 650, 10
+揉球
+	bounds: 686, 14, 22, 23
+	offsets: 2, 1, 26, 25
+椭圆 1568
+	bounds: 649, 0, 37, 37
+	offsets: 1, 1, 39, 39
+椭圆 526
+	bounds: 708, 21, 16, 16
+	offsets: 1, 1, 18, 18

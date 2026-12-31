@@ -1,0 +1,24 @@
+p1_huiyi_line.png
+	size: 2048, 512
+	filter: MipMapLinearLinear, MipMapLinearLinear
+回忆线条A_1
+	bounds: 0, 91, 1043, 395
+	offsets: 46, 392, 3443, 1292
+回忆线条B_1
+	bounds: 1493, 29, 555, 395
+	offsets: 1223, 95, 3443, 1292
+	rotate: 180
+回忆线条C_1
+	bounds: 962, 0, 335, 494
+	offsets: 1890, 254, 3443, 1292
+	rotate: 270
+回忆线条D_1
+	bounds: 993, 203, 283, 905
+	offsets: 2222, 318, 3443, 1292
+	rotate: 90
+回忆线条E_1
+	bounds: 409, 56, 619, 311
+	offsets: 2755, 884, 3443, 1292
+回忆线条_1
+	bounds: 0, 414, 49, 72
+	offsets: 98, 98, 245, 268

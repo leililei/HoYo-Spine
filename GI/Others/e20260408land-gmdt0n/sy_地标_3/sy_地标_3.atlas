@@ -1,0 +1,76 @@
+sy_地标_3.png
+	size: 2048, 256
+	filter: Linear, Linear
+off_a1
+	bounds: 730, 12, 36, 109
+	rotate: 90
+off_a2
+	bounds: 464, 86, 157, 177
+	offsets: 0, 0, 158, 177
+	rotate: 90
+off_a3
+	bounds: 730, 48, 38, 111
+	rotate: 90
+off_a4
+	bounds: 0, 0, 198, 88
+off_b
+	bounds: 815, 87, 52, 169
+	offsets: 0, 0, 53, 170
+	rotate: 90
+off_c
+	bounds: 464, 47, 39, 136
+	offsets: 2, 2, 42, 139
+	rotate: 90
+on_a1
+	bounds: 1223, 133, 37, 112
+	offsets: 0, 0, 41, 112
+	rotate: 90
+on_a2
+	bounds: 641, 86, 157, 174
+	offsets: 0, 0, 158, 175
+	rotate: 90
+on_a3
+	bounds: 841, 49, 38, 111
+	rotate: 90
+on_a4
+	bounds: 1026, 157, 197, 86
+	offsets: 1, 1, 199, 87
+on_b
+	bounds: 1577, 193, 50, 168
+	offsets: 1, 1, 53, 170
+	rotate: 90
+on_c
+	bounds: 1577, 153, 40, 138
+	offsets: 1, 2, 41, 141
+	rotate: 90
+影_a
+	bounds: 0, 88, 274, 155
+	offsets: 1, 6, 365, 362
+影_b
+	bounds: 1413, 159, 164, 84
+	offsets: 15, 125, 365, 362
+影_c
+	bounds: 1901, 184, 133, 59
+	offsets: 154, 201, 365, 362
+白边_a1
+	bounds: 600, 35, 51, 130
+	offsets: 0, 1, 51, 131
+	rotate: 90
+白边_a2
+	bounds: 274, 67, 176, 190
+	offsets: 0, 1, 202, 191
+	rotate: 90
+白边_a3
+	bounds: 1026, 102, 55, 126
+	rotate: 90
+白边_a4
+	bounds: 815, 139, 211, 104
+	offsets: 0, 1, 212, 105
+白边_b
+	bounds: 1223, 170, 73, 190
+	offsets: 1, 0, 75, 191
+	rotate: 90
+白边_c
+	bounds: 1745, 186, 57, 156
+	offsets: 2, 2, 60, 160
+	rotate: 90

@@ -1,0 +1,50 @@
+loading_moon.png
+	size: 2048, 1024
+	filter: MipMapLinearLinear, MipMapLinearLinear
+a1
+	bounds: 1369, 120, 150, 258
+a2
+	bounds: 0, 87, 162, 337
+	rotate: 90
+a3
+	bounds: 337, 72, 177, 248
+	rotate: 90
+b1
+	bounds: 903, 117, 169, 248
+b2
+	bounds: 603, 180, 185, 300
+	rotate: 90
+b3
+	bounds: 1843, 187, 178, 242
+	offsets: 8, 21, 198, 272
+圈a
+	bounds: 1538, 429, 409, 414
+	offsets: 20, 15, 440, 441
+圈b
+	bounds: 1842, 6, 181, 199
+	offsets: 54, 43, 275, 286
+	rotate: 90
+圈c
+	bounds: 585, 0, 180, 199
+	offsets: 53, 43, 274, 286
+	rotate: 90
+圈d
+	bounds: 1081, 100, 278, 288
+	offsets: 33, 30, 351, 357
+	rotate: 90
+月A
+	bounds: 1538, 132, 305, 297
+	offsets: 6, 5, 317, 306
+月B
+	bounds: 1081, 378, 465, 457
+	offsets: 6, 5, 477, 466
+	rotate: 90
+月C
+	bounds: 0, 249, 603, 594
+	offsets: 6, 4, 615, 602
+椭圆 1068 拷贝
+	bounds: 603, 365, 478, 478
+	offsets: 1, 1, 480, 480
+椭圆 658
+	bounds: 1947, 833, 10, 10
+	offsets: 1, 1, 12, 12

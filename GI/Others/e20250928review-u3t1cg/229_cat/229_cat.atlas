@@ -1,0 +1,14 @@
+229_cat.png
+size:538,297
+filter:Linear,Linear
+229_cat
+bounds:5,5,345,287
+offsets:0,6,345,293
+尾巴
+bounds:372,67,161,210
+offsets:6,7,173,220
+rotate:180
+披风
+bounds:300,107,185,139
+offsets:2,6,198,147
+rotate:90

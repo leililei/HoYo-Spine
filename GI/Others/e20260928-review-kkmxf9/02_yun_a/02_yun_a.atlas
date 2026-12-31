@@ -1,0 +1,40 @@
+02_yun_a.png
+	size: 428, 1627
+	filter: Linear, Linear
+	scale: 0.8
+y_A
+	bounds: 213, 1324, 116, 229
+	offsets: 9, 13, 142, 266
+y_B
+	bounds: 287, 726, 114, 173
+	offsets: 14, 9, 133, 203
+y_C
+	bounds: 325, 894, 101, 164
+	offsets: 23, 14, 131, 201
+y_D
+	bounds: 320, 1247, 86, 208
+	offsets: 10, 11, 108, 238
+y_E
+	bounds: 2, 2, 159, 374
+	offsets: 6, 18, 169, 406
+y_F
+	bounds: 145, 31, 119, 282
+	offsets: 1, 18, 128, 317
+y_G
+	bounds: 137, 778, 198, 545
+	offsets: 0, 3, 198, 556
+y_H
+	bounds: 326, 348, 80, 199
+	offsets: 9, 16, 102, 228
+y_I
+	bounds: 2, 325, 252, 461
+	offsets: 0, 4, 266, 467
+y_J
+	bounds: 188, 238, 187, 487
+	offsets: 2, 2, 191, 494
+y_K
+	bounds: 2, 926, 231, 699
+	offsets: 0, 16, 263, 715
+y_L
+	bounds: 250, 15, 118, 185
+	offsets: 1, 12, 134, 197

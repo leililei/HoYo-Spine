@@ -1,0 +1,27 @@
+p3_flower_L.png
+	size: 512, 1024
+	filter: MipMapLinearLinear, MipMapLinearLinear
+花中3_1
+	bounds: 26, 212, 308, 201
+花中4_1
+	bounds: 234, 274, 278, 261
+	rotate: 180
+花中7_17
+	bounds: 443, 224, 175, 69
+	rotate: 90
+花中7_4
+	bounds: 189, 41, 153, 87
+	offsets: 1, 1, 155, 89
+花中7_5
+	bounds: 0, 107, 189, 105
+	offsets: 1, 1, 192, 107
+花中7_7
+	bounds: 209, 97, 190, 287
+	rotate: 270
+花前_1
+	bounds: 0, 332, 440, 279
+花前_2
+	bounds: 0, 0, 242, 63
+	rotate: 180
+花前_3
+	bounds: 189, 178, 163, 57

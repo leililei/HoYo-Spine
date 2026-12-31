@@ -1,0 +1,39 @@
+p14_longche.png
+	size: 597, 1016
+	filter: Linear, Linear
+	scale: 0.35
+侧翼
+	bounds: 294, 9, 215, 93
+	offsets: 3, 3, 221, 99
+侧翼后
+	bounds: 488, 104, 87, 89
+	offsets: 3, 3, 93, 95
+流光后
+	bounds: 2, 2, 290, 138
+	offsets: 3, 3, 296, 144
+流光纹
+	bounds: 297, 571, 290, 138
+	offsets: 3, 3, 296, 144
+特效_A
+	bounds: 2, 998, 3, 16
+	offsets: 4, 3, 11, 22
+特效_B
+	bounds: 129, 895, 17, 36
+	offsets: 4, 3, 24, 42
+特效_C
+	bounds: 2, 848, 40, 36
+	offsets: 4, 3, 47, 43
+特效_D
+	bounds: 511, 46, 61, 56
+	offsets: 5, 3, 69, 63
+特效_E
+	bounds: 2, 933, 152, 63
+	offsets: 3, 3, 159, 70
+特效_F
+	bounds: 2, 886, 125, 45
+	offsets: 3, 3, 131, 51
+车
+	bounds: 2, 103, 593, 911
+车头
+	bounds: 265, 298, 281, 271
+	offsets: 3, 3, 287, 277

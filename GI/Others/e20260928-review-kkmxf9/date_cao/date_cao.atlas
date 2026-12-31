@@ -1,0 +1,10 @@
+date_cao.png
+size:1028,262
+filter:Linear,Linear
+c_a
+bounds:522,0,506,262
+offsets:5,0,511,262
+rotate:180
+c_b
+bounds:0,0,523,262
+offsets:0,5,523,267

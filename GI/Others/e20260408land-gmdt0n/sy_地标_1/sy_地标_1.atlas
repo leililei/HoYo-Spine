@@ -1,0 +1,23 @@
+sy_地标_1.png
+	size: 2048, 256
+	filter: Linear, Linear
+a1
+	bounds: 1435, 20, 184, 212
+	offsets: 3, 0, 187, 212
+	rotate: 90
+a2
+	bounds: 1657, 25, 179, 203
+	rotate: 90
+a3
+	bounds: 1198, 5, 199, 227
+	rotate: 90
+b1
+	bounds: 668, 77, 260, 127
+	offsets: 10, 0, 270, 127
+b2
+	bounds: 938, 81, 250, 123
+	offsets: 16, 0, 266, 123
+b3
+	bounds: 384, 67, 274, 137
+地标_1shadow
+	bounds: 5, 30, 369, 174

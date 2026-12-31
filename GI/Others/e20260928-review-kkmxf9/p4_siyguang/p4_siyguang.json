@@ -1,0 +1,321 @@
+{
+  "skeleton": {
+    "hash": "4mSpZHGvLgQ",
+    "spine": "4.2.43",
+    "x": -93.87,
+    "y": -88.34,
+    "width": 194.25,
+    "height": 219.45
+  },
+  "bones": [
+    {
+      "name": "root",
+      "x": 2.56,
+      "y": 21.21,
+      "scaleX": 0.35,
+      "scaleY": 0.35
+    },
+    {
+      "name": "a_c",
+      "parent": "root",
+      "x": -6.76,
+      "y": -58.11
+    },
+    {
+      "name": "a_c2",
+      "parent": "a_c"
+    },
+    {
+      "name": "a_c3",
+      "parent": "a_c"
+    },
+    {
+      "name": "a_c4",
+      "parent": "a_c"
+    },
+    {
+      "name": "a_a",
+      "parent": "root",
+      "length": 367.11,
+      "rotation": 89.18,
+      "x": -13.88,
+      "y": -221.79
+    },
+    {
+      "name": "a_a2",
+      "parent": "root",
+      "length": 367.11,
+      "rotation": 89.18,
+      "x": -13.88,
+      "y": -221.79
+    }
+  ],
+  "slots": [
+    {
+      "name": "a_d",
+      "bone": "a_c4",
+      "attachment": "a_d"
+    },
+    {
+      "name": "a_c",
+      "bone": "a_c3",
+      "attachment": "a_c"
+    },
+    {
+      "name": "a_b",
+      "bone": "a_c2",
+      "attachment": "a_b",
+      "blend": "additive"
+    },
+    {
+      "name": "a_a",
+      "bone": "a_a",
+      "attachment": "a_a"
+    },
+    {
+      "name": "a_a2",
+      "bone": "a_a2",
+      "attachment": "a_a"
+    },
+    {
+      "name": "temp",
+      "bone": "root"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "a_a": {
+          "a_a": {
+            "x": 222.36,
+            "y": -2.21,
+            "rotation": -89.18,
+            "width": 228,
+            "height": 627
+          }
+        },
+        "a_a2": {
+          "a_a": {
+            "x": 222.36,
+            "y": -2.21,
+            "rotation": -89.18,
+            "width": 228,
+            "height": 627
+          }
+        },
+        "a_b": {
+          "a_b": {
+            "x": 8.77,
+            "y": 15.13,
+            "width": 555,
+            "height": 358
+          }
+        },
+        "a_c": {
+          "a_c": {
+            "x": 0.27,
+            "y": 0.13,
+            "width": 134,
+            "height": 134
+          }
+        },
+        "a_d": {
+          "a_d": {
+            "x": 0.27,
+            "y": 0.13,
+            "width": 344,
+            "height": 344
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "animation": {
+      "slots": {
+        "a_a": {
+          "alpha": [
+            {
+              "value": 0
+            },
+            {
+              "time": 1.4,
+              "value": 0.437395
+            },
+            {
+              "time": 3,
+              "value": 0
+            }
+          ]
+        },
+        "a_a2": {
+          "alpha": [
+            {
+              "value": 0.41005778
+            },
+            {
+              "time": 1.5,
+              "value": 0
+            },
+            {
+              "time": 2.9,
+              "value": 0.437395
+            },
+            {
+              "time": 3,
+              "value": 0.41005778
+            }
+          ]
+        }
+      },
+      "bones": {
+        "a_a": {
+          "translate": [
+            {},
+            {
+              "time": 2.9,
+              "x": 0.7,
+              "y": 48.78,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.755,
+              "y": 0.901
+            },
+            {
+              "time": 2.9,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 0.755,
+              "y": 0.901
+            }
+          ]
+        },
+        "a_a2": {
+          "translate": [
+            {
+              "x": 0.36,
+              "y": 25.23
+            },
+            {
+              "time": 1.4,
+              "x": 0.7,
+              "y": 48.78,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5
+            },
+            {
+              "time": 3,
+              "x": 0.36,
+              "y": 25.23
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.882,
+              "y": 0.952
+            },
+            {
+              "time": 1.4,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5,
+              "x": 0.755,
+              "y": 0.901
+            },
+            {
+              "time": 3,
+              "x": 0.882,
+              "y": 0.952
+            }
+          ]
+        }
+      }
+    }
+  },
+  "extra": {
+    "a_c2": {
+      "rootBoneName": "a_c2",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 2,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": 0,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "a_c3": {
+      "rootBoneName": "a_c3",
+      "animation": {
+        "default": {
+          "name": "",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 2,
+          "scaleXAmp": 0.1,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -0.3979751424165083,
+          "scaleXCenter": 0
+        }
+      }
+    },
+    "a_c4": {
+      "rootBoneName": "a_c4",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 0
+        },
+        "animation": {
+          "name": "default",
+          "mode": 3,
+          "scaleXFreq": 2,
+          "scaleXAmp": 0.05,
+          "scaleXOctaves": 0,
+          "scaleXDelay": -0.5873400739018827,
+          "scaleXCenter": 0
+        }
+      }
+    }
+  },
+  "extraSlot": {
+    "a_b": {
+      "slotName": "a_b",
+      "animation": {
+        "default": {
+          "name": "default",
+          "mode": 1,
+          "blinkTime": 1,
+          "delay": 0,
+          "min": 0.7,
+          "max": 0.2
+        }
+      }
+    }
+  },
+  "extraConfig": {
+    "timeScale": 1
+  }
+}

@@ -1,0 +1,17 @@
+p4_siyguang.png
+size:306,197
+filter:Linear,Linear
+scale:0.35
+a_a
+bounds:0,0,74,210
+offsets:3,4,80,219
+rotate:90
+a_b
+bounds:0,78,188,119
+offsets:3,3,194,125
+a_c
+bounds:214,33,41,41
+offsets:3,3,47,47
+a_d
+bounds:192,78,114,114
+offsets:3,3,120,120
