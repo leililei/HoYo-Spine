@@ -109,7 +109,8 @@ function encodeUriPath(segments) {
 function hasExactFile(dir, relative) {
   const parts = relative.split(/[\\/]/);
   let current = dir;
-  for (const part of parts) {
+  for (let index = 0; index < parts.length; index += 1) {
+    const part = parts[index];
     if (!part || part === '.' || part === '..') return false;
     let entries;
     try {
@@ -117,7 +118,11 @@ function hasExactFile(dir, relative) {
     } catch {
       return false;
     }
-    if (!entries.some((entry) => entry.name === part && entry.isFile())) return false;
+    const isLast = index === parts.length - 1;
+    const found = entries.some(
+      (entry) => entry.name === part && (isLast ? entry.isFile() : entry.isDirectory()),
+    );
+    if (!found) return false;
     current = path.join(current, part);
   }
   return true;
