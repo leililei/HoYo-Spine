@@ -1,0 +1,19 @@
+5guiji-kv.png
+	size: 1024, 1024
+	filter: Linear, Linear
+	scale: 0.44
+gj_前手
+	bounds: 777, 415, 104, 326
+	rotate: 180
+gj_后手
+	bounds: 708, 317, 108, 183
+	rotate: 90
+gj_后摆
+	bounds: 264, 119, 622, 512
+	offsets: 0, 0, 653, 512
+	rotate: 90
+gj_头
+	bounds: 428, 605, 184, 136
+	offsets: 1, 0, 185, 137
+gj_身体
+	bounds: 5, 5, 413, 736

@@ -1,0 +1,65 @@
+3huishi-kv.png
+	size: 2048, 1024
+	filter: Linear, Linear
+	scale: 0.44
+hs_L后发
+	bounds: 1233, 546, 443, 426
+	rotate: 90
+hs_R侧发a
+	bounds: 1499, 8, 332, 245
+hs_R侧发b
+	bounds: 757, 5, 326, 332
+	rotate: 90
+hs_R侧发c
+	bounds: 1253, 156, 356, 187
+	offsets: 0, 1, 367, 188
+hs_R侧发d
+	bounds: 406, 826, 142, 163
+hs_刘海a
+	bounds: 1632, 455, 397, 534
+hs_刘海b
+	bounds: 5, 815, 103, 174
+hs_刘海c
+	bounds: 251, 105, 381, 255
+	rotate: 270
+hs_后发a
+	bounds: 145, 62, 159, 193
+hs_后发b
+	bounds: 5, 267, 577, 722
+hs_后发c
+	bounds: 459, 122, 209, 317
+	offsets: 0, 5, 209, 322
+	rotate: 90
+hs_图层50
+	bounds: 358, 340, 671, 228
+	offsets: 36, 173, 758, 404
+	rotate: 180
+hs_头
+	bounds: 1038, 195, 254, 259
+	rotate: 90
+hs_头饰a
+	bounds: 107, 159, 145, 210
+hs_头饰b
+	bounds: 1197, 314, 280, 455
+	offsets: 7, 0, 287, 455
+	rotate: 90
+hs_耳饰
+	bounds: 404, 911, 61, 78
+	offsets: 0, 22, 66, 100
+hs_衣服50
+	bounds: 910, 519, 470, 342
+	rotate: 90
+hs_衣饰a
+	bounds: 1261, 743, 127, 239
+	offsets: 0, 0, 127, 246
+hs_衣饰b
+	bounds: 1658, 204, 255, 381
+	rotate: 90
+hs_衣饰c
+	bounds: 1828, 819, 205, 170
+hs_衣饰d
+	bounds: 1676, 10, 268, 367
+	rotate: 270
+hs_身体
+	bounds: 526, 472, 517, 422
+	rotate: 90

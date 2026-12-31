@@ -26,6 +26,12 @@ google: ```site:act.hoyoverse.com/sr/event```
 - 4.0 https://act.mihoyo.com/sr/event/e20260206version-nwlbwa/index.html
 - 4.1 https://act.mihoyo.com/puzzle/hkrpg/e20260313version_1365/index.html
 - 4.2 https://act.mihoyo.com/puzzle/hkrpg/e20260410version_1370/index.html
+- 4.3 https://act.mihoyo.com/puzzle/hkrpg/e20260522kjcoAmheGdsMksiOcen_550028ab3c/index.html
+- 4.4 https://act.mihoyo.com/puzzle/hkrpg/e2070703decyhdTakKink_c5fa06d9da/index.html
+- 4.5 https://act.mihoyo.com/puzzle/hkrpg/e20260807version_847959e2a2/index.html
+- 4.6 https://act.mihoyo.com/puzzle/hkrpg/e20260913version_fasf13434_77d1c0e99b/index.html
+- 4.7 https://act.mihoyo.com/puzzle/hkrpg/e20261024version_2142940ddd/index.html
+- 4.8 https://act.mihoyo.com/puzzle/hkrpg/e20261204version_958882571e/index.html
 
 ## Home
 https://sr.mihoyo.com/
@@ -77,6 +83,7 @@ https://sr.mihoyo.com/
 - https://act.mihoyo.com/sr/event/e20241204reflow-o7nnlf/index.html
 - https://act.mihoyo.com/sr/event/e20250115reflow-634x03/index.html
 - https://act.mihoyo.com/sr/event/e20250409reflow-eor2gd/index.html
+- https://act.mihoyo.com/sr/event/e20260422album-en1jh8/index.html <纪念册>
 
 ## Puzzle
 - https://act.mihoyo.com/puzzle/hkrpg/pz_stKK3ccUXV/index.html

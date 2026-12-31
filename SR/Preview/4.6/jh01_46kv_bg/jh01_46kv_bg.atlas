@@ -1,0 +1,15 @@
+jh01_46kv_bg.png
+size:1408,1450
+filter:Linear,Linear
+scale:0.44
+bg_C
+bounds:0,398,867,1052
+offsets:0,513,867,1720
+bg_D
+bounds:0,0,396,420
+offsets:22,0,584,451
+rotate:90
+bg_E
+bounds:870,241,1209,538
+offsets:112,244,1443,1034
+rotate:90
