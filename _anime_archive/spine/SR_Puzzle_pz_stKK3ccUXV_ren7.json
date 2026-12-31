@@ -1,0 +1,32 @@
+{
+  "id": "SR_Puzzle_pz_stKK3ccUXV_ren7",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ren7"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Puzzle/pz_stKK3ccUXV/ren7/ren7.png",
+      "thumbnail_uri": "SR/Puzzle/pz_stKK3ccUXV/ren7/ren7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Puzzle/pz_stKK3ccUXV/ren7/ren7.json",
+      "atlas_uri": "SR/Puzzle/pz_stKK3ccUXV/ren7/ren7.atlas",
+      "texture_uris": [
+        "SR/Puzzle/pz_stKK3ccUXV/ren7/ren7.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "SR/Puzzle/pz_stKK3ccUXV/ren7/ren7.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Puzzle/pz_stKK3ccUXV/ren7",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Puzzle"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Puzzle/pz_stKK3ccUXV/ren7"
+}

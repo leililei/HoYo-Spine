@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_falushan_er",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "falushan_er"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/falushan_er/falushan_er.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/falushan_er/falushan_er.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/falushan_er/falushan_er.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/falushan_er/falushan_er.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/falushan_er/falushan_er.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/falushan_er/falushan_er.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/falushan_er",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/falushan_er"
+}

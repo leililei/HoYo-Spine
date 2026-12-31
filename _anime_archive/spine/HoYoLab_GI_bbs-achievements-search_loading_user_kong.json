@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_bbs-achievements-search_loading_user_kong",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_user_kong"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/bbs-achievements-search/loading_user_kong/loading_user_kong.png",
+      "thumbnail_uri": "HoYoLab/GI/bbs-achievements-search/loading_user_kong/loading_user_kong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/bbs-achievements-search/loading_user_kong/loading_user_kong.json",
+      "atlas_uri": "HoYoLab/GI/bbs-achievements-search/loading_user_kong/loading_user_kong.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/bbs-achievements-search/loading_user_kong/loading_user_kong.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "HoYoLab/GI/bbs-achievements-search/loading_user_kong/loading_user_kong.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/bbs-achievements-search/loading_user_kong",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/bbs-achievements-search/loading_user_kong"
+}

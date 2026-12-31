@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.6_Close_butterfly",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Close_butterfly"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.6/Close_butterfly/Close_butterfly.png",
+      "thumbnail_uri": "GI/Preview/3.6/Close_butterfly/Close_butterfly.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.6/Close_butterfly/Close_butterfly.json",
+      "atlas_uri": "GI/Preview/3.6/Close_butterfly/Close_butterfly.atlas",
+      "texture_uris": [
+        "GI/Preview/3.6/Close_butterfly/Close_butterfly.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Preview/3.6/Close_butterfly/Close_butterfly.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.6/Close_butterfly",
+    "Spine 版本": "4.1.17",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.6/Close_butterfly"
+}

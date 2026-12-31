@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Ayato_index_shenli_book",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_shenli_book"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Ayato/index_shenli_book/index_shenli_book.png",
+      "thumbnail_uri": "GI/Character/Ayato/index_shenli_book/index_shenli_book.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Ayato/index_shenli_book/index_shenli_book.json",
+      "atlas_uri": "GI/Character/Ayato/index_shenli_book/index_shenli_book.atlas",
+      "texture_uris": [
+        "GI/Character/Ayato/index_shenli_book/index_shenli_book.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Ayato/index_shenli_book/index_shenli_book.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Ayato/index_shenli_book",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Ayato/index_shenli_book"
+}

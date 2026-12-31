@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_20230612hyl2th_end1_pinmu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "end1_pinmu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/20230612hyl2th/end1_pinmu/end1_pinmu.png",
+      "thumbnail_uri": "HoYoLab/BBS/20230612hyl2th/end1_pinmu/end1_pinmu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/20230612hyl2th/end1_pinmu/end1_pinmu.json",
+      "atlas_uri": "HoYoLab/BBS/20230612hyl2th/end1_pinmu/end1_pinmu.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/20230612hyl2th/end1_pinmu/end1_pinmu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "HoYoLab/BBS/20230612hyl2th/end1_pinmu/end1_pinmu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/20230612hyl2th/end1_pinmu",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/20230612hyl2th/end1_pinmu"
+}

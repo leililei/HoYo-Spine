@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Kazuha_index_shuijiao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_shuijiao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Kazuha/index_shuijiao/index_shuijiao.png",
+      "thumbnail_uri": "GI/Character/Kazuha/index_shuijiao/index_shuijiao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Kazuha/index_shuijiao/index_shuijiao.json",
+      "atlas_uri": "GI/Character/Kazuha/index_shuijiao/index_shuijiao.atlas",
+      "texture_uris": [
+        "GI/Character/Kazuha/index_shuijiao/index_shuijiao.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Character/Kazuha/index_shuijiao/index_shuijiao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Kazuha/index_shuijiao",
+    "Spine 版本": "3.8.99",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Kazuha/index_shuijiao"
+}

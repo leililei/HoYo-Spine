@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_2.5_moze",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "moze"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/2.5/moze/moze.png",
+      "thumbnail_uri": "SR/Home/2.5/moze/moze.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/2.5/moze/moze.json",
+      "atlas_uri": "SR/Home/2.5/moze/moze.atlas",
+      "texture_uris": [
+        "SR/Home/2.5/moze/moze.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Home/2.5/moze/moze.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/2.5/moze",
+    "Spine 版本": "4.2.33",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/2.5/moze"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20230115draw-wtn7k1_waerte",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "waerte"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20230115draw-wtn7k1/waerte/waerte.png",
+      "thumbnail_uri": "SR/Others/e20230115draw-wtn7k1/waerte/waerte.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20230115draw-wtn7k1/waerte/waerte.json",
+      "atlas_uri": "SR/Others/e20230115draw-wtn7k1/waerte/waerte.atlas",
+      "texture_uris": [
+        "SR/Others/e20230115draw-wtn7k1/waerte/waerte.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "SR/Others/e20230115draw-wtn7k1/waerte/waerte.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20230115draw-wtn7k1/waerte",
+    "Spine 版本": "4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20230115draw-wtn7k1/waerte"
+}

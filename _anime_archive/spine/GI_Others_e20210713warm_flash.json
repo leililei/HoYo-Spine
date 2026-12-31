@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20210713warm_flash",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "flash"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20210713warm/flash/flash.png",
+      "thumbnail_uri": "GI/Others/e20210713warm/flash/flash.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20210713warm/flash/flash.json",
+      "atlas_uri": "GI/Others/e20210713warm/flash/flash.atlas",
+      "texture_uris": [
+        "GI/Others/e20210713warm/flash/flash.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Others/e20210713warm/flash/flash.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20210713warm/flash",
+    "Spine 版本": "3.8.99",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20210713warm/flash"
+}

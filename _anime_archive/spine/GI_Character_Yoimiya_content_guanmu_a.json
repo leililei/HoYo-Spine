@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Yoimiya_content_guanmu_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "content_guanmu_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Yoimiya/content_guanmu_a/content_guanmu_a.png",
+      "thumbnail_uri": "GI/Character/Yoimiya/content_guanmu_a/content_guanmu_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Yoimiya/content_guanmu_a/content_guanmu_a.json",
+      "atlas_uri": "GI/Character/Yoimiya/content_guanmu_a/content_guanmu_a.atlas",
+      "texture_uris": [
+        "GI/Character/Yoimiya/content_guanmu_a/content_guanmu_a.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Character/Yoimiya/content_guanmu_a/content_guanmu_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Yoimiya/content_guanmu_a",
+    "Spine 版本": "3.8.99",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Yoimiya/content_guanmu_a"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_3.8_kv02_heisamu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv02_heisamu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/3.8/kv02_heisamu/kv02_heisamu.png",
+      "thumbnail_uri": "SR/Preview/3.8/kv02_heisamu/kv02_heisamu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/3.8/kv02_heisamu/kv02_heisamu.json",
+      "atlas_uri": "SR/Preview/3.8/kv02_heisamu/kv02_heisamu.atlas",
+      "texture_uris": [
+        "SR/Preview/3.8/kv02_heisamu/kv02_heisamu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Preview/3.8/kv02_heisamu/kv02_heisamu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/3.8/kv02_heisamu",
+    "Spine 版本": "4.2.43",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/3.8/kv02_heisamu"
+}

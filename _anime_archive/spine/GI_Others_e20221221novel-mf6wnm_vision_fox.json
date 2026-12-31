@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20221221novel-mf6wnm_vision_fox",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "vision_fox"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221221novel-mf6wnm/vision_fox/vision_fox.png",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/vision_fox/vision_fox.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221221novel-mf6wnm/vision_fox/vision_fox.json",
+      "atlas_uri": "GI/Others/e20221221novel-mf6wnm/vision_fox/vision_fox.atlas",
+      "texture_uris": [
+        "GI/Others/e20221221novel-mf6wnm/vision_fox/vision_fox.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/vision_fox/vision_fox.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221221novel-mf6wnm/vision_fox",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221221novel-mf6wnm/vision_fox"
+}

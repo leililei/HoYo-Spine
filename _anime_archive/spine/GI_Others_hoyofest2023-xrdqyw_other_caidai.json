@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_hoyofest2023-xrdqyw_other_caidai",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "other_caidai"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/hoyofest2023-xrdqyw/other_caidai/other_caidai.png",
+      "thumbnail_uri": "GI/Others/hoyofest2023-xrdqyw/other_caidai/other_caidai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/hoyofest2023-xrdqyw/other_caidai/other_caidai.json",
+      "atlas_uri": "GI/Others/hoyofest2023-xrdqyw/other_caidai/other_caidai.atlas",
+      "texture_uris": [
+        "GI/Others/hoyofest2023-xrdqyw/other_caidai/other_caidai.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Others/hoyofest2023-xrdqyw/other_caidai/other_caidai.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/hoyofest2023-xrdqyw/other_caidai",
+    "Spine 版本": "4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/hoyofest2023-xrdqyw/other_caidai"
+}

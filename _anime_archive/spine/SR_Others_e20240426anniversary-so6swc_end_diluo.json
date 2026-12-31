@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240426anniversary-so6swc_end_diluo",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "end_diluo"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240426anniversary-so6swc/end_diluo/end_diluo.png",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/end_diluo/end_diluo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240426anniversary-so6swc/end_diluo/end_diluo.json",
+      "atlas_uri": "SR/Others/e20240426anniversary-so6swc/end_diluo/end_diluo.atlas",
+      "texture_uris": [
+        "SR/Others/e20240426anniversary-so6swc/end_diluo/end_diluo.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/end_diluo/end_diluo.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240426anniversary-so6swc/end_diluo",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240426anniversary-so6swc/end_diluo"
+}

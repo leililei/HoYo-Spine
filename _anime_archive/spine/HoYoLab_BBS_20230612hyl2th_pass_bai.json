@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_20230612hyl2th_pass_bai",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "pass_bai"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/20230612hyl2th/pass_bai/pass_bai.png",
+      "thumbnail_uri": "HoYoLab/BBS/20230612hyl2th/pass_bai/pass_bai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/20230612hyl2th/pass_bai/pass_bai.json",
+      "atlas_uri": "HoYoLab/BBS/20230612hyl2th/pass_bai/pass_bai.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/20230612hyl2th/pass_bai/pass_bai.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "HoYoLab/BBS/20230612hyl2th/pass_bai/pass_bai.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/20230612hyl2th/pass_bai",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/20230612hyl2th/pass_bai"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Kinich_deng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "deng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Kinich/deng/deng.png",
+      "thumbnail_uri": "GI/Character/Kinich/deng/deng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Kinich/deng/deng.json",
+      "atlas_uri": "GI/Character/Kinich/deng/deng.atlas",
+      "texture_uris": [
+        "GI/Character/Kinich/deng/deng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.35",
+      "thumbnail_uri": "GI/Character/Kinich/deng/deng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Kinich/deng",
+    "Spine 版本": "4.2.35",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Kinich/deng"
+}

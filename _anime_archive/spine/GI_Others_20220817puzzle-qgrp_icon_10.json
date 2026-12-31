@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20220817puzzle-qgrp_icon_10",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "icon_10"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20220817puzzle-qgrp/icon_10/icon_10.png",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/icon_10/icon_10.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20220817puzzle-qgrp/icon_10/icon_10.json",
+      "atlas_uri": "GI/Others/20220817puzzle-qgrp/icon_10/icon_10.atlas",
+      "texture_uris": [
+        "GI/Others/20220817puzzle-qgrp/icon_10/icon_10.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/icon_10/icon_10.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20220817puzzle-qgrp/icon_10",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20220817puzzle-qgrp/icon_10"
+}

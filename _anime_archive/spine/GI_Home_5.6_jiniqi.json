@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_5.6_jiniqi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "jiniqi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/5.6/jiniqi/jiniqi.png",
+      "thumbnail_uri": "GI/Home/5.6/jiniqi/jiniqi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/5.6/jiniqi/jiniqi.json",
+      "atlas_uri": "GI/Home/5.6/jiniqi/jiniqi.atlas",
+      "texture_uris": [
+        "GI/Home/5.6/jiniqi/jiniqi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "GI/Home/5.6/jiniqi/jiniqi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/5.6/jiniqi",
+    "Spine 版本": "4.2.40",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/5.6/jiniqi"
+}

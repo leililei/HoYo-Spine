@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240208lantern-vc7vnh_loading_Pillar",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_Pillar"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240208lantern-vc7vnh/loading_Pillar/loading_Pillar.png",
+      "thumbnail_uri": "GI/Others/e20240208lantern-vc7vnh/loading_Pillar/loading_Pillar.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240208lantern-vc7vnh/loading_Pillar/loading_Pillar.json",
+      "atlas_uri": "GI/Others/e20240208lantern-vc7vnh/loading_Pillar/loading_Pillar.atlas",
+      "texture_uris": [
+        "GI/Others/e20240208lantern-vc7vnh/loading_Pillar/loading_Pillar.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "GI/Others/e20240208lantern-vc7vnh/loading_Pillar/loading_Pillar.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240208lantern-vc7vnh/loading_Pillar",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240208lantern-vc7vnh/loading_Pillar"
+}

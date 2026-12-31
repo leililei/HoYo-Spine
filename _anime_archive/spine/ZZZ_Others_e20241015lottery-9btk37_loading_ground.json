@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20241015lottery-9btk37_loading_ground",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_ground"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20241015lottery-9btk37/loading_ground/loading_ground.png",
+      "thumbnail_uri": "ZZZ/Others/e20241015lottery-9btk37/loading_ground/loading_ground.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20241015lottery-9btk37/loading_ground/loading_ground.json",
+      "atlas_uri": "ZZZ/Others/e20241015lottery-9btk37/loading_ground/loading_ground.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20241015lottery-9btk37/loading_ground/loading_ground.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "ZZZ/Others/e20241015lottery-9btk37/loading_ground/loading_ground.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20241015lottery-9btk37/loading_ground",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20241015lottery-9btk37/loading_ground"
+}

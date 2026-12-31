@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xianyun_guo",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "guo"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/guo/guo.png",
+      "thumbnail_uri": "GI/Character/Xianyun/guo/guo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/guo/guo.json",
+      "atlas_uri": "GI/Character/Xianyun/guo/guo.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/guo/guo.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/guo/guo.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/guo",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/guo"
+}

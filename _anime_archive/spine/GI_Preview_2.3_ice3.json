@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_2.3_ice3",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ice3"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.3/ice3/ice3.png",
+      "thumbnail_uri": "GI/Preview/2.3/ice3/ice3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.3/ice3/ice3.json",
+      "atlas_uri": "GI/Preview/2.3/ice3/ice3.atlas",
+      "texture_uris": [
+        "GI/Preview/2.3/ice3/ice3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.19",
+      "thumbnail_uri": "GI/Preview/2.3/ice3/ice3.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.3/ice3",
+    "Spine 版本": "4.0.19",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.3/ice3"
+}

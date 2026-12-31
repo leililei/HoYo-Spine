@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240710perfume-f65h6y_loading_bg_juan_la",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_bg_juan_la"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240710perfume-f65h6y/loading_bg_juan_la/loading_bg_juan_la.png",
+      "thumbnail_uri": "GI/Others/e20240710perfume-f65h6y/loading_bg_juan_la/loading_bg_juan_la.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240710perfume-f65h6y/loading_bg_juan_la/loading_bg_juan_la.json",
+      "atlas_uri": "GI/Others/e20240710perfume-f65h6y/loading_bg_juan_la/loading_bg_juan_la.atlas",
+      "texture_uris": [
+        "GI/Others/e20240710perfume-f65h6y/loading_bg_juan_la/loading_bg_juan_la.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.29",
+      "thumbnail_uri": "GI/Others/e20240710perfume-f65h6y/loading_bg_juan_la/loading_bg_juan_la.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240710perfume-f65h6y/loading_bg_juan_la",
+    "Spine 版本": "4.2.29",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240710perfume-f65h6y/loading_bg_juan_la"
+}

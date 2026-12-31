@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Sigewinne_index_hua",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_hua"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Sigewinne/index_hua/index_hua.png",
+      "thumbnail_uri": "GI/Character/Sigewinne/index_hua/index_hua.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Sigewinne/index_hua/index_hua.json",
+      "atlas_uri": "GI/Character/Sigewinne/index_hua/index_hua.atlas",
+      "texture_uris": [
+        "GI/Character/Sigewinne/index_hua/index_hua.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.29",
+      "thumbnail_uri": "GI/Character/Sigewinne/index_hua/index_hua.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Sigewinne/index_hua",
+    "Spine 版本": "4.2.29",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Sigewinne/index_hua"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Arlecchino_cw",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "cw"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Arlecchino/cw/cw.png",
+      "thumbnail_uri": "GI/Character/Arlecchino/cw/cw.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Arlecchino/cw/cw.json",
+      "atlas_uri": "GI/Character/Arlecchino/cw/cw.atlas",
+      "texture_uris": [
+        "GI/Character/Arlecchino/cw/cw.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Arlecchino/cw/cw.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Arlecchino/cw",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Arlecchino/cw"
+}

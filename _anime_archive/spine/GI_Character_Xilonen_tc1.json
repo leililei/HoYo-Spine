@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xilonen_tc1",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "tc1"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xilonen/tc1/tc1.png",
+      "thumbnail_uri": "GI/Character/Xilonen/tc1/tc1.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xilonen/tc1/tc1.json",
+      "atlas_uri": "GI/Character/Xilonen/tc1/tc1.atlas",
+      "texture_uris": [
+        "GI/Character/Xilonen/tc1/tc1.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Character/Xilonen/tc1/tc1.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xilonen/tc1",
+    "Spine 版本": "4.2.36",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xilonen/tc1"
+}

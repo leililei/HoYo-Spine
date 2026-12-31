@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Shenhe_index_sha_i",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_sha_i"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Shenhe/index_sha_i/index_sha_i.png",
+      "thumbnail_uri": "GI/Character/Shenhe/index_sha_i/index_sha_i.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Shenhe/index_sha_i/index_sha_i.json",
+      "atlas_uri": "GI/Character/Shenhe/index_sha_i/index_sha_i.atlas",
+      "texture_uris": [
+        "GI/Character/Shenhe/index_sha_i/index_sha_i.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Shenhe/index_sha_i/index_sha_i.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Shenhe/index_sha_i",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Shenhe/index_sha_i"
+}

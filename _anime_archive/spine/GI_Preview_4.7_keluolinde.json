@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.7_keluolinde",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "keluolinde"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.7/keluolinde/keluolinde.png",
+      "thumbnail_uri": "GI/Preview/4.7/keluolinde/keluolinde.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.7/keluolinde/keluolinde.json",
+      "atlas_uri": "GI/Preview/4.7/keluolinde/keluolinde.atlas",
+      "texture_uris": [
+        "GI/Preview/4.7/keluolinde/keluolinde.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "GI/Preview/4.7/keluolinde/keluolinde.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.7/keluolinde",
+    "Spine 版本": "4.2.20",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.7/keluolinde"
+}

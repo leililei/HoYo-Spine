@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20250117-star-x2u55q_loading_effect",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_effect"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20250117-star-x2u55q/loading_effect/loading_effect.png",
+      "thumbnail_uri": "ZZZ/Others/e20250117-star-x2u55q/loading_effect/loading_effect.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20250117-star-x2u55q/loading_effect/loading_effect.json",
+      "atlas_uri": "ZZZ/Others/e20250117-star-x2u55q/loading_effect/loading_effect.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20250117-star-x2u55q/loading_effect/loading_effect.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "ZZZ/Others/e20250117-star-x2u55q/loading_effect/loading_effect.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20250117-star-x2u55q/loading_effect",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20250117-star-x2u55q/loading_effect"
+}

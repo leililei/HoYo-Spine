@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xianyun_Cloud7",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Cloud7"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/Cloud7/Cloud7.png",
+      "thumbnail_uri": "GI/Character/Xianyun/Cloud7/Cloud7.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/Cloud7/Cloud7.json",
+      "atlas_uri": "GI/Character/Xianyun/Cloud7/Cloud7.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/Cloud7/Cloud7.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/Cloud7/Cloud7.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/Cloud7",
+    "Spine 版本": "4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/Cloud7"
+}

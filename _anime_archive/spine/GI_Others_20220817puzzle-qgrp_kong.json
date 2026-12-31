@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20220817puzzle-qgrp_kong",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kong"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20220817puzzle-qgrp/kong/kong.png",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/kong/kong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20220817puzzle-qgrp/kong/kong.json",
+      "atlas_uri": "GI/Others/20220817puzzle-qgrp/kong/kong.atlas",
+      "texture_uris": [
+        "GI/Others/20220817puzzle-qgrp/kong/kong.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/kong/kong.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20220817puzzle-qgrp/kong",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20220817puzzle-qgrp/kong"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_bbs-event-e0519yyh_kv5",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv5"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/bbs-event-e0519yyh/kv5/kv5.png",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-e0519yyh/kv5/kv5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/bbs-event-e0519yyh/kv5/kv5.json",
+      "atlas_uri": "HoYoLab/BBS/bbs-event-e0519yyh/kv5/kv5.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/bbs-event-e0519yyh/kv5/kv5.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-e0519yyh/kv5/kv5.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/bbs-event-e0519yyh/kv5",
+    "Spine 版本": "4.0.33",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/bbs-event-e0519yyh/kv5"
+}

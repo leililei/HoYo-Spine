@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_5.4_mengjyrx",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "mengjyrx"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/5.4/mengjyrx/mengjyrx.png",
+      "thumbnail_uri": "GI/Home/5.4/mengjyrx/mengjyrx.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/5.4/mengjyrx/mengjyrx.json",
+      "atlas_uri": "GI/Home/5.4/mengjyrx/mengjyrx.atlas",
+      "texture_uris": [
+        "GI/Home/5.4/mengjyrx/mengjyrx.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.38",
+      "thumbnail_uri": "GI/Home/5.4/mengjyrx/mengjyrx.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/5.4/mengjyrx",
+    "Spine 版本": "4.2.38",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/5.4/mengjyrx"
+}

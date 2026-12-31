@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_20230612ost-sea_index_paimen",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_paimen"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/20230612ost-sea/index_paimen/index_paimen.png",
+      "thumbnail_uri": "HoYoLab/BBS/20230612ost-sea/index_paimen/index_paimen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/20230612ost-sea/index_paimen/index_paimen.json",
+      "atlas_uri": "HoYoLab/BBS/20230612ost-sea/index_paimen/index_paimen.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/20230612ost-sea/index_paimen/index_paimen.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "HoYoLab/BBS/20230612ost-sea/index_paimen/index_paimen.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/20230612ost-sea/index_paimen",
+    "Spine 版本": "4.1.23",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/20230612ost-sea/index_paimen"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220429-chess-gop5_1003",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "1003"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220429-chess-gop5/1003/1003.png",
+      "thumbnail_uri": "GI/Others/e20220429-chess-gop5/1003/1003.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220429-chess-gop5/1003/1003.json",
+      "atlas_uri": "GI/Others/e20220429-chess-gop5/1003/1003.atlas",
+      "texture_uris": [
+        "GI/Others/e20220429-chess-gop5/1003/1003.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220429-chess-gop5/1003/1003.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220429-chess-gop5/1003",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220429-chess-gop5/1003"
+}

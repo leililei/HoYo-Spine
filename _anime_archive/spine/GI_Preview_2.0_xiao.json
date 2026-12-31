@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_2.0_xiao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xiao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.0/xiao/xiao.png",
+      "thumbnail_uri": "GI/Preview/2.0/xiao/xiao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.0/xiao/xiao.json",
+      "atlas_uri": "GI/Preview/2.0/xiao/xiao.atlas",
+      "texture_uris": [
+        "GI/Preview/2.0/xiao/xiao.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Preview/2.0/xiao/xiao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.0/xiao",
+    "Spine 版本": "3.8.99",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.0/xiao"
+}

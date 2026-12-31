@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Clorinde_haiou",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "haiou"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Clorinde/haiou/haiou.png",
+      "thumbnail_uri": "GI/Character/Clorinde/haiou/haiou.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Clorinde/haiou/haiou.json",
+      "atlas_uri": "GI/Character/Clorinde/haiou/haiou.atlas",
+      "texture_uris": [
+        "GI/Character/Clorinde/haiou/haiou.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1-from-4.2.22",
+      "thumbnail_uri": "GI/Character/Clorinde/haiou/haiou.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Clorinde/haiou",
+    "Spine 版本": "4.0-from-4.1-from-4.2.22",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Clorinde/haiou"
+}

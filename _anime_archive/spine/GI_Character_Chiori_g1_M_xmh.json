@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chiori_g1_M_xmh",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "g1_M_xmh"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chiori/g1_M_xmh/g1_M_xmh.png",
+      "thumbnail_uri": "GI/Character/Chiori/g1_M_xmh/g1_M_xmh.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chiori/g1_M_xmh/g1_M_xmh.json",
+      "atlas_uri": "GI/Character/Chiori/g1_M_xmh/g1_M_xmh.atlas",
+      "texture_uris": [
+        "GI/Character/Chiori/g1_M_xmh/g1_M_xmh.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "GI/Character/Chiori/g1_M_xmh/g1_M_xmh.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chiori/g1_M_xmh",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chiori/g1_M_xmh"
+}

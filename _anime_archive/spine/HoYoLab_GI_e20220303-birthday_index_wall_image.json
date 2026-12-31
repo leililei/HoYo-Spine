@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20220303-birthday_index_wall_image",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_wall_image"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20220303-birthday/index_wall_image/index_wall_image.png",
+      "thumbnail_uri": "HoYoLab/GI/e20220303-birthday/index_wall_image/index_wall_image.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20220303-birthday/index_wall_image/index_wall_image.json",
+      "atlas_uri": "HoYoLab/GI/e20220303-birthday/index_wall_image/index_wall_image.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20220303-birthday/index_wall_image/index_wall_image.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HoYoLab/GI/e20220303-birthday/index_wall_image/index_wall_image.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20220303-birthday/index_wall_image",
+    "Spine 版本": "4.0.33",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20220303-birthday/index_wall_image"
+}

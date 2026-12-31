@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_e20220906yka_card",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "card"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/e20220906yka/card/card.png",
+      "thumbnail_uri": "HoYoLab/BBS/e20220906yka/card/card.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/e20220906yka/card/card.json",
+      "atlas_uri": "HoYoLab/BBS/e20220906yka/card/card.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/e20220906yka/card/card.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.08",
+      "thumbnail_uri": "HoYoLab/BBS/e20220906yka/card/card.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/e20220906yka/card",
+    "Spine 版本": "4.1.08",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/e20220906yka/card"
+}

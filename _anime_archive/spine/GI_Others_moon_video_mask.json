@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_moon_video_mask",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "video_mask"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/moon/video_mask/video_mask.png",
+      "thumbnail_uri": "GI/Others/moon/video_mask/video_mask.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/moon/video_mask/video_mask.json",
+      "atlas_uri": "GI/Others/moon/video_mask/video_mask.atlas",
+      "texture_uris": [
+        "GI/Others/moon/video_mask/video_mask.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Others/moon/video_mask/video_mask.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/moon/video_mask",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/moon/video_mask"
+}

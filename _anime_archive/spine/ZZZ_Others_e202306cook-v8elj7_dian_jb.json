@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e202306cook-v8elj7_dian_jb",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "dian_jb"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e202306cook-v8elj7/dian_jb/dian_jb.png",
+      "thumbnail_uri": "ZZZ/Others/e202306cook-v8elj7/dian_jb/dian_jb.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e202306cook-v8elj7/dian_jb/dian_jb.json",
+      "atlas_uri": "ZZZ/Others/e202306cook-v8elj7/dian_jb/dian_jb.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e202306cook-v8elj7/dian_jb/dian_jb.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "ZZZ/Others/e202306cook-v8elj7/dian_jb/dian_jb.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e202306cook-v8elj7/dian_jb",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e202306cook-v8elj7/dian_jb"
+}

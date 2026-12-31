@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220916music_6xinyan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "6xinyan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220916music/6xinyan/6xinyan.png",
+      "thumbnail_uri": "GI/Others/e20220916music/6xinyan/6xinyan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220916music/6xinyan/6xinyan.json",
+      "atlas_uri": "GI/Others/e20220916music/6xinyan/6xinyan.atlas",
+      "texture_uris": [
+        "GI/Others/e20220916music/6xinyan/6xinyan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220916music/6xinyan/6xinyan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220916music/6xinyan",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220916music/6xinyan"
+}

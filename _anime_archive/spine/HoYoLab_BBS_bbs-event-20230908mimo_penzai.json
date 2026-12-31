@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_bbs-event-20230908mimo_penzai",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "penzai"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/bbs-event-20230908mimo/penzai/penzai.png",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-20230908mimo/penzai/penzai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/bbs-event-20230908mimo/penzai/penzai.json",
+      "atlas_uri": "HoYoLab/BBS/bbs-event-20230908mimo/penzai/penzai.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/bbs-event-20230908mimo/penzai/penzai.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-20230908mimo/penzai/penzai.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/bbs-event-20230908mimo/penzai",
+    "Spine 版本": "4.1.17",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/bbs-event-20230908mimo/penzai"
+}

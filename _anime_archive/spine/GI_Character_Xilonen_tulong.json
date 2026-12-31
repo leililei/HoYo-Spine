@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xilonen_tulong",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "tulong"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xilonen/tulong/tulong.png",
+      "thumbnail_uri": "GI/Character/Xilonen/tulong/tulong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xilonen/tulong/tulong.json",
+      "atlas_uri": "GI/Character/Xilonen/tulong/tulong.atlas",
+      "texture_uris": [
+        "GI/Character/Xilonen/tulong/tulong.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Character/Xilonen/tulong/tulong.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xilonen/tulong",
+    "Spine 版本": "4.2.36",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xilonen/tulong"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_hoyofair202209_cat",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "cat"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/hoyofair202209/cat/cat.png",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202209/cat/cat.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/hoyofair202209/cat/cat.json",
+      "atlas_uri": "HoYoLab/GI/hoyofair202209/cat/cat.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/hoyofair202209/cat/cat.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202209/cat/cat.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/hoyofair202209/cat",
+    "Spine 版本": "4.0.33",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/hoyofair202209/cat"
+}

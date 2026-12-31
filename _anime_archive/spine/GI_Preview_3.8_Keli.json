@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.8_Keli",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Keli"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.8/Keli/Keli.png",
+      "thumbnail_uri": "GI/Preview/3.8/Keli/Keli.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.8/Keli/Keli.json",
+      "atlas_uri": "GI/Preview/3.8/Keli/Keli.atlas",
+      "texture_uris": [
+        "GI/Preview/3.8/Keli/Keli.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "GI/Preview/3.8/Keli/Keli.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.8/Keli",
+    "Spine 版本": "4.1.23",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.8/Keli"
+}

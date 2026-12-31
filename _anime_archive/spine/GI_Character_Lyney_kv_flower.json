@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Lyney_kv_flower",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_flower"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Lyney/kv_flower/kv_flower.png",
+      "thumbnail_uri": "GI/Character/Lyney/kv_flower/kv_flower.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Lyney/kv_flower/kv_flower.json",
+      "atlas_uri": "GI/Character/Lyney/kv_flower/kv_flower.atlas",
+      "texture_uris": [
+        "GI/Character/Lyney/kv_flower/kv_flower.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Character/Lyney/kv_flower/kv_flower.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Lyney/kv_flower",
+    "Spine 版本": "4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Lyney/kv_flower"
+}

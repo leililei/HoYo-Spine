@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20230928anniversary-data_p8_vita",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p8_vita"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20230928anniversary-data/p8_vita/p8_vita.png",
+      "thumbnail_uri": "HI3/e20230928anniversary-data/p8_vita/p8_vita.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20230928anniversary-data/p8_vita/p8_vita.json",
+      "atlas_uri": "HI3/e20230928anniversary-data/p8_vita/p8_vita.atlas",
+      "texture_uris": [
+        "HI3/e20230928anniversary-data/p8_vita/p8_vita.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "HI3/e20230928anniversary-data/p8_vita/p8_vita.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20230928anniversary-data/p8_vita",
+    "Spine 版本": "4.1.23",
+    "类型": "e20230928anniversary-data"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20230928anniversary-data/p8_vita"
+}

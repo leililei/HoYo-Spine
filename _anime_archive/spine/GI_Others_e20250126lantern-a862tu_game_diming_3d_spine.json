@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250126lantern-a862tu_game_diming_3d_spine",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_diming_3d_spine"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250126lantern-a862tu/game_diming_3d_spine/game_diming_3d_spine.png",
+      "thumbnail_uri": "GI/Others/e20250126lantern-a862tu/game_diming_3d_spine/game_diming_3d_spine.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250126lantern-a862tu/game_diming_3d_spine/game_diming_3d_spine.json",
+      "atlas_uri": "GI/Others/e20250126lantern-a862tu/game_diming_3d_spine/game_diming_3d_spine.atlas",
+      "texture_uris": [
+        "GI/Others/e20250126lantern-a862tu/game_diming_3d_spine/game_diming_3d_spine.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Others/e20250126lantern-a862tu/game_diming_3d_spine/game_diming_3d_spine.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250126lantern-a862tu/game_diming_3d_spine",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250126lantern-a862tu/game_diming_3d_spine"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20260114invite-kst075_kv_shaonv",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_shaonv"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20260114invite-kst075/kv_shaonv/kv_shaonv.png",
+      "thumbnail_uri": "GI/Others/e20260114invite-kst075/kv_shaonv/kv_shaonv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20260114invite-kst075/kv_shaonv/kv_shaonv.json",
+      "atlas_uri": "GI/Others/e20260114invite-kst075/kv_shaonv/kv_shaonv.atlas",
+      "texture_uris": [
+        "GI/Others/e20260114invite-kst075/kv_shaonv/kv_shaonv.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20260114invite-kst075/kv_shaonv/kv_shaonv.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20260114invite-kst075/kv_shaonv",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20260114invite-kst075/kv_shaonv"
+}

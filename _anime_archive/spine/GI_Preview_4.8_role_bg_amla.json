@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.8_role_bg_amla",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "role_bg_amla"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.8/role_bg_amla/role_bg_amla.png",
+      "thumbnail_uri": "GI/Preview/4.8/role_bg_amla/role_bg_amla.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.8/role_bg_amla/role_bg_amla.json",
+      "atlas_uri": "GI/Preview/4.8/role_bg_amla/role_bg_amla.atlas",
+      "texture_uris": [
+        "GI/Preview/4.8/role_bg_amla/role_bg_amla.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.32",
+      "thumbnail_uri": "GI/Preview/4.8/role_bg_amla/role_bg_amla.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.8/role_bg_amla",
+    "Spine 版本": "4.2.32",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.8/role_bg_amla"
+}

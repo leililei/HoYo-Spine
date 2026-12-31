@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Baizhu_L_baizhu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "L_baizhu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Baizhu/L_baizhu/L_baizhu.png",
+      "thumbnail_uri": "GI/Character/Baizhu/L_baizhu/L_baizhu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Baizhu/L_baizhu/L_baizhu.json",
+      "atlas_uri": "GI/Character/Baizhu/L_baizhu/L_baizhu.atlas",
+      "texture_uris": [
+        "GI/Character/Baizhu/L_baizhu/L_baizhu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.19",
+      "thumbnail_uri": "GI/Character/Baizhu/L_baizhu/L_baizhu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Baizhu/L_baizhu",
+    "Spine 版本": "4.0-from-4.1.19",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Baizhu/L_baizhu"
+}

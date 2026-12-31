@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Lyney_kv_cat",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_cat"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Lyney/kv_cat/kv_cat.png",
+      "thumbnail_uri": "GI/Character/Lyney/kv_cat/kv_cat.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Lyney/kv_cat/kv_cat.json",
+      "atlas_uri": "GI/Character/Lyney/kv_cat/kv_cat.atlas",
+      "texture_uris": [
+        "GI/Character/Lyney/kv_cat/kv_cat.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Character/Lyney/kv_cat/kv_cat.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Lyney/kv_cat",
+    "Spine 版本": "4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Lyney/kv_cat"
+}

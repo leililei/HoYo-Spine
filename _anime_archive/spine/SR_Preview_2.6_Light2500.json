@@ -1,0 +1,33 @@
+{
+  "id": "SR_Preview_2.6_Light2500",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Light2500"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/2.6/Light2500/Light2500.png",
+      "thumbnail_uri": "SR/Preview/2.6/Light2500/Light2500.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/2.6/Light2500/Light2500.json",
+      "atlas_uri": "SR/Preview/2.6/Light2500/Light2500.atlas",
+      "texture_uris": [
+        "SR/Preview/2.6/Light2500/Light2500.png",
+        "SR/Preview/2.6/Light2500/Light2500_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Preview/2.6/Light2500/Light2500.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/2.6/Light2500",
+    "Spine 版本": "4.2.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/2.6/Light2500"
+}

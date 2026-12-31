@@ -1,0 +1,37 @@
+{
+  "id": "HI3_e20230626preheating-cc1dq5_cg",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "cg"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20230626preheating-cc1dq5/cg/cg.png",
+      "thumbnail_uri": "HI3/e20230626preheating-cc1dq5/cg/cg.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20230626preheating-cc1dq5/cg/cg.json",
+      "atlas_uri": "HI3/e20230626preheating-cc1dq5/cg/cg.atlas",
+      "texture_uris": [
+        "HI3/e20230626preheating-cc1dq5/cg/cg.png",
+        "HI3/e20230626preheating-cc1dq5/cg/cg_2.png",
+        "HI3/e20230626preheating-cc1dq5/cg/cg_3.png",
+        "HI3/e20230626preheating-cc1dq5/cg/cg_4.png",
+        "HI3/e20230626preheating-cc1dq5/cg/cg_5.png",
+        "HI3/e20230626preheating-cc1dq5/cg/cg_6.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "HI3/e20230626preheating-cc1dq5/cg/cg.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20230626preheating-cc1dq5/cg",
+    "Spine 版本": "4.1.23",
+    "类型": "e20230626preheating-cc1dq5"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20230626preheating-cc1dq5/cg"
+}

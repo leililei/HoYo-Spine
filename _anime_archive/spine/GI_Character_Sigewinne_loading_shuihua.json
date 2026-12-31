@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Sigewinne_loading_shuihua",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_shuihua"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Sigewinne/loading_shuihua/loading_shuihua.png",
+      "thumbnail_uri": "GI/Character/Sigewinne/loading_shuihua/loading_shuihua.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Sigewinne/loading_shuihua/loading_shuihua.json",
+      "atlas_uri": "GI/Character/Sigewinne/loading_shuihua/loading_shuihua.atlas",
+      "texture_uris": [
+        "GI/Character/Sigewinne/loading_shuihua/loading_shuihua.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "GI/Character/Sigewinne/loading_shuihua/loading_shuihua.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Sigewinne/loading_shuihua",
+    "Spine 版本": "4.2.20",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Sigewinne/loading_shuihua"
+}

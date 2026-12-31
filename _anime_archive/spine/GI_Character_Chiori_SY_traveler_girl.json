@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chiori_SY_traveler_girl",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "SY_traveler_girl"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chiori/SY_traveler_girl/SY_traveler_girl.png",
+      "thumbnail_uri": "GI/Character/Chiori/SY_traveler_girl/SY_traveler_girl.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chiori/SY_traveler_girl/SY_traveler_girl.json",
+      "atlas_uri": "GI/Character/Chiori/SY_traveler_girl/SY_traveler_girl.atlas",
+      "texture_uris": [
+        "GI/Character/Chiori/SY_traveler_girl/SY_traveler_girl.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Character/Chiori/SY_traveler_girl/SY_traveler_girl.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chiori/SY_traveler_girl",
+    "Spine 版本": "4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chiori/SY_traveler_girl"
+}

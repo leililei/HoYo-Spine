@@ -1,0 +1,34 @@
+{
+  "id": "GI_Others_e20250618return-lw5jy8_kong_ying",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kong_ying"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250618return-lw5jy8/kong_ying/kong_ying.png",
+      "thumbnail_uri": "GI/Others/e20250618return-lw5jy8/kong_ying/kong_ying.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250618return-lw5jy8/kong_ying/kong_ying.json",
+      "atlas_uri": "GI/Others/e20250618return-lw5jy8/kong_ying/kong_ying.atlas",
+      "texture_uris": [
+        "GI/Others/e20250618return-lw5jy8/kong_ying/kong_ying.png",
+        "GI/Others/e20250618return-lw5jy8/kong_ying/kong_ying_2.png",
+        "GI/Others/e20250618return-lw5jy8/kong_ying/kong_ying_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20250618return-lw5jy8/kong_ying/kong_ying.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250618return-lw5jy8/kong_ying",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250618return-lw5jy8/kong_ying"
+}

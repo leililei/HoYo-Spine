@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Kazuha_index_night_chuan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_night_chuan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Kazuha/index_night_chuan/index_night_chuan.png",
+      "thumbnail_uri": "GI/Character/Kazuha/index_night_chuan/index_night_chuan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Kazuha/index_night_chuan/index_night_chuan.json",
+      "atlas_uri": "GI/Character/Kazuha/index_night_chuan/index_night_chuan.atlas",
+      "texture_uris": [
+        "GI/Character/Kazuha/index_night_chuan/index_night_chuan.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Character/Kazuha/index_night_chuan/index_night_chuan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Kazuha/index_night_chuan",
+    "Spine 版本": "3.8.99",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Kazuha/index_night_chuan"
+}

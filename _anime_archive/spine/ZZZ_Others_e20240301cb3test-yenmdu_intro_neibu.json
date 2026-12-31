@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20240301cb3test-yenmdu_intro_neibu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "intro_neibu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/intro_neibu/intro_neibu.png",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/intro_neibu/intro_neibu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/intro_neibu/intro_neibu.json",
+      "atlas_uri": "ZZZ/Others/e20240301cb3test-yenmdu/intro_neibu/intro_neibu.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20240301cb3test-yenmdu/intro_neibu/intro_neibu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/intro_neibu/intro_neibu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20240301cb3test-yenmdu/intro_neibu",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20240301cb3test-yenmdu/intro_neibu"
+}

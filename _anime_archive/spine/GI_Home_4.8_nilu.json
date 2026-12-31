@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_4.8_nilu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "nilu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/4.8/nilu/nilu.png",
+      "thumbnail_uri": "GI/Home/4.8/nilu/nilu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/4.8/nilu/nilu.json",
+      "atlas_uri": "GI/Home/4.8/nilu/nilu.atlas",
+      "texture_uris": [
+        "GI/Home/4.8/nilu/nilu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Home/4.8/nilu/nilu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/4.8/nilu",
+    "Spine 版本": "4.2.33",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/4.8/nilu"
+}

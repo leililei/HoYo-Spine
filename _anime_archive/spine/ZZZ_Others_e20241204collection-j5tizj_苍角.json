@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20241204collection-j5tizj_苍角",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "苍角"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E8%8B%8D%E8%A7%92/%E8%8B%8D%E8%A7%92.png",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E8%8B%8D%E8%A7%92/%E8%8B%8D%E8%A7%92.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E8%8B%8D%E8%A7%92/%E8%8B%8D%E8%A7%92.json",
+      "atlas_uri": "ZZZ/Others/e20241204collection-j5tizj/%E8%8B%8D%E8%A7%92/%E8%8B%8D%E8%A7%92.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20241204collection-j5tizj/%E8%8B%8D%E8%A7%92/%E8%8B%8D%E8%A7%92.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.37",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E8%8B%8D%E8%A7%92/%E8%8B%8D%E8%A7%92.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20241204collection-j5tizj/苍角",
+    "Spine 版本": "4.2.37",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20241204collection-j5tizj/%E8%8B%8D%E8%A7%92"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Lyney_maozi_caidai",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "maozi_caidai"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Lyney/maozi_caidai/maozi_caidai.png",
+      "thumbnail_uri": "GI/Character/Lyney/maozi_caidai/maozi_caidai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Lyney/maozi_caidai/maozi_caidai.json",
+      "atlas_uri": "GI/Character/Lyney/maozi_caidai/maozi_caidai.atlas",
+      "texture_uris": [
+        "GI/Character/Lyney/maozi_caidai/maozi_caidai.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Lyney/maozi_caidai/maozi_caidai.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Lyney/maozi_caidai",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Lyney/maozi_caidai"
+}

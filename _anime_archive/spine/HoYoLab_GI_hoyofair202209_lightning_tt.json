@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_hoyofair202209_lightning_tt",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "lightning_tt"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/hoyofair202209/lightning_tt/lightning_tt.png",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202209/lightning_tt/lightning_tt.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/hoyofair202209/lightning_tt/lightning_tt.json",
+      "atlas_uri": "HoYoLab/GI/hoyofair202209/lightning_tt/lightning_tt.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/hoyofair202209/lightning_tt/lightning_tt.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202209/lightning_tt/lightning_tt.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/hoyofair202209/lightning_tt",
+    "Spine 版本": "4.0.33",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/hoyofair202209/lightning_tt"
+}

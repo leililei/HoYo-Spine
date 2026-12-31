@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240531shoot-8j34gx_combo_ms_circlep_d",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "combo_ms_circlep_d"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240531shoot-8j34gx/combo_ms_circlep_d/combo_ms_circlep_d.png",
+      "thumbnail_uri": "SR/Others/e20240531shoot-8j34gx/combo_ms_circlep_d/combo_ms_circlep_d.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240531shoot-8j34gx/combo_ms_circlep_d/combo_ms_circlep_d.json",
+      "atlas_uri": "SR/Others/e20240531shoot-8j34gx/combo_ms_circlep_d/combo_ms_circlep_d.atlas",
+      "texture_uris": [
+        "SR/Others/e20240531shoot-8j34gx/combo_ms_circlep_d/combo_ms_circlep_d.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "SR/Others/e20240531shoot-8j34gx/combo_ms_circlep_d/combo_ms_circlep_d.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240531shoot-8j34gx/combo_ms_circlep_d",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240531shoot-8j34gx/combo_ms_circlep_d"
+}

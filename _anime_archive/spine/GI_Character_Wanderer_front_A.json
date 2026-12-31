@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Wanderer_front_A",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "front_A"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Wanderer/front_A/front_A.png",
+      "thumbnail_uri": "GI/Character/Wanderer/front_A/front_A.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Wanderer/front_A/front_A.json",
+      "atlas_uri": "GI/Character/Wanderer/front_A/front_A.atlas",
+      "texture_uris": [
+        "GI/Character/Wanderer/front_A/front_A.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Character/Wanderer/front_A/front_A.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Wanderer/front_A",
+    "Spine 版本": "4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Wanderer/front_A"
+}

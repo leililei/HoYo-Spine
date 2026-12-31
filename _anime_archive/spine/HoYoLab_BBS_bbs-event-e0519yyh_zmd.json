@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_bbs-event-e0519yyh_zmd",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "zmd"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/bbs-event-e0519yyh/zmd/zmd.png",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-e0519yyh/zmd/zmd.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/bbs-event-e0519yyh/zmd/zmd.json",
+      "atlas_uri": "HoYoLab/BBS/bbs-event-e0519yyh/zmd/zmd.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/bbs-event-e0519yyh/zmd/zmd.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-e0519yyh/zmd/zmd.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/bbs-event-e0519yyh/zmd",
+    "Spine 版本": "4.0.33",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/bbs-event-e0519yyh/zmd"
+}

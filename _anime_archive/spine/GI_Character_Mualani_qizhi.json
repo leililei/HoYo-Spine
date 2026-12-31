@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Mualani_qizhi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "qizhi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Mualani/qizhi/qizhi.png",
+      "thumbnail_uri": "GI/Character/Mualani/qizhi/qizhi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Mualani/qizhi/qizhi.json",
+      "atlas_uri": "GI/Character/Mualani/qizhi/qizhi.atlas",
+      "texture_uris": [
+        "GI/Character/Mualani/qizhi/qizhi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.35",
+      "thumbnail_uri": "GI/Character/Mualani/qizhi/qizhi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Mualani/qizhi",
+    "Spine 版本": "4.2.35",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Mualani/qizhi"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20230105openingh5-qlg2th_PAMU",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "PAMU"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20230105openingh5-qlg2th/PAMU/PAMU.png",
+      "thumbnail_uri": "SR/Others/e20230105openingh5-qlg2th/PAMU/PAMU.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20230105openingh5-qlg2th/PAMU/PAMU.json",
+      "atlas_uri": "SR/Others/e20230105openingh5-qlg2th/PAMU/PAMU.atlas",
+      "texture_uris": [
+        "SR/Others/e20230105openingh5-qlg2th/PAMU/PAMU.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "SR/Others/e20230105openingh5-qlg2th/PAMU/PAMU.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20230105openingh5-qlg2th/PAMU",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20230105openingh5-qlg2th/PAMU"
+}

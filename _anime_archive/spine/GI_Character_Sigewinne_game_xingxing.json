@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Sigewinne_game_xingxing",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_xingxing"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Sigewinne/game_xingxing/game_xingxing.png",
+      "thumbnail_uri": "GI/Character/Sigewinne/game_xingxing/game_xingxing.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Sigewinne/game_xingxing/game_xingxing.json",
+      "atlas_uri": "GI/Character/Sigewinne/game_xingxing/game_xingxing.atlas",
+      "texture_uris": [
+        "GI/Character/Sigewinne/game_xingxing/game_xingxing.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "GI/Character/Sigewinne/game_xingxing/game_xingxing.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Sigewinne/game_xingxing",
+    "Spine 版本": "4.2.20",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Sigewinne/game_xingxing"
+}

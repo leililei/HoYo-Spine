@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240727luofu-b91x7m_37",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "37"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240727luofu-b91x7m/37/37.png",
+      "thumbnail_uri": "SR/Others/e20240727luofu-b91x7m/37/37.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240727luofu-b91x7m/37/37.json",
+      "atlas_uri": "SR/Others/e20240727luofu-b91x7m/37/37.atlas",
+      "texture_uris": [
+        "SR/Others/e20240727luofu-b91x7m/37/37.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.29",
+      "thumbnail_uri": "SR/Others/e20240727luofu-b91x7m/37/37.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240727luofu-b91x7m/37",
+    "Spine 版本": "4.2.29",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240727luofu-b91x7m/37"
+}

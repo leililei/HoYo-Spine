@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220517-jump-eola_intro_slime_cao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "intro_slime_cao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220517-jump-eola/intro_slime_cao/intro_slime_cao.png",
+      "thumbnail_uri": "GI/Others/e20220517-jump-eola/intro_slime_cao/intro_slime_cao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220517-jump-eola/intro_slime_cao/intro_slime_cao.json",
+      "atlas_uri": "GI/Others/e20220517-jump-eola/intro_slime_cao/intro_slime_cao.atlas",
+      "texture_uris": [
+        "GI/Others/e20220517-jump-eola/intro_slime_cao/intro_slime_cao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220517-jump-eola/intro_slime_cao/intro_slime_cao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220517-jump-eola/intro_slime_cao",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220517-jump-eola/intro_slime_cao"
+}

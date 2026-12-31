@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20220808fanwork_yyun",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yyun"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20220808fanwork/yyun/yyun.png",
+      "thumbnail_uri": "HI3/e20220808fanwork/yyun/yyun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20220808fanwork/yyun/yyun.json",
+      "atlas_uri": "HI3/e20220808fanwork/yyun/yyun.atlas",
+      "texture_uris": [
+        "HI3/e20220808fanwork/yyun/yyun.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HI3/e20220808fanwork/yyun/yyun.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20220808fanwork/yyun",
+    "Spine 版本": "4.0.33",
+    "类型": "e20220808fanwork"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20220808fanwork/yyun"
+}

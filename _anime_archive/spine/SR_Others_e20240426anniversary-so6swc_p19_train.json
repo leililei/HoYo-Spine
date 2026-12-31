@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240426anniversary-so6swc_p19_train",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p19_train"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240426anniversary-so6swc/p19_train/p19_train.png",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/p19_train/p19_train.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240426anniversary-so6swc/p19_train/p19_train.json",
+      "atlas_uri": "SR/Others/e20240426anniversary-so6swc/p19_train/p19_train.atlas",
+      "texture_uris": [
+        "SR/Others/e20240426anniversary-so6swc/p19_train/p19_train.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/p19_train/p19_train.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240426anniversary-so6swc/p19_train",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240426anniversary-so6swc/p19_train"
+}

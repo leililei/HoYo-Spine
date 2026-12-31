@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Arlecchino_kv_out_fire_left",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_out_fire_left"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Arlecchino/kv_out_fire_left/kv_out_fire_left.png",
+      "thumbnail_uri": "GI/Character/Arlecchino/kv_out_fire_left/kv_out_fire_left.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Arlecchino/kv_out_fire_left/kv_out_fire_left.json",
+      "atlas_uri": "GI/Character/Arlecchino/kv_out_fire_left/kv_out_fire_left.atlas",
+      "texture_uris": [
+        "GI/Character/Arlecchino/kv_out_fire_left/kv_out_fire_left.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Arlecchino/kv_out_fire_left/kv_out_fire_left.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Arlecchino/kv_out_fire_left",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Arlecchino/kv_out_fire_left"
+}

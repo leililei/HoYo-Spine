@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Lyney_wutai_cl_top",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "wutai_cl_top"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Lyney/wutai_cl_top/wutai_cl_top.png",
+      "thumbnail_uri": "GI/Character/Lyney/wutai_cl_top/wutai_cl_top.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Lyney/wutai_cl_top/wutai_cl_top.json",
+      "atlas_uri": "GI/Character/Lyney/wutai_cl_top/wutai_cl_top.atlas",
+      "texture_uris": [
+        "GI/Character/Lyney/wutai_cl_top/wutai_cl_top.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Lyney/wutai_cl_top/wutai_cl_top.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Lyney/wutai_cl_top",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Lyney/wutai_cl_top"
+}

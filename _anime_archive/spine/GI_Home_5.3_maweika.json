@@ -1,0 +1,34 @@
+{
+  "id": "GI_Home_5.3_maweika",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "maweika"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/5.3/maweika/maweika.png",
+      "thumbnail_uri": "GI/Home/5.3/maweika/maweika.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/5.3/maweika/maweika.json",
+      "atlas_uri": "GI/Home/5.3/maweika/maweika.atlas",
+      "texture_uris": [
+        "GI/Home/5.3/maweika/maweika.png",
+        "GI/Home/5.3/maweika/maweika_2.png",
+        "GI/Home/5.3/maweika/maweika_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Home/5.3/maweika/maweika.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/5.3/maweika",
+    "Spine 版本": "4.2.33",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/5.3/maweika"
+}

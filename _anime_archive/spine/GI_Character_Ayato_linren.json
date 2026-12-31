@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Ayato_linren",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "linren"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Ayato/linren/linren.png",
+      "thumbnail_uri": "GI/Character/Ayato/linren/linren.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Ayato/linren/linren.json",
+      "atlas_uri": "GI/Character/Ayato/linren/linren.atlas",
+      "texture_uris": [
+        "GI/Character/Ayato/linren/linren.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Ayato/linren/linren.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Ayato/linren",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Ayato/linren"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_2.8_index_wanye",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_wanye"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.8/index_wanye/index_wanye.png",
+      "thumbnail_uri": "GI/Preview/2.8/index_wanye/index_wanye.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.8/index_wanye/index_wanye.json",
+      "atlas_uri": "GI/Preview/2.8/index_wanye/index_wanye.atlas",
+      "texture_uris": [
+        "GI/Preview/2.8/index_wanye/index_wanye.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/2.8/index_wanye/index_wanye.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.8/index_wanye",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.8/index_wanye"
+}

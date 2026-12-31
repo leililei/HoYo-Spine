@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_5.3_xitelali",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xitelali"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/5.3/xitelali/xitelali.png",
+      "thumbnail_uri": "GI/Home/5.3/xitelali/xitelali.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/5.3/xitelali/xitelali.json",
+      "atlas_uri": "GI/Home/5.3/xitelali/xitelali.atlas",
+      "texture_uris": [
+        "GI/Home/5.3/xitelali/xitelali.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.38",
+      "thumbnail_uri": "GI/Home/5.3/xitelali/xitelali.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/5.3/xitelali",
+    "Spine 版本": "4.2.38",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/5.3/xitelali"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Wriothesley_lionkv",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "lionkv"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Wriothesley/lionkv/lionkv.png",
+      "thumbnail_uri": "GI/Character/Wriothesley/lionkv/lionkv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Wriothesley/lionkv/lionkv.json",
+      "atlas_uri": "GI/Character/Wriothesley/lionkv/lionkv.atlas",
+      "texture_uris": [
+        "GI/Character/Wriothesley/lionkv/lionkv.png",
+        "GI/Character/Wriothesley/lionkv/lionkv_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Wriothesley/lionkv/lionkv.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Wriothesley/lionkv",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Wriothesley/lionkv"
+}

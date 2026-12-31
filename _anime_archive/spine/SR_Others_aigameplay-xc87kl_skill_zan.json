@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_aigameplay-xc87kl_skill_zan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "skill_zan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/aigameplay-xc87kl/skill_zan/skill_zan.png",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/skill_zan/skill_zan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/aigameplay-xc87kl/skill_zan/skill_zan.json",
+      "atlas_uri": "SR/Others/aigameplay-xc87kl/skill_zan/skill_zan.atlas",
+      "texture_uris": [
+        "SR/Others/aigameplay-xc87kl/skill_zan/skill_zan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/skill_zan/skill_zan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/aigameplay-xc87kl/skill_zan",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/aigameplay-xc87kl/skill_zan"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Tighnari_loadingn",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loadingn"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Tighnari/loadingn/loadingn.png",
+      "thumbnail_uri": "GI/Character/Tighnari/loadingn/loadingn.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Tighnari/loadingn/loadingn.json",
+      "atlas_uri": "GI/Character/Tighnari/loadingn/loadingn.atlas",
+      "texture_uris": [
+        "GI/Character/Tighnari/loadingn/loadingn.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Tighnari/loadingn/loadingn.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Tighnari/loadingn",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Tighnari/loadingn"
+}

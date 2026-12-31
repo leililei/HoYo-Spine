@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_4.8_amlai",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "amlai"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/4.8/amlai/amlai.png",
+      "thumbnail_uri": "GI/Home/4.8/amlai/amlai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/4.8/amlai/amlai.json",
+      "atlas_uri": "GI/Home/4.8/amlai/amlai.atlas",
+      "texture_uris": [
+        "GI/Home/4.8/amlai/amlai.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Home/4.8/amlai/amlai.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/4.8/amlai",
+    "Spine 版本": "4.2.33",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/4.8/amlai"
+}

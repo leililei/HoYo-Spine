@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20251022ugc-9x16wi_quanshou",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "quanshou"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20251022ugc-9x16wi/quanshou/quanshou.png",
+      "thumbnail_uri": "GI/Others/e20251022ugc-9x16wi/quanshou/quanshou.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20251022ugc-9x16wi/quanshou/quanshou.json",
+      "atlas_uri": "GI/Others/e20251022ugc-9x16wi/quanshou/quanshou.atlas",
+      "texture_uris": [
+        "GI/Others/e20251022ugc-9x16wi/quanshou/quanshou.png"
+      ],
+      "format": "json",
+      "spine_version": "4.3.39-beta",
+      "thumbnail_uri": "GI/Others/e20251022ugc-9x16wi/quanshou/quanshou.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20251022ugc-9x16wi/quanshou",
+    "Spine 版本": "4.3.39-beta",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20251022ugc-9x16wi/quanshou"
+}

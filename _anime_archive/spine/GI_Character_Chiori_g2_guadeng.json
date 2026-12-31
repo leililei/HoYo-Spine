@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chiori_g2_guadeng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "g2_guadeng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chiori/g2_guadeng/g2_guadeng.png",
+      "thumbnail_uri": "GI/Character/Chiori/g2_guadeng/g2_guadeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chiori/g2_guadeng/g2_guadeng.json",
+      "atlas_uri": "GI/Character/Chiori/g2_guadeng/g2_guadeng.atlas",
+      "texture_uris": [
+        "GI/Character/Chiori/g2_guadeng/g2_guadeng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "GI/Character/Chiori/g2_guadeng/g2_guadeng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chiori/g2_guadeng",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chiori/g2_guadeng"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_hoyofair202212-m5d1mk_PM_SIDE",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "PM_SIDE"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/hoyofair202212-m5d1mk/PM_SIDE/PM_SIDE.png",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202212-m5d1mk/PM_SIDE/PM_SIDE.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/hoyofair202212-m5d1mk/PM_SIDE/PM_SIDE.json",
+      "atlas_uri": "HoYoLab/GI/hoyofair202212-m5d1mk/PM_SIDE/PM_SIDE.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/hoyofair202212-m5d1mk/PM_SIDE/PM_SIDE.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202212-m5d1mk/PM_SIDE/PM_SIDE.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/hoyofair202212-m5d1mk/PM_SIDE",
+    "Spine 版本": "4.1.17",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/hoyofair202212-m5d1mk/PM_SIDE"
+}

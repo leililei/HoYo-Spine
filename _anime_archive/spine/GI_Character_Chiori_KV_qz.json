@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chiori_KV_qz",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "KV_qz"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chiori/KV_qz/KV_qz.png",
+      "thumbnail_uri": "GI/Character/Chiori/KV_qz/KV_qz.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chiori/KV_qz/KV_qz.json",
+      "atlas_uri": "GI/Character/Chiori/KV_qz/KV_qz.atlas",
+      "texture_uris": [
+        "GI/Character/Chiori/KV_qz/KV_qz.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1-from-4.2.15-beta",
+      "thumbnail_uri": "GI/Character/Chiori/KV_qz/KV_qz.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chiori/KV_qz",
+    "Spine 版本": "4.1-from-4.2.15-beta",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chiori/KV_qz"
+}

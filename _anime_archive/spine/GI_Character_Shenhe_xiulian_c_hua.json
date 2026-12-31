@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Shenhe_xiulian_c_hua",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xiulian_c_hua"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Shenhe/xiulian_c_hua/xiulian_c_hua.png",
+      "thumbnail_uri": "GI/Character/Shenhe/xiulian_c_hua/xiulian_c_hua.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Shenhe/xiulian_c_hua/xiulian_c_hua.json",
+      "atlas_uri": "GI/Character/Shenhe/xiulian_c_hua/xiulian_c_hua.atlas",
+      "texture_uris": [
+        "GI/Character/Shenhe/xiulian_c_hua/xiulian_c_hua.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Shenhe/xiulian_c_hua/xiulian_c_hua.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Shenhe/xiulian_c_hua",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Shenhe/xiulian_c_hua"
+}

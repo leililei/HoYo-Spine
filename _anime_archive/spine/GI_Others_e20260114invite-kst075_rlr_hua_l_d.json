@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20260114invite-kst075_rlr_hua_l_d",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "rlr_hua_l_d"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20260114invite-kst075/rlr_hua_l_d/rlr_hua_l_d.png",
+      "thumbnail_uri": "GI/Others/e20260114invite-kst075/rlr_hua_l_d/rlr_hua_l_d.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20260114invite-kst075/rlr_hua_l_d/rlr_hua_l_d.json",
+      "atlas_uri": "GI/Others/e20260114invite-kst075/rlr_hua_l_d/rlr_hua_l_d.atlas",
+      "texture_uris": [
+        "GI/Others/e20260114invite-kst075/rlr_hua_l_d/rlr_hua_l_d.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20260114invite-kst075/rlr_hua_l_d/rlr_hua_l_d.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20260114invite-kst075/rlr_hua_l_d",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20260114invite-kst075/rlr_hua_l_d"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Sigewinne_game_huabang",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_huabang"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Sigewinne/game_huabang/game_huabang.png",
+      "thumbnail_uri": "GI/Character/Sigewinne/game_huabang/game_huabang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Sigewinne/game_huabang/game_huabang.json",
+      "atlas_uri": "GI/Character/Sigewinne/game_huabang/game_huabang.atlas",
+      "texture_uris": [
+        "GI/Character/Sigewinne/game_huabang/game_huabang.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "GI/Character/Sigewinne/game_huabang/game_huabang.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Sigewinne/game_huabang",
+    "Spine 版本": "4.2.20",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Sigewinne/game_huabang"
+}

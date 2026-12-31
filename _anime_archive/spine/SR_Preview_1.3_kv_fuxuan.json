@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_1.3_kv_fuxuan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_fuxuan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/1.3/kv_fuxuan/kv_fuxuan.png",
+      "thumbnail_uri": "SR/Preview/1.3/kv_fuxuan/kv_fuxuan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/1.3/kv_fuxuan/kv_fuxuan.json",
+      "atlas_uri": "SR/Preview/1.3/kv_fuxuan/kv_fuxuan.atlas",
+      "texture_uris": [
+        "SR/Preview/1.3/kv_fuxuan/kv_fuxuan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "SR/Preview/1.3/kv_fuxuan/kv_fuxuan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/1.3/kv_fuxuan",
+    "Spine 版本": "4.1.23",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/1.3/kv_fuxuan"
+}

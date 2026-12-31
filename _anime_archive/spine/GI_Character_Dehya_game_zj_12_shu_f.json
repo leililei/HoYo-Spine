@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Dehya_game_zj_12_shu_f",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_zj_12_shu_f"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Dehya/game_zj_12_shu_f/game_zj_12_shu_f.png",
+      "thumbnail_uri": "GI/Character/Dehya/game_zj_12_shu_f/game_zj_12_shu_f.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Dehya/game_zj_12_shu_f/game_zj_12_shu_f.json",
+      "atlas_uri": "GI/Character/Dehya/game_zj_12_shu_f/game_zj_12_shu_f.atlas",
+      "texture_uris": [
+        "GI/Character/Dehya/game_zj_12_shu_f/game_zj_12_shu_f.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.19",
+      "thumbnail_uri": "GI/Character/Dehya/game_zj_12_shu_f/game_zj_12_shu_f.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Dehya/game_zj_12_shu_f",
+    "Spine 版本": "4.1.19",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Dehya/game_zj_12_shu_f"
+}

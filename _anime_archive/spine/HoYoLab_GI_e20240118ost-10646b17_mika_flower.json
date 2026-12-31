@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_mika_flower",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "mika_flower"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/mika_flower/mika_flower.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/mika_flower/mika_flower.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/mika_flower/mika_flower.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/mika_flower/mika_flower.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/mika_flower/mika_flower.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/mika_flower/mika_flower.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/mika_flower",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/mika_flower"
+}

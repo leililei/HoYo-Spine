@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20220818twisted_yizi_down",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yizi_down"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20220818twisted/yizi_down/yizi_down.png",
+      "thumbnail_uri": "HI3/e20220818twisted/yizi_down/yizi_down.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20220818twisted/yizi_down/yizi_down.json",
+      "atlas_uri": "HI3/e20220818twisted/yizi_down/yizi_down.atlas",
+      "texture_uris": [
+        "HI3/e20220818twisted/yizi_down/yizi_down.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HI3/e20220818twisted/yizi_down/yizi_down.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20220818twisted/yizi_down",
+    "Spine 版本": "4.0.33",
+    "类型": "e20220818twisted"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20220818twisted/yizi_down"
+}

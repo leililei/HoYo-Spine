@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_3.4_haiseng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "haiseng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/3.4/haiseng/haiseng.png",
+      "thumbnail_uri": "GI/Home/3.4/haiseng/haiseng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/3.4/haiseng/haiseng.json",
+      "atlas_uri": "GI/Home/3.4/haiseng/haiseng.atlas",
+      "texture_uris": [
+        "GI/Home/3.4/haiseng/haiseng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Home/3.4/haiseng/haiseng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/3.4/haiseng",
+    "Spine 版本": "4.0.33",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/3.4/haiseng"
+}

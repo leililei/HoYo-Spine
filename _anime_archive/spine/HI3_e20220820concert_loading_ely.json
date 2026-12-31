@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20220820concert_loading_ely",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_ely"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20220820concert/loading_ely/loading_ely.png",
+      "thumbnail_uri": "HI3/e20220820concert/loading_ely/loading_ely.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20220820concert/loading_ely/loading_ely.json",
+      "atlas_uri": "HI3/e20220820concert/loading_ely/loading_ely.atlas",
+      "texture_uris": [
+        "HI3/e20220820concert/loading_ely/loading_ely.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HI3/e20220820concert/loading_ely/loading_ely.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20220820concert/loading_ely",
+    "Spine 版本": "4.0.33",
+    "类型": "e20220820concert"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20220820concert/loading_ely"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Furina_npc_meixin",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "npc_meixin"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Furina/npc_meixin/npc_meixin.png",
+      "thumbnail_uri": "GI/Character/Furina/npc_meixin/npc_meixin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Furina/npc_meixin/npc_meixin.json",
+      "atlas_uri": "GI/Character/Furina/npc_meixin/npc_meixin.atlas",
+      "texture_uris": [
+        "GI/Character/Furina/npc_meixin/npc_meixin.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Furina/npc_meixin/npc_meixin.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Furina/npc_meixin",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Furina/npc_meixin"
+}

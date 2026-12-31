@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Sigewinne_yuqun",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yuqun"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Sigewinne/yuqun/yuqun.png",
+      "thumbnail_uri": "GI/Character/Sigewinne/yuqun/yuqun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Sigewinne/yuqun/yuqun.json",
+      "atlas_uri": "GI/Character/Sigewinne/yuqun/yuqun.atlas",
+      "texture_uris": [
+        "GI/Character/Sigewinne/yuqun/yuqun.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1-from-4.2.26",
+      "thumbnail_uri": "GI/Character/Sigewinne/yuqun/yuqun.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Sigewinne/yuqun",
+    "Spine 版本": "4.0-from-4.1-from-4.2.26",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Sigewinne/yuqun"
+}

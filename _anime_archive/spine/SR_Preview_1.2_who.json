@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_1.2_who",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "who"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/1.2/who/who.png",
+      "thumbnail_uri": "SR/Preview/1.2/who/who.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/1.2/who/who.json",
+      "atlas_uri": "SR/Preview/1.2/who/who.atlas",
+      "texture_uris": [
+        "SR/Preview/1.2/who/who.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "SR/Preview/1.2/who/who.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/1.2/who",
+    "Spine 版本": "4.1.23",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/1.2/who"
+}

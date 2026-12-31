@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Clorinde_main_keluolinde_bird",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "main_keluolinde_bird"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Clorinde/main_keluolinde_bird/main_keluolinde_bird.png",
+      "thumbnail_uri": "GI/Character/Clorinde/main_keluolinde_bird/main_keluolinde_bird.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Clorinde/main_keluolinde_bird/main_keluolinde_bird.json",
+      "atlas_uri": "GI/Character/Clorinde/main_keluolinde_bird/main_keluolinde_bird.atlas",
+      "texture_uris": [
+        "GI/Character/Clorinde/main_keluolinde_bird/main_keluolinde_bird.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.22",
+      "thumbnail_uri": "GI/Character/Clorinde/main_keluolinde_bird/main_keluolinde_bird.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Clorinde/main_keluolinde_bird",
+    "Spine 版本": "4.2.22",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Clorinde/main_keluolinde_bird"
+}

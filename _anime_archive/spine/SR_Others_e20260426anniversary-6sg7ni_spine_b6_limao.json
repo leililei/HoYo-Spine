@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20260426anniversary-6sg7ni_spine_b6_limao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "b6_limao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20260426anniversary-6sg7ni/spine/b6_limao/b6_limao.png",
+      "thumbnail_uri": "SR/Others/e20260426anniversary-6sg7ni/spine/b6_limao/b6_limao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20260426anniversary-6sg7ni/spine/b6_limao/b6_limao.json",
+      "atlas_uri": "SR/Others/e20260426anniversary-6sg7ni/spine/b6_limao/b6_limao.atlas",
+      "texture_uris": [
+        "SR/Others/e20260426anniversary-6sg7ni/spine/b6_limao/b6_limao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Others/e20260426anniversary-6sg7ni/spine/b6_limao/b6_limao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20260426anniversary-6sg7ni/spine/b6_limao",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20260426anniversary-6sg7ni/spine/b6_limao"
+}

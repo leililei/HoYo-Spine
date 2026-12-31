@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Furina_funina",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "funina"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Furina/funina/funina.png",
+      "thumbnail_uri": "GI/Character/Furina/funina/funina.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Furina/funina/funina.json",
+      "atlas_uri": "GI/Character/Furina/funina/funina.atlas",
+      "texture_uris": [
+        "GI/Character/Furina/funina/funina.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Furina/funina/funina.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Furina/funina",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Furina/funina"
+}

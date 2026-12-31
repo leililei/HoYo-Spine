@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220722dream-6bgs_mona_deng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "mona_deng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220722dream-6bgs/mona_deng/mona_deng.png",
+      "thumbnail_uri": "GI/Others/e20220722dream-6bgs/mona_deng/mona_deng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220722dream-6bgs/mona_deng/mona_deng.json",
+      "atlas_uri": "GI/Others/e20220722dream-6bgs/mona_deng/mona_deng.atlas",
+      "texture_uris": [
+        "GI/Others/e20220722dream-6bgs/mona_deng/mona_deng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220722dream-6bgs/mona_deng/mona_deng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220722dream-6bgs/mona_deng",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220722dream-6bgs/mona_deng"
+}

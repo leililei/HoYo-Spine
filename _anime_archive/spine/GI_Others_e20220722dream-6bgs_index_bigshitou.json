@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220722dream-6bgs_index_bigshitou",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_bigshitou"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220722dream-6bgs/index_bigshitou/index_bigshitou.png",
+      "thumbnail_uri": "GI/Others/e20220722dream-6bgs/index_bigshitou/index_bigshitou.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220722dream-6bgs/index_bigshitou/index_bigshitou.json",
+      "atlas_uri": "GI/Others/e20220722dream-6bgs/index_bigshitou/index_bigshitou.atlas",
+      "texture_uris": [
+        "GI/Others/e20220722dream-6bgs/index_bigshitou/index_bigshitou.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220722dream-6bgs/index_bigshitou/index_bigshitou.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220722dream-6bgs/index_bigshitou",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220722dream-6bgs/index_bigshitou"
+}

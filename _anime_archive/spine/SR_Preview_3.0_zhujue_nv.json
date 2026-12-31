@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_3.0_zhujue_nv",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "zhujue_nv"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/3.0/zhujue_nv/zhujue_nv.png",
+      "thumbnail_uri": "SR/Preview/3.0/zhujue_nv/zhujue_nv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/3.0/zhujue_nv/zhujue_nv.json",
+      "atlas_uri": "SR/Preview/3.0/zhujue_nv/zhujue_nv.atlas",
+      "texture_uris": [
+        "SR/Preview/3.0/zhujue_nv/zhujue_nv.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Preview/3.0/zhujue_nv/zhujue_nv.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/3.0/zhujue_nv",
+    "Spine 版本": "4.2.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/3.0/zhujue_nv"
+}

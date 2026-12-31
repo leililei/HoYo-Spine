@@ -1,0 +1,33 @@
+{
+  "id": "GI_Preview_4.0_ddliya",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ddliya"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.0/ddliya/ddliya.png",
+      "thumbnail_uri": "GI/Preview/4.0/ddliya/ddliya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.0/ddliya/ddliya.json",
+      "atlas_uri": "GI/Preview/4.0/ddliya/ddliya.atlas",
+      "texture_uris": [
+        "GI/Preview/4.0/ddliya/ddliya.png",
+        "GI/Preview/4.0/ddliya/ddliya_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Preview/4.0/ddliya/ddliya.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.0/ddliya",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.0/ddliya"
+}

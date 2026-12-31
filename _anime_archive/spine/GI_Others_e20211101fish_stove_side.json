@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20211101fish_stove_side",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "stove_side"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20211101fish/stove_side/stove_side.png",
+      "thumbnail_uri": "GI/Others/e20211101fish/stove_side/stove_side.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20211101fish/stove_side/stove_side.json",
+      "atlas_uri": "GI/Others/e20211101fish/stove_side/stove_side.atlas",
+      "texture_uris": [
+        "GI/Others/e20211101fish/stove_side/stove_side.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.16",
+      "thumbnail_uri": "GI/Others/e20211101fish/stove_side/stove_side.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20211101fish/stove_side",
+    "Spine 版本": "4.0.16",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20211101fish/stove_side"
+}

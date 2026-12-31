@@ -1,0 +1,36 @@
+{
+  "id": "SR_Preview_3.7_kv37",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv37"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/3.7/kv37/kv37.png",
+      "thumbnail_uri": "SR/Preview/3.7/kv37/kv37.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/3.7/kv37/kv37.json",
+      "atlas_uri": "SR/Preview/3.7/kv37/kv37.atlas",
+      "texture_uris": [
+        "SR/Preview/3.7/kv37/kv37.png",
+        "SR/Preview/3.7/kv37/kv37_2.png",
+        "SR/Preview/3.7/kv37/kv37_3.png",
+        "SR/Preview/3.7/kv37/kv37_4.png",
+        "SR/Preview/3.7/kv37/kv37_5.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Preview/3.7/kv37/kv37.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/3.7/kv37",
+    "Spine 版本": "4.2.43",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/3.7/kv37"
+}

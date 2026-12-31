@@ -1,0 +1,35 @@
+{
+  "id": "GI_Home_3.8_xinhai",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xinhai"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/3.8/xinhai/xinhai.png",
+      "thumbnail_uri": "GI/Home/3.8/xinhai/xinhai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/3.8/xinhai/xinhai.json",
+      "atlas_uri": "GI/Home/3.8/xinhai/xinhai.atlas",
+      "texture_uris": [
+        "GI/Home/3.8/xinhai/xinhai.png",
+        "GI/Home/3.8/xinhai/xinhai_2.png",
+        "GI/Home/3.8/xinhai/xinhai_3.png",
+        "GI/Home/3.8/xinhai/xinhai_4.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Home/3.8/xinhai/xinhai.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/3.8/xinhai",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/3.8/xinhai"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20221221novel-mf6wnm_loading_pen",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_pen"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221221novel-mf6wnm/loading_pen/loading_pen.png",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/loading_pen/loading_pen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221221novel-mf6wnm/loading_pen/loading_pen.json",
+      "atlas_uri": "GI/Others/e20221221novel-mf6wnm/loading_pen/loading_pen.atlas",
+      "texture_uris": [
+        "GI/Others/e20221221novel-mf6wnm/loading_pen/loading_pen.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/loading_pen/loading_pen.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221221novel-mf6wnm/loading_pen",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221221novel-mf6wnm/loading_pen"
+}

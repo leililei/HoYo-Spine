@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240208lantern-vc7vnh_tujian_a_2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "tujian_a_2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240208lantern-vc7vnh/tujian_a_2/tujian_a_2.png",
+      "thumbnail_uri": "GI/Others/e20240208lantern-vc7vnh/tujian_a_2/tujian_a_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240208lantern-vc7vnh/tujian_a_2/tujian_a_2.json",
+      "atlas_uri": "GI/Others/e20240208lantern-vc7vnh/tujian_a_2/tujian_a_2.atlas",
+      "texture_uris": [
+        "GI/Others/e20240208lantern-vc7vnh/tujian_a_2/tujian_a_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "GI/Others/e20240208lantern-vc7vnh/tujian_a_2/tujian_a_2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240208lantern-vc7vnh/tujian_a_2",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240208lantern-vc7vnh/tujian_a_2"
+}

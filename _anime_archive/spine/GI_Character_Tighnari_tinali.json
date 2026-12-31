@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Tighnari_tinali",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "tinali"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Tighnari/tinali/tinali.png",
+      "thumbnail_uri": "GI/Character/Tighnari/tinali/tinali.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Tighnari/tinali/tinali.json",
+      "atlas_uri": "GI/Character/Tighnari/tinali/tinali.atlas",
+      "texture_uris": [
+        "GI/Character/Tighnari/tinali/tinali.png",
+        "GI/Character/Tighnari/tinali/tinali_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Tighnari/tinali/tinali.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Tighnari/tinali",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Tighnari/tinali"
+}

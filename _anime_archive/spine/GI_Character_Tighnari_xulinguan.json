@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Tighnari_xulinguan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xulinguan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Tighnari/xulinguan/xulinguan.png",
+      "thumbnail_uri": "GI/Character/Tighnari/xulinguan/xulinguan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Tighnari/xulinguan/xulinguan.json",
+      "atlas_uri": "GI/Character/Tighnari/xulinguan/xulinguan.atlas",
+      "texture_uris": [
+        "GI/Character/Tighnari/xulinguan/xulinguan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Tighnari/xulinguan/xulinguan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Tighnari/xulinguan",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Tighnari/xulinguan"
+}

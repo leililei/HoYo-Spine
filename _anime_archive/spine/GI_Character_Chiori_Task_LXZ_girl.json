@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chiori_Task_LXZ_girl",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Task_LXZ_girl"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chiori/Task_LXZ_girl/Task_LXZ_girl.png",
+      "thumbnail_uri": "GI/Character/Chiori/Task_LXZ_girl/Task_LXZ_girl.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chiori/Task_LXZ_girl/Task_LXZ_girl.json",
+      "atlas_uri": "GI/Character/Chiori/Task_LXZ_girl/Task_LXZ_girl.atlas",
+      "texture_uris": [
+        "GI/Character/Chiori/Task_LXZ_girl/Task_LXZ_girl.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.2.09-beta",
+      "thumbnail_uri": "GI/Character/Chiori/Task_LXZ_girl/Task_LXZ_girl.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chiori/Task_LXZ_girl",
+    "Spine 版本": "4.0-from-4.2.09-beta",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chiori/Task_LXZ_girl"
+}

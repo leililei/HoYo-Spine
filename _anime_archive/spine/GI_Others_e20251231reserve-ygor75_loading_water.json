@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20251231reserve-ygor75_loading_water",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_water"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20251231reserve-ygor75/loading_water/loading_water.png",
+      "thumbnail_uri": "GI/Others/e20251231reserve-ygor75/loading_water/loading_water.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20251231reserve-ygor75/loading_water/loading_water.json",
+      "atlas_uri": "GI/Others/e20251231reserve-ygor75/loading_water/loading_water.atlas",
+      "texture_uris": [
+        "GI/Others/e20251231reserve-ygor75/loading_water/loading_water.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20251231reserve-ygor75/loading_water/loading_water.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20251231reserve-ygor75/loading_water",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20251231reserve-ygor75/loading_water"
+}

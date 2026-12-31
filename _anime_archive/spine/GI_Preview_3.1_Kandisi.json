@@ -1,0 +1,33 @@
+{
+  "id": "GI_Preview_3.1_Kandisi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Kandisi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.1/Kandisi/Kandisi.png",
+      "thumbnail_uri": "GI/Preview/3.1/Kandisi/Kandisi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.1/Kandisi/Kandisi.json",
+      "atlas_uri": "GI/Preview/3.1/Kandisi/Kandisi.atlas",
+      "texture_uris": [
+        "GI/Preview/3.1/Kandisi/Kandisi.png",
+        "GI/Preview/3.1/Kandisi/Kandisi_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/3.1/Kandisi/Kandisi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.1/Kandisi",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.1/Kandisi"
+}

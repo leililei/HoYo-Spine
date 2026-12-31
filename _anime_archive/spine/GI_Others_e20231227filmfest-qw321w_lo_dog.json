@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20231227filmfest-qw321w_lo_dog",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "lo_dog"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20231227filmfest-qw321w/lo_dog/lo_dog.png",
+      "thumbnail_uri": "GI/Others/e20231227filmfest-qw321w/lo_dog/lo_dog.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20231227filmfest-qw321w/lo_dog/lo_dog.json",
+      "atlas_uri": "GI/Others/e20231227filmfest-qw321w/lo_dog/lo_dog.atlas",
+      "texture_uris": [
+        "GI/Others/e20231227filmfest-qw321w/lo_dog/lo_dog.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Others/e20231227filmfest-qw321w/lo_dog/lo_dog.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20231227filmfest-qw321w/lo_dog",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20231227filmfest-qw321w/lo_dog"
+}

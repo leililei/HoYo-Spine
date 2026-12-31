@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_20230612ost-sea_map_dw_yu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "map_dw_yu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/20230612ost-sea/map_dw_yu/map_dw_yu.png",
+      "thumbnail_uri": "HoYoLab/BBS/20230612ost-sea/map_dw_yu/map_dw_yu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/20230612ost-sea/map_dw_yu/map_dw_yu.json",
+      "atlas_uri": "HoYoLab/BBS/20230612ost-sea/map_dw_yu/map_dw_yu.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/20230612ost-sea/map_dw_yu/map_dw_yu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "HoYoLab/BBS/20230612ost-sea/map_dw_yu/map_dw_yu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/20230612ost-sea/map_dw_yu",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/20230612ost-sea/map_dw_yu"
+}

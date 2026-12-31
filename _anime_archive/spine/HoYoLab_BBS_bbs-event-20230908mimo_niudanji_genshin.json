@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_bbs-event-20230908mimo_niudanji_genshin",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "niudanji_genshin"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/bbs-event-20230908mimo/niudanji_genshin/niudanji_genshin.png",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-20230908mimo/niudanji_genshin/niudanji_genshin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/bbs-event-20230908mimo/niudanji_genshin/niudanji_genshin.json",
+      "atlas_uri": "HoYoLab/BBS/bbs-event-20230908mimo/niudanji_genshin/niudanji_genshin.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/bbs-event-20230908mimo/niudanji_genshin/niudanji_genshin.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-20230908mimo/niudanji_genshin/niudanji_genshin.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/bbs-event-20230908mimo/niudanji_genshin",
+    "Spine 版本": "4.1.17",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/bbs-event-20230908mimo/niudanji_genshin"
+}

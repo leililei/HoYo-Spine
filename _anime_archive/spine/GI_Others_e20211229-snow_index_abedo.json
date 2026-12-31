@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20211229-snow_index_abedo",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_abedo"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20211229-snow/index_abedo/index_abedo.png",
+      "thumbnail_uri": "GI/Others/e20211229-snow/index_abedo/index_abedo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20211229-snow/index_abedo/index_abedo.json",
+      "atlas_uri": "GI/Others/e20211229-snow/index_abedo/index_abedo.atlas",
+      "texture_uris": [
+        "GI/Others/e20211229-snow/index_abedo/index_abedo.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20211229-snow/index_abedo/index_abedo.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20211229-snow/index_abedo",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20211229-snow/index_abedo"
+}

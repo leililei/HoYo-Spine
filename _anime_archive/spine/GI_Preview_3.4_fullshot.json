@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.4_fullshot",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "fullshot"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.4/fullshot/fullshot.png",
+      "thumbnail_uri": "GI/Preview/3.4/fullshot/fullshot.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.4/fullshot/fullshot.json",
+      "atlas_uri": "GI/Preview/3.4/fullshot/fullshot.atlas",
+      "texture_uris": [
+        "GI/Preview/3.4/fullshot/fullshot.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/3.4/fullshot/fullshot.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.4/fullshot",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.4/fullshot"
+}

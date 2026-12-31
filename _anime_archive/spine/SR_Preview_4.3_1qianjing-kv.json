@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_4.3_1qianjing-kv",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "1qianjing-kv"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/4.3/1qianjing-kv/1qianjing-kv.png",
+      "thumbnail_uri": "SR/Preview/4.3/1qianjing-kv/1qianjing-kv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/4.3/1qianjing-kv/1qianjing-kv.json",
+      "atlas_uri": "SR/Preview/4.3/1qianjing-kv/1qianjing-kv.atlas",
+      "texture_uris": [
+        "SR/Preview/4.3/1qianjing-kv/1qianjing-kv.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Preview/4.3/1qianjing-kv/1qianjing-kv.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/4.3/1qianjing-kv",
+    "Spine 版本": "4.2.43",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/4.3/1qianjing-kv"
+}

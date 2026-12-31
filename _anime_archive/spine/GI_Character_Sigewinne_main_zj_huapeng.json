@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Sigewinne_main_zj_huapeng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "main_zj_huapeng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Sigewinne/main_zj_huapeng/main_zj_huapeng.png",
+      "thumbnail_uri": "GI/Character/Sigewinne/main_zj_huapeng/main_zj_huapeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Sigewinne/main_zj_huapeng/main_zj_huapeng.json",
+      "atlas_uri": "GI/Character/Sigewinne/main_zj_huapeng/main_zj_huapeng.atlas",
+      "texture_uris": [
+        "GI/Character/Sigewinne/main_zj_huapeng/main_zj_huapeng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "GI/Character/Sigewinne/main_zj_huapeng/main_zj_huapeng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Sigewinne/main_zj_huapeng",
+    "Spine 版本": "4.2.20",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Sigewinne/main_zj_huapeng"
+}

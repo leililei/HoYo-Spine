@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chasca_loading_leqiqou_b",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_leqiqou_b"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chasca/loading_leqiqou_b/loading_leqiqou_b.png",
+      "thumbnail_uri": "GI/Character/Chasca/loading_leqiqou_b/loading_leqiqou_b.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chasca/loading_leqiqou_b/loading_leqiqou_b.json",
+      "atlas_uri": "GI/Character/Chasca/loading_leqiqou_b/loading_leqiqou_b.atlas",
+      "texture_uris": [
+        "GI/Character/Chasca/loading_leqiqou_b/loading_leqiqou_b.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Character/Chasca/loading_leqiqou_b/loading_leqiqou_b.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chasca/loading_leqiqou_b",
+    "Spine 版本": "4.2.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chasca/loading_leqiqou_b"
+}

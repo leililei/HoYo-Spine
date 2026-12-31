@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240118brush-u4b6my_game_e_penpenshou",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_e_penpenshou"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240118brush-u4b6my/game_e_penpenshou/game_e_penpenshou.png",
+      "thumbnail_uri": "GI/Others/e20240118brush-u4b6my/game_e_penpenshou/game_e_penpenshou.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240118brush-u4b6my/game_e_penpenshou/game_e_penpenshou.json",
+      "atlas_uri": "GI/Others/e20240118brush-u4b6my/game_e_penpenshou/game_e_penpenshou.atlas",
+      "texture_uris": [
+        "GI/Others/e20240118brush-u4b6my/game_e_penpenshou/game_e_penpenshou.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Others/e20240118brush-u4b6my/game_e_penpenshou/game_e_penpenshou.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240118brush-u4b6my/game_e_penpenshou",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240118brush-u4b6my/game_e_penpenshou"
+}

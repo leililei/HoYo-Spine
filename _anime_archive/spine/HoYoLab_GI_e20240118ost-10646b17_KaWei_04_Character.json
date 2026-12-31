@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_KaWei_04_Character",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "KaWei_04_Character"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/KaWei_04_Character/KaWei_04_Character.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/KaWei_04_Character/KaWei_04_Character.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/KaWei_04_Character/KaWei_04_Character.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/KaWei_04_Character/KaWei_04_Character.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/KaWei_04_Character/KaWei_04_Character.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/KaWei_04_Character/KaWei_04_Character.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/KaWei_04_Character",
+    "Spine 版本": "4.1.24",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/KaWei_04_Character"
+}

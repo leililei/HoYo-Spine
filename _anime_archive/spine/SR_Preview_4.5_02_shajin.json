@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_4.5_02_shajin",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "02_shajin"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/4.5/02_shajin/02_shajin.png",
+      "thumbnail_uri": "SR/Preview/4.5/02_shajin/02_shajin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/4.5/02_shajin/02_shajin.json",
+      "atlas_uri": "SR/Preview/4.5/02_shajin/02_shajin.atlas",
+      "texture_uris": [
+        "SR/Preview/4.5/02_shajin/02_shajin.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Preview/4.5/02_shajin/02_shajin.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/4.5/02_shajin",
+    "Spine 版本": "4.2.43",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/4.5/02_shajin"
+}

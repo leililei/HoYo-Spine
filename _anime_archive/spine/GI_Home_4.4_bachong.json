@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_4.4_bachong",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "bachong"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/4.4/bachong/bachong.png",
+      "thumbnail_uri": "GI/Home/4.4/bachong/bachong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/4.4/bachong/bachong.json",
+      "atlas_uri": "GI/Home/4.4/bachong/bachong.atlas",
+      "texture_uris": [
+        "GI/Home/4.4/bachong/bachong.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Home/4.4/bachong/bachong.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/4.4/bachong",
+    "Spine 版本": "4.1.17",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/4.4/bachong"
+}

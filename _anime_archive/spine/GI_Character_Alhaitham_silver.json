@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Alhaitham_silver",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "silver"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Alhaitham/silver/silver.png",
+      "thumbnail_uri": "GI/Character/Alhaitham/silver/silver.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Alhaitham/silver/silver.json",
+      "atlas_uri": "GI/Character/Alhaitham/silver/silver.atlas",
+      "texture_uris": [
+        "GI/Character/Alhaitham/silver/silver.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Character/Alhaitham/silver/silver.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Alhaitham/silver",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Alhaitham/silver"
+}

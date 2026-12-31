@@ -1,0 +1,32 @@
+{
+  "id": "Others_e20240707hoyofest-nj7sq5_loading_baocai",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_baocai"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "Others/e20240707hoyofest-nj7sq5/loading_baocai/loading_baocai.png",
+      "thumbnail_uri": "Others/e20240707hoyofest-nj7sq5/loading_baocai/loading_baocai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "Others/e20240707hoyofest-nj7sq5/loading_baocai/loading_baocai.json",
+      "atlas_uri": "Others/e20240707hoyofest-nj7sq5/loading_baocai/loading_baocai.atlas",
+      "texture_uris": [
+        "Others/e20240707hoyofest-nj7sq5/loading_baocai/loading_baocai.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.29",
+      "thumbnail_uri": "Others/e20240707hoyofest-nj7sq5/loading_baocai/loading_baocai.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "Others",
+    "路径": "Others/e20240707hoyofest-nj7sq5/loading_baocai",
+    "Spine 版本": "4.2.29",
+    "类型": "e20240707hoyofest-nj7sq5"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/Others/e20240707hoyofest-nj7sq5/loading_baocai"
+}

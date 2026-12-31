@@ -1,0 +1,19 @@
+{
+  "game_name_i18n": {
+    "zh-CN": "HoYo-Spine",
+    "en-US": "HoYo-Spine"
+  },
+  "locales": [
+    "zh-CN"
+  ],
+  "base_uri": "https://cdn.jsdelivr.net/gh/leililei/HoYo-Spine@main/",
+  "shards": [
+    {
+      "category": "spine",
+      "category_name_i18n": {
+        "zh-CN": "Spine",
+        "en-US": "Spine"
+      }
+    }
+  ]
+}

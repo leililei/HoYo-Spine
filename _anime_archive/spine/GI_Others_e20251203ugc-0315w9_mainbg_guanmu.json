@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20251203ugc-0315w9_mainbg_guanmu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "mainbg_guanmu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20251203ugc-0315w9/mainbg_guanmu/mainbg_guanmu.png",
+      "thumbnail_uri": "GI/Others/e20251203ugc-0315w9/mainbg_guanmu/mainbg_guanmu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20251203ugc-0315w9/mainbg_guanmu/mainbg_guanmu.json",
+      "atlas_uri": "GI/Others/e20251203ugc-0315w9/mainbg_guanmu/mainbg_guanmu.atlas",
+      "texture_uris": [
+        "GI/Others/e20251203ugc-0315w9/mainbg_guanmu/mainbg_guanmu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20251203ugc-0315w9/mainbg_guanmu/mainbg_guanmu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20251203ugc-0315w9/mainbg_guanmu",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20251203ugc-0315w9/mainbg_guanmu"
+}

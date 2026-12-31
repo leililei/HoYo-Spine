@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20231227filmfest-qw321w_special_item_zhangyu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "special_item_zhangyu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20231227filmfest-qw321w/special_item_zhangyu/special_item_zhangyu.png",
+      "thumbnail_uri": "GI/Others/e20231227filmfest-qw321w/special_item_zhangyu/special_item_zhangyu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20231227filmfest-qw321w/special_item_zhangyu/special_item_zhangyu.json",
+      "atlas_uri": "GI/Others/e20231227filmfest-qw321w/special_item_zhangyu/special_item_zhangyu.atlas",
+      "texture_uris": [
+        "GI/Others/e20231227filmfest-qw321w/special_item_zhangyu/special_item_zhangyu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Others/e20231227filmfest-qw321w/special_item_zhangyu/special_item_zhangyu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20231227filmfest-qw321w/special_item_zhangyu",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20231227filmfest-qw321w/special_item_zhangyu"
+}

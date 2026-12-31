@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_hoyofest2023-xrdqyw_hoyofest",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "hoyofest"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/hoyofest2023-xrdqyw/hoyofest/hoyofest.png",
+      "thumbnail_uri": "GI/Others/hoyofest2023-xrdqyw/hoyofest/hoyofest.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/hoyofest2023-xrdqyw/hoyofest/hoyofest.json",
+      "atlas_uri": "GI/Others/hoyofest2023-xrdqyw/hoyofest/hoyofest.atlas",
+      "texture_uris": [
+        "GI/Others/hoyofest2023-xrdqyw/hoyofest/hoyofest.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Others/hoyofest2023-xrdqyw/hoyofest/hoyofest.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/hoyofest2023-xrdqyw/hoyofest",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/hoyofest2023-xrdqyw/hoyofest"
+}

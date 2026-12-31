@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20210902anniversary_babala",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "babala"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20210902anniversary/babala/babala.png",
+      "thumbnail_uri": "GI/Others/e20210902anniversary/babala/babala.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20210902anniversary/babala/babala.json",
+      "atlas_uri": "GI/Others/e20210902anniversary/babala/babala.atlas",
+      "texture_uris": [
+        "GI/Others/e20210902anniversary/babala/babala.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.19",
+      "thumbnail_uri": "GI/Others/e20210902anniversary/babala/babala.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20210902anniversary/babala",
+    "Spine 版本": "4.0.19",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20210902anniversary/babala"
+}

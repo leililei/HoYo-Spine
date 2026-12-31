@@ -1,0 +1,33 @@
+{
+  "id": "SR_Preview_4.8_ailian",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ailian"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/4.8/ailian/ailian.png",
+      "thumbnail_uri": "SR/Preview/4.8/ailian/ailian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/4.8/ailian/ailian.json",
+      "atlas_uri": "SR/Preview/4.8/ailian/ailian.atlas",
+      "texture_uris": [
+        "SR/Preview/4.8/ailian/ailian.png",
+        "SR/Preview/4.8/ailian/ailian_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.19",
+      "thumbnail_uri": "SR/Preview/4.8/ailian/ailian.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/4.8/ailian",
+    "Spine 版本": "4.1.19",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/4.8/ailian"
+}

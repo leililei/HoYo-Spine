@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Nahida_scene_2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "scene_2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Nahida/scene_2/scene_2.png",
+      "thumbnail_uri": "GI/Character/Nahida/scene_2/scene_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Nahida/scene_2/scene_2.json",
+      "atlas_uri": "GI/Character/Nahida/scene_2/scene_2.atlas",
+      "texture_uris": [
+        "GI/Character/Nahida/scene_2/scene_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Nahida/scene_2/scene_2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Nahida/scene_2",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Nahida/scene_2"
+}

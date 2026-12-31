@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_bbs-event-20230908mimo_tvgift",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "tvgift"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/bbs-event-20230908mimo/tvgift/tvgift.png",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-20230908mimo/tvgift/tvgift.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/bbs-event-20230908mimo/tvgift/tvgift.json",
+      "atlas_uri": "HoYoLab/BBS/bbs-event-20230908mimo/tvgift/tvgift.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/bbs-event-20230908mimo/tvgift/tvgift.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-20230908mimo/tvgift/tvgift.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/bbs-event-20230908mimo/tvgift",
+    "Spine 版本": "4.1.17",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/bbs-event-20230908mimo/tvgift"
+}

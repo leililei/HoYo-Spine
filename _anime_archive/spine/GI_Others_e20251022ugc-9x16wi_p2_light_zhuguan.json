@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20251022ugc-9x16wi_p2_light_zhuguan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p2_light_zhuguan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20251022ugc-9x16wi/p2_light_zhuguan/p2_light_zhuguan.png",
+      "thumbnail_uri": "GI/Others/e20251022ugc-9x16wi/p2_light_zhuguan/p2_light_zhuguan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20251022ugc-9x16wi/p2_light_zhuguan/p2_light_zhuguan.json",
+      "atlas_uri": "GI/Others/e20251022ugc-9x16wi/p2_light_zhuguan/p2_light_zhuguan.atlas",
+      "texture_uris": [
+        "GI/Others/e20251022ugc-9x16wi/p2_light_zhuguan/p2_light_zhuguan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20251022ugc-9x16wi/p2_light_zhuguan/p2_light_zhuguan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20251022ugc-9x16wi/p2_light_zhuguan",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20251022ugc-9x16wi/p2_light_zhuguan"
+}

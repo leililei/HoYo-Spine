@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220415travel-tq8y_KL_A",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "KL_A"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220415travel-tq8y/KL_A/KL_A.png",
+      "thumbnail_uri": "GI/Others/e20220415travel-tq8y/KL_A/KL_A.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220415travel-tq8y/KL_A/KL_A.json",
+      "atlas_uri": "GI/Others/e20220415travel-tq8y/KL_A/KL_A.atlas",
+      "texture_uris": [
+        "GI/Others/e20220415travel-tq8y/KL_A/KL_A.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220415travel-tq8y/KL_A/KL_A.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220415travel-tq8y/KL_A",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220415travel-tq8y/KL_A"
+}

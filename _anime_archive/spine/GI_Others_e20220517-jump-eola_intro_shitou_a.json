@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220517-jump-eola_intro_shitou_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "intro_shitou_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220517-jump-eola/intro_shitou_a/intro_shitou_a.png",
+      "thumbnail_uri": "GI/Others/e20220517-jump-eola/intro_shitou_a/intro_shitou_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220517-jump-eola/intro_shitou_a/intro_shitou_a.json",
+      "atlas_uri": "GI/Others/e20220517-jump-eola/intro_shitou_a/intro_shitou_a.atlas",
+      "texture_uris": [
+        "GI/Others/e20220517-jump-eola/intro_shitou_a/intro_shitou_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220517-jump-eola/intro_shitou_a/intro_shitou_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220517-jump-eola/intro_shitou_a",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220517-jump-eola/intro_shitou_a"
+}

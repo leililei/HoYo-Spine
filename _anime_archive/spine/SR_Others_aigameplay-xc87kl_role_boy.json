@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_aigameplay-xc87kl_role_boy",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "role_boy"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/aigameplay-xc87kl/role_boy/role_boy.png",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/role_boy/role_boy.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/aigameplay-xc87kl/role_boy/role_boy.json",
+      "atlas_uri": "SR/Others/aigameplay-xc87kl/role_boy/role_boy.atlas",
+      "texture_uris": [
+        "SR/Others/aigameplay-xc87kl/role_boy/role_boy.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/role_boy/role_boy.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/aigameplay-xc87kl/role_boy",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/aigameplay-xc87kl/role_boy"
+}

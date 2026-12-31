@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20251010ugc-4j4d66_loading_p1_quan_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_p1_quan_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20251010ugc-4j4d66/loading_p1_quan_a/loading_p1_quan_a.png",
+      "thumbnail_uri": "GI/Others/e20251010ugc-4j4d66/loading_p1_quan_a/loading_p1_quan_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20251010ugc-4j4d66/loading_p1_quan_a/loading_p1_quan_a.json",
+      "atlas_uri": "GI/Others/e20251010ugc-4j4d66/loading_p1_quan_a/loading_p1_quan_a.atlas",
+      "texture_uris": [
+        "GI/Others/e20251010ugc-4j4d66/loading_p1_quan_a/loading_p1_quan_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20251010ugc-4j4d66/loading_p1_quan_a/loading_p1_quan_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20251010ugc-4j4d66/loading_p1_quan_a",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20251010ugc-4j4d66/loading_p1_quan_a"
+}

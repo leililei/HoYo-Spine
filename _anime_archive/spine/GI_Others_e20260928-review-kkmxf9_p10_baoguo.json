@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20260928-review-kkmxf9_p10_baoguo",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p10_baoguo"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20260928-review-kkmxf9/p10_baoguo/p10_baoguo.png",
+      "thumbnail_uri": "GI/Others/e20260928-review-kkmxf9/p10_baoguo/p10_baoguo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20260928-review-kkmxf9/p10_baoguo/p10_baoguo.json",
+      "atlas_uri": "GI/Others/e20260928-review-kkmxf9/p10_baoguo/p10_baoguo.atlas",
+      "texture_uris": [
+        "GI/Others/e20260928-review-kkmxf9/p10_baoguo/p10_baoguo.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20260928-review-kkmxf9/p10_baoguo/p10_baoguo.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20260928-review-kkmxf9/p10_baoguo",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20260928-review-kkmxf9/p10_baoguo"
+}

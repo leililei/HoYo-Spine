@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_5.1_naxida",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "naxida"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/5.1/naxida/naxida.png",
+      "thumbnail_uri": "GI/Home/5.1/naxida/naxida.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/5.1/naxida/naxida.json",
+      "atlas_uri": "GI/Home/5.1/naxida/naxida.atlas",
+      "texture_uris": [
+        "GI/Home/5.1/naxida/naxida.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Home/5.1/naxida/naxida.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/5.1/naxida",
+    "Spine 版本": "4.1.17",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/5.1/naxida"
+}

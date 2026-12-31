@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xianyun_bszm",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "bszm"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/bszm/bszm.png",
+      "thumbnail_uri": "GI/Character/Xianyun/bszm/bszm.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/bszm/bszm.json",
+      "atlas_uri": "GI/Character/Xianyun/bszm/bszm.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/bszm/bszm.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/bszm/bszm.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/bszm",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/bszm"
+}

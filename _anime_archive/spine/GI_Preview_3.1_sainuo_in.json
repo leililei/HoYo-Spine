@@ -1,0 +1,37 @@
+{
+  "id": "GI_Preview_3.1_sainuo_in",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "sainuo_in"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.1/sainuo_in/sainuo_in.png",
+      "thumbnail_uri": "GI/Preview/3.1/sainuo_in/sainuo_in.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.1/sainuo_in/sainuo_in.json",
+      "atlas_uri": "GI/Preview/3.1/sainuo_in/sainuo_in.atlas",
+      "texture_uris": [
+        "GI/Preview/3.1/sainuo_in/sainuo_in.png",
+        "GI/Preview/3.1/sainuo_in/sainuo_in_2.png",
+        "GI/Preview/3.1/sainuo_in/sainuo_in_3.png",
+        "GI/Preview/3.1/sainuo_in/sainuo_in_4.png",
+        "GI/Preview/3.1/sainuo_in/sainuo_in_5.png",
+        "GI/Preview/3.1/sainuo_in/sainuo_in_6.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/3.1/sainuo_in/sainuo_in.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.1/sainuo_in",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.1/sainuo_in"
+}

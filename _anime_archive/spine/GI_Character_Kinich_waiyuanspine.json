@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Kinich_waiyuanspine",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "waiyuanspine"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Kinich/waiyuanspine/waiyuanspine.png",
+      "thumbnail_uri": "GI/Character/Kinich/waiyuanspine/waiyuanspine.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Kinich/waiyuanspine/waiyuanspine.json",
+      "atlas_uri": "GI/Character/Kinich/waiyuanspine/waiyuanspine.atlas",
+      "texture_uris": [
+        "GI/Character/Kinich/waiyuanspine/waiyuanspine.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Character/Kinich/waiyuanspine/waiyuanspine.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Kinich/waiyuanspine",
+    "Spine 版本": "4.2.36",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Kinich/waiyuanspine"
+}

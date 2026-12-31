@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Dehya_main_hu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "main_hu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Dehya/main_hu/main_hu.png",
+      "thumbnail_uri": "GI/Character/Dehya/main_hu/main_hu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Dehya/main_hu/main_hu.json",
+      "atlas_uri": "GI/Character/Dehya/main_hu/main_hu.atlas",
+      "texture_uris": [
+        "GI/Character/Dehya/main_hu/main_hu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.19",
+      "thumbnail_uri": "GI/Character/Dehya/main_hu/main_hu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Dehya/main_hu",
+    "Spine 版本": "4.0-from-4.1.19",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Dehya/main_hu"
+}

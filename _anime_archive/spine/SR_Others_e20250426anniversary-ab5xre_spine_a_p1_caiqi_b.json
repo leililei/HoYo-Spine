@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20250426anniversary-ab5xre_spine_a_p1_caiqi_b",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "a_p1_caiqi_b"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/a_p1_caiqi_b/a_p1_caiqi_b.png",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/a_p1_caiqi_b/a_p1_caiqi_b.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/a_p1_caiqi_b/a_p1_caiqi_b.json",
+      "atlas_uri": "SR/Others/e20250426anniversary-ab5xre/spine/a_p1_caiqi_b/a_p1_caiqi_b.atlas",
+      "texture_uris": [
+        "SR/Others/e20250426anniversary-ab5xre/spine/a_p1_caiqi_b/a_p1_caiqi_b.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/a_p1_caiqi_b/a_p1_caiqi_b.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20250426anniversary-ab5xre/spine/a_p1_caiqi_b",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20250426anniversary-ab5xre/spine/a_p1_caiqi_b"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230623fes-land-ud46if_xc_slogan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xc_slogan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230623fes-land-ud46if/xc_slogan/xc_slogan.png",
+      "thumbnail_uri": "GI/Others/e20230623fes-land-ud46if/xc_slogan/xc_slogan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230623fes-land-ud46if/xc_slogan/xc_slogan.json",
+      "atlas_uri": "GI/Others/e20230623fes-land-ud46if/xc_slogan/xc_slogan.atlas",
+      "texture_uris": [
+        "GI/Others/e20230623fes-land-ud46if/xc_slogan/xc_slogan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Others/e20230623fes-land-ud46if/xc_slogan/xc_slogan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230623fes-land-ud46if/xc_slogan",
+    "Spine 版本": "4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230623fes-land-ud46if/xc_slogan"
+}

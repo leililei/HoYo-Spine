@@ -1,0 +1,34 @@
+{
+  "id": "GI_Preview_3.7_wanye",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "wanye"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.7/wanye/wanye.png",
+      "thumbnail_uri": "GI/Preview/3.7/wanye/wanye.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.7/wanye/wanye.json",
+      "atlas_uri": "GI/Preview/3.7/wanye/wanye.atlas",
+      "texture_uris": [
+        "GI/Preview/3.7/wanye/wanye.png",
+        "GI/Preview/3.7/wanye/wanye_2.png",
+        "GI/Preview/3.7/wanye/wanye_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.21",
+      "thumbnail_uri": "GI/Preview/3.7/wanye/wanye.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.7/wanye",
+    "Spine 版本": "4.0-from-4.1.21",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.7/wanye"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20220817puzzle-qgrp_map_daoqi_limao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "map_daoqi_limao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_daoqi_limao/map_daoqi_limao.png",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_daoqi_limao/map_daoqi_limao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_daoqi_limao/map_daoqi_limao.json",
+      "atlas_uri": "GI/Others/20220817puzzle-qgrp/map_daoqi_limao/map_daoqi_limao.atlas",
+      "texture_uris": [
+        "GI/Others/20220817puzzle-qgrp/map_daoqi_limao/map_daoqi_limao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_daoqi_limao/map_daoqi_limao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20220817puzzle-qgrp/map_daoqi_limao",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20220817puzzle-qgrp/map_daoqi_limao"
+}

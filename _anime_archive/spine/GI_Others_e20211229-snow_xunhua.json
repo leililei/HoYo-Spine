@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20211229-snow_xunhua",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xunhua"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20211229-snow/xunhua/xunhua.png",
+      "thumbnail_uri": "GI/Others/e20211229-snow/xunhua/xunhua.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20211229-snow/xunhua/xunhua.json",
+      "atlas_uri": "GI/Others/e20211229-snow/xunhua/xunhua.atlas",
+      "texture_uris": [
+        "GI/Others/e20211229-snow/xunhua/xunhua.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20211229-snow/xunhua/xunhua.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20211229-snow/xunhua",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20211229-snow/xunhua"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Itto_house_tree",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "house_tree"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Itto/house_tree/house_tree.png",
+      "thumbnail_uri": "GI/Character/Itto/house_tree/house_tree.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Itto/house_tree/house_tree.json",
+      "atlas_uri": "GI/Character/Itto/house_tree/house_tree.atlas",
+      "texture_uris": [
+        "GI/Character/Itto/house_tree/house_tree.png",
+        "GI/Character/Itto/house_tree/house_tree_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Itto/house_tree/house_tree.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Itto/house_tree",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Itto/house_tree"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Itto_door_stone",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "door_stone"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Itto/door_stone/door_stone.png",
+      "thumbnail_uri": "GI/Character/Itto/door_stone/door_stone.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Itto/door_stone/door_stone.json",
+      "atlas_uri": "GI/Character/Itto/door_stone/door_stone.atlas",
+      "texture_uris": [
+        "GI/Character/Itto/door_stone/door_stone.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Itto/door_stone/door_stone.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Itto/door_stone",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Itto/door_stone"
+}

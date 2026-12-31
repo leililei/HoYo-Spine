@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Ayato_desk_guanjiao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "desk_guanjiao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Ayato/desk_guanjiao/desk_guanjiao.png",
+      "thumbnail_uri": "GI/Character/Ayato/desk_guanjiao/desk_guanjiao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Ayato/desk_guanjiao/desk_guanjiao.json",
+      "atlas_uri": "GI/Character/Ayato/desk_guanjiao/desk_guanjiao.atlas",
+      "texture_uris": [
+        "GI/Character/Ayato/desk_guanjiao/desk_guanjiao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Ayato/desk_guanjiao/desk_guanjiao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Ayato/desk_guanjiao",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Ayato/desk_guanjiao"
+}

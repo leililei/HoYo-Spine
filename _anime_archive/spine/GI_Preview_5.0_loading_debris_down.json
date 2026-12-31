@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_5.0_loading_debris_down",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_debris_down"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/5.0/loading_debris_down/loading_debris_down.png",
+      "thumbnail_uri": "GI/Preview/5.0/loading_debris_down/loading_debris_down.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/5.0/loading_debris_down/loading_debris_down.json",
+      "atlas_uri": "GI/Preview/5.0/loading_debris_down/loading_debris_down.atlas",
+      "texture_uris": [
+        "GI/Preview/5.0/loading_debris_down/loading_debris_down.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Preview/5.0/loading_debris_down/loading_debris_down.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/5.0/loading_debris_down",
+    "Spine 版本": "4.2.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/5.0/loading_debris_down"
+}

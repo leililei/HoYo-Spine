@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_KaWei_05_May",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "KaWei_05_May"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/KaWei_05_May/KaWei_05_May.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/KaWei_05_May/KaWei_05_May.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/KaWei_05_May/KaWei_05_May.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/KaWei_05_May/KaWei_05_May.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/KaWei_05_May/KaWei_05_May.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/KaWei_05_May/KaWei_05_May.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/KaWei_05_May",
+    "Spine 版本": "4.1.24",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/KaWei_05_May"
+}

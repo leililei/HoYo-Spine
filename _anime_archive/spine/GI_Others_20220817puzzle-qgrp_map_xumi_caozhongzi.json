@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20220817puzzle-qgrp_map_xumi_caozhongzi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "map_xumi_caozhongzi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_xumi_caozhongzi/map_xumi_caozhongzi.png",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_xumi_caozhongzi/map_xumi_caozhongzi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_xumi_caozhongzi/map_xumi_caozhongzi.json",
+      "atlas_uri": "GI/Others/20220817puzzle-qgrp/map_xumi_caozhongzi/map_xumi_caozhongzi.atlas",
+      "texture_uris": [
+        "GI/Others/20220817puzzle-qgrp/map_xumi_caozhongzi/map_xumi_caozhongzi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.64",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_xumi_caozhongzi/map_xumi_caozhongzi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20220817puzzle-qgrp/map_xumi_caozhongzi",
+    "Spine 版本": "4.0.64",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20220817puzzle-qgrp/map_xumi_caozhongzi"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "GI_Others_e20221221novel-mf6wnm_middle_bartable",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "middle_bartable"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221221novel-mf6wnm/middle_bartable/middle_bartable.png",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/middle_bartable/middle_bartable.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221221novel-mf6wnm/middle_bartable/middle_bartable.json",
+      "atlas_uri": "GI/Others/e20221221novel-mf6wnm/middle_bartable/middle_bartable.atlas",
+      "texture_uris": [
+        "GI/Others/e20221221novel-mf6wnm/middle_bartable/middle_bartable.png",
+        "GI/Others/e20221221novel-mf6wnm/middle_bartable/middle_bartable_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/middle_bartable/middle_bartable.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221221novel-mf6wnm/middle_bartable",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221221novel-mf6wnm/middle_bartable"
+}

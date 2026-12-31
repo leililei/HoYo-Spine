@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20240301cb3test-yenmdu_win_jianping_cn",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "win_jianping_cn"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/win_jianping_cn/win_jianping_cn.png",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/win_jianping_cn/win_jianping_cn.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/win_jianping_cn/win_jianping_cn.json",
+      "atlas_uri": "ZZZ/Others/e20240301cb3test-yenmdu/win_jianping_cn/win_jianping_cn.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20240301cb3test-yenmdu/win_jianping_cn/win_jianping_cn.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/win_jianping_cn/win_jianping_cn.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20240301cb3test-yenmdu/win_jianping_cn",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20240301cb3test-yenmdu/win_jianping_cn"
+}

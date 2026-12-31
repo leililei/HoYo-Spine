@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_2.2_Spirit",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Spirit"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/2.2/Spirit/Spirit.png",
+      "thumbnail_uri": "SR/Preview/2.2/Spirit/Spirit.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/2.2/Spirit/Spirit.json",
+      "atlas_uri": "SR/Preview/2.2/Spirit/Spirit.atlas",
+      "texture_uris": [
+        "SR/Preview/2.2/Spirit/Spirit.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "SR/Preview/2.2/Spirit/Spirit.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/2.2/Spirit",
+    "Spine 版本": "4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/2.2/Spirit"
+}

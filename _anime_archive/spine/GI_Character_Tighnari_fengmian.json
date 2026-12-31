@@ -1,0 +1,34 @@
+{
+  "id": "GI_Character_Tighnari_fengmian",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "fengmian"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Tighnari/fengmian/fengmian.png",
+      "thumbnail_uri": "GI/Character/Tighnari/fengmian/fengmian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Tighnari/fengmian/fengmian.json",
+      "atlas_uri": "GI/Character/Tighnari/fengmian/fengmian.atlas",
+      "texture_uris": [
+        "GI/Character/Tighnari/fengmian/fengmian.png",
+        "GI/Character/Tighnari/fengmian/fengmian_2.png",
+        "GI/Character/Tighnari/fengmian/fengmian_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Tighnari/fengmian/fengmian.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Tighnari/fengmian",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Tighnari/fengmian"
+}

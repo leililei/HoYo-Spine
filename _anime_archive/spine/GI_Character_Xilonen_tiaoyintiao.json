@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xilonen_tiaoyintiao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "tiaoyintiao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xilonen/tiaoyintiao/tiaoyintiao.png",
+      "thumbnail_uri": "GI/Character/Xilonen/tiaoyintiao/tiaoyintiao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xilonen/tiaoyintiao/tiaoyintiao.json",
+      "atlas_uri": "GI/Character/Xilonen/tiaoyintiao/tiaoyintiao.atlas",
+      "texture_uris": [
+        "GI/Character/Xilonen/tiaoyintiao/tiaoyintiao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Character/Xilonen/tiaoyintiao/tiaoyintiao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xilonen/tiaoyintiao",
+    "Spine 版本": "4.2.36",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xilonen/tiaoyintiao"
+}

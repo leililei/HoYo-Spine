@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20221221novel-mf6wnm_middle_smoke",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "middle_smoke"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221221novel-mf6wnm/middle_smoke/middle_smoke.png",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/middle_smoke/middle_smoke.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221221novel-mf6wnm/middle_smoke/middle_smoke.json",
+      "atlas_uri": "GI/Others/e20221221novel-mf6wnm/middle_smoke/middle_smoke.atlas",
+      "texture_uris": [
+        "GI/Others/e20221221novel-mf6wnm/middle_smoke/middle_smoke.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/middle_smoke/middle_smoke.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221221novel-mf6wnm/middle_smoke",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221221novel-mf6wnm/middle_smoke"
+}

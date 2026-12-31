@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Lyney_loading_cat",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_cat"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Lyney/loading_cat/loading_cat.png",
+      "thumbnail_uri": "GI/Character/Lyney/loading_cat/loading_cat.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Lyney/loading_cat/loading_cat.json",
+      "atlas_uri": "GI/Character/Lyney/loading_cat/loading_cat.atlas",
+      "texture_uris": [
+        "GI/Character/Lyney/loading_cat/loading_cat.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Lyney/loading_cat/loading_cat.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Lyney/loading_cat",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Lyney/loading_cat"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Dehya_intro_zhangkai_book",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "intro_zhangkai_book"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Dehya/intro_zhangkai_book/intro_zhangkai_book.png",
+      "thumbnail_uri": "GI/Character/Dehya/intro_zhangkai_book/intro_zhangkai_book.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Dehya/intro_zhangkai_book/intro_zhangkai_book.json",
+      "atlas_uri": "GI/Character/Dehya/intro_zhangkai_book/intro_zhangkai_book.atlas",
+      "texture_uris": [
+        "GI/Character/Dehya/intro_zhangkai_book/intro_zhangkai_book.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.19",
+      "thumbnail_uri": "GI/Character/Dehya/intro_zhangkai_book/intro_zhangkai_book.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Dehya/intro_zhangkai_book",
+    "Spine 版本": "4.0-from-4.1.19",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Dehya/intro_zhangkai_book"
+}

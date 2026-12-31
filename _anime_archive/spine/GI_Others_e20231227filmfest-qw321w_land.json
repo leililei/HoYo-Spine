@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20231227filmfest-qw321w_land",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "land"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20231227filmfest-qw321w/land/land.png",
+      "thumbnail_uri": "GI/Others/e20231227filmfest-qw321w/land/land.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20231227filmfest-qw321w/land/land.json",
+      "atlas_uri": "GI/Others/e20231227filmfest-qw321w/land/land.atlas",
+      "texture_uris": [
+        "GI/Others/e20231227filmfest-qw321w/land/land.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Others/e20231227filmfest-qw321w/land/land.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20231227filmfest-qw321w/land",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20231227filmfest-qw321w/land"
+}

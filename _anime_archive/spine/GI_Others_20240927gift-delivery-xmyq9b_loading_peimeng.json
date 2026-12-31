@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20240927gift-delivery-xmyq9b_loading_peimeng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_peimeng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20240927gift-delivery-xmyq9b/loading_peimeng/loading_peimeng.png",
+      "thumbnail_uri": "GI/Others/20240927gift-delivery-xmyq9b/loading_peimeng/loading_peimeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20240927gift-delivery-xmyq9b/loading_peimeng/loading_peimeng.json",
+      "atlas_uri": "GI/Others/20240927gift-delivery-xmyq9b/loading_peimeng/loading_peimeng.atlas",
+      "texture_uris": [
+        "GI/Others/20240927gift-delivery-xmyq9b/loading_peimeng/loading_peimeng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Others/20240927gift-delivery-xmyq9b/loading_peimeng/loading_peimeng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20240927gift-delivery-xmyq9b/loading_peimeng",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20240927gift-delivery-xmyq9b/loading_peimeng"
+}

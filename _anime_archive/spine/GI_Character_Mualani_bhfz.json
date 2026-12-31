@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Mualani_bhfz",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "bhfz"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Mualani/bhfz/bhfz.png",
+      "thumbnail_uri": "GI/Character/Mualani/bhfz/bhfz.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Mualani/bhfz/bhfz.json",
+      "atlas_uri": "GI/Character/Mualani/bhfz/bhfz.atlas",
+      "texture_uris": [
+        "GI/Character/Mualani/bhfz/bhfz.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.35",
+      "thumbnail_uri": "GI/Character/Mualani/bhfz/bhfz.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Mualani/bhfz",
+    "Spine 版本": "4.2.35",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Mualani/bhfz"
+}

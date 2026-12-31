@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20230303spread_sy_L_tree",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "sy_L_tree"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20230303spread/sy_L_tree/sy_L_tree.png",
+      "thumbnail_uri": "HI3/e20230303spread/sy_L_tree/sy_L_tree.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20230303spread/sy_L_tree/sy_L_tree.json",
+      "atlas_uri": "HI3/e20230303spread/sy_L_tree/sy_L_tree.atlas",
+      "texture_uris": [
+        "HI3/e20230303spread/sy_L_tree/sy_L_tree.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.19",
+      "thumbnail_uri": "HI3/e20230303spread/sy_L_tree/sy_L_tree.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20230303spread/sy_L_tree",
+    "Spine 版本": "4.0-from-4.1.19",
+    "类型": "e20230303spread"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20230303spread/sy_L_tree"
+}

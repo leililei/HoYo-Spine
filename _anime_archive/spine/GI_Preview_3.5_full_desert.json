@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.5_full_desert",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "full_desert"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.5/full_desert/full_desert.png",
+      "thumbnail_uri": "GI/Preview/3.5/full_desert/full_desert.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.5/full_desert/full_desert.json",
+      "atlas_uri": "GI/Preview/3.5/full_desert/full_desert.atlas",
+      "texture_uris": [
+        "GI/Preview/3.5/full_desert/full_desert.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Preview/3.5/full_desert/full_desert.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.5/full_desert",
+    "Spine 版本": "4.1.17",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.5/full_desert"
+}

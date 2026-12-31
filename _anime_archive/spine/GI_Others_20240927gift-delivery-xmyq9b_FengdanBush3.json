@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20240927gift-delivery-xmyq9b_FengdanBush3",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "FengdanBush3"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20240927gift-delivery-xmyq9b/FengdanBush3/FengdanBush3.png",
+      "thumbnail_uri": "GI/Others/20240927gift-delivery-xmyq9b/FengdanBush3/FengdanBush3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20240927gift-delivery-xmyq9b/FengdanBush3/FengdanBush3.json",
+      "atlas_uri": "GI/Others/20240927gift-delivery-xmyq9b/FengdanBush3/FengdanBush3.atlas",
+      "texture_uris": [
+        "GI/Others/20240927gift-delivery-xmyq9b/FengdanBush3/FengdanBush3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Others/20240927gift-delivery-xmyq9b/FengdanBush3/FengdanBush3.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20240927gift-delivery-xmyq9b/FengdanBush3",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20240927gift-delivery-xmyq9b/FengdanBush3"
+}

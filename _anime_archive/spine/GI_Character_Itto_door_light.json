@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Itto_door_light",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "door_light"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Itto/door_light/door_light.png",
+      "thumbnail_uri": "GI/Character/Itto/door_light/door_light.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Itto/door_light/door_light.json",
+      "atlas_uri": "GI/Character/Itto/door_light/door_light.atlas",
+      "texture_uris": [
+        "GI/Character/Itto/door_light/door_light.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Itto/door_light/door_light.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Itto/door_light",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Itto/door_light"
+}

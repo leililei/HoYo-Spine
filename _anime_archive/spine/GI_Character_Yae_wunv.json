@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Yae_wunv",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "wunv"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Yae/wunv/wunv.png",
+      "thumbnail_uri": "GI/Character/Yae/wunv/wunv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Yae/wunv/wunv.json",
+      "atlas_uri": "GI/Character/Yae/wunv/wunv.atlas",
+      "texture_uris": [
+        "GI/Character/Yae/wunv/wunv.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Yae/wunv/wunv.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Yae/wunv",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Yae/wunv"
+}

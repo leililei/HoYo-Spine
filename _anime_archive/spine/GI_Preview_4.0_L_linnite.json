@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.0_L_linnite",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "L_linnite"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.0/L_linnite/L_linnite.png",
+      "thumbnail_uri": "GI/Preview/4.0/L_linnite/L_linnite.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.0/L_linnite/L_linnite.json",
+      "atlas_uri": "GI/Preview/4.0/L_linnite/L_linnite.atlas",
+      "texture_uris": [
+        "GI/Preview/4.0/L_linnite/L_linnite.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Preview/4.0/L_linnite/L_linnite.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.0/L_linnite",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.0/L_linnite"
+}

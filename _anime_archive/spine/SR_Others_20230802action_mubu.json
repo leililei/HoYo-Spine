@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_20230802action_mubu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "mubu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/20230802action/mubu/mubu.png",
+      "thumbnail_uri": "SR/Others/20230802action/mubu/mubu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/20230802action/mubu/mubu.json",
+      "atlas_uri": "SR/Others/20230802action/mubu/mubu.atlas",
+      "texture_uris": [
+        "SR/Others/20230802action/mubu/mubu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "SR/Others/20230802action/mubu/mubu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/20230802action/mubu",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/20230802action/mubu"
+}

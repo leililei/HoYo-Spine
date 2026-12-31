@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Lyney_paimeng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "paimeng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Lyney/paimeng/paimeng.png",
+      "thumbnail_uri": "GI/Character/Lyney/paimeng/paimeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Lyney/paimeng/paimeng.json",
+      "atlas_uri": "GI/Character/Lyney/paimeng/paimeng.atlas",
+      "texture_uris": [
+        "GI/Character/Lyney/paimeng/paimeng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Character/Lyney/paimeng/paimeng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Lyney/paimeng",
+    "Spine 版本": "4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Lyney/paimeng"
+}

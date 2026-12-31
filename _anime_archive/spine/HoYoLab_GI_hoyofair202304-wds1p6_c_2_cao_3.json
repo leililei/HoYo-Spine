@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_hoyofair202304-wds1p6_c_2_cao_3",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "c_2_cao_3"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/hoyofair202304-wds1p6/c_2_cao_3/c_2_cao_3.png",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202304-wds1p6/c_2_cao_3/c_2_cao_3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/hoyofair202304-wds1p6/c_2_cao_3/c_2_cao_3.json",
+      "atlas_uri": "HoYoLab/GI/hoyofair202304-wds1p6/c_2_cao_3/c_2_cao_3.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/hoyofair202304-wds1p6/c_2_cao_3/c_2_cao_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.19",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202304-wds1p6/c_2_cao_3/c_2_cao_3.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/hoyofair202304-wds1p6/c_2_cao_3",
+    "Spine 版本": "4.0-from-4.1.19",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/hoyofair202304-wds1p6/c_2_cao_3"
+}

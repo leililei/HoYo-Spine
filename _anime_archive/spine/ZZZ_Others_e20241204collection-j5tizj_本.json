@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20241204collection-j5tizj_本",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "本"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E6%9C%AC/%E6%9C%AC.png",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E6%9C%AC/%E6%9C%AC.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E6%9C%AC/%E6%9C%AC.json",
+      "atlas_uri": "ZZZ/Others/e20241204collection-j5tizj/%E6%9C%AC/%E6%9C%AC.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20241204collection-j5tizj/%E6%9C%AC/%E6%9C%AC.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.37",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E6%9C%AC/%E6%9C%AC.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20241204collection-j5tizj/本",
+    "Spine 版本": "4.2.37",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20241204collection-j5tizj/%E6%9C%AC"
+}

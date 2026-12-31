@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Furina_index_caihong",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_caihong"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Furina/index_caihong/index_caihong.png",
+      "thumbnail_uri": "GI/Character/Furina/index_caihong/index_caihong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Furina/index_caihong/index_caihong.json",
+      "atlas_uri": "GI/Character/Furina/index_caihong/index_caihong.atlas",
+      "texture_uris": [
+        "GI/Character/Furina/index_caihong/index_caihong.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Furina/index_caihong/index_caihong.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Furina/index_caihong",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Furina/index_caihong"
+}

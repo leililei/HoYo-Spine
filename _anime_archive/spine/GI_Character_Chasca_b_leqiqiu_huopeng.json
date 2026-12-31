@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chasca_b_leqiqiu_huopeng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "b_leqiqiu_huopeng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chasca/b_leqiqiu_huopeng/b_leqiqiu_huopeng.png",
+      "thumbnail_uri": "GI/Character/Chasca/b_leqiqiu_huopeng/b_leqiqiu_huopeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chasca/b_leqiqiu_huopeng/b_leqiqiu_huopeng.json",
+      "atlas_uri": "GI/Character/Chasca/b_leqiqiu_huopeng/b_leqiqiu_huopeng.atlas",
+      "texture_uris": [
+        "GI/Character/Chasca/b_leqiqiu_huopeng/b_leqiqiu_huopeng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Character/Chasca/b_leqiqiu_huopeng/b_leqiqiu_huopeng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chasca/b_leqiqiu_huopeng",
+    "Spine 版本": "4.2.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chasca/b_leqiqiu_huopeng"
+}

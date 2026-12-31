@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Mualani_loading_bar",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_bar"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Mualani/loading_bar/loading_bar.png",
+      "thumbnail_uri": "GI/Character/Mualani/loading_bar/loading_bar.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Mualani/loading_bar/loading_bar.json",
+      "atlas_uri": "GI/Character/Mualani/loading_bar/loading_bar.atlas",
+      "texture_uris": [
+        "GI/Character/Mualani/loading_bar/loading_bar.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Character/Mualani/loading_bar/loading_bar.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Mualani/loading_bar",
+    "Spine 版本": "4.2.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Mualani/loading_bar"
+}

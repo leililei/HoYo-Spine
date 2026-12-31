@@ -1,0 +1,33 @@
+{
+  "id": "SR_Home_3.8_dali",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "dali"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/3.8/dali/dali.png",
+      "thumbnail_uri": "SR/Home/3.8/dali/dali.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/3.8/dali/dali.json",
+      "atlas_uri": "SR/Home/3.8/dali/dali.atlas",
+      "texture_uris": [
+        "SR/Home/3.8/dali/dali.png",
+        "SR/Home/3.8/dali/dali_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Home/3.8/dali/dali.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/3.8/dali",
+    "Spine 版本": "4.2.43",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/3.8/dali"
+}

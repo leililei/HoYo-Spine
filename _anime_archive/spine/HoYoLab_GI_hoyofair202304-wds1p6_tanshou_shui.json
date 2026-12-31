@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_hoyofair202304-wds1p6_tanshou_shui",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "tanshou_shui"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/hoyofair202304-wds1p6/tanshou_shui/tanshou_shui.png",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202304-wds1p6/tanshou_shui/tanshou_shui.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/hoyofair202304-wds1p6/tanshou_shui/tanshou_shui.json",
+      "atlas_uri": "HoYoLab/GI/hoyofair202304-wds1p6/tanshou_shui/tanshou_shui.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/hoyofair202304-wds1p6/tanshou_shui/tanshou_shui.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.19",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202304-wds1p6/tanshou_shui/tanshou_shui.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/hoyofair202304-wds1p6/tanshou_shui",
+    "Spine 版本": "4.0-from-4.1.19",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/hoyofair202304-wds1p6/tanshou_shui"
+}

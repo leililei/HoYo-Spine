@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.2_shuicao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "shuicao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.2/shuicao/shuicao.png",
+      "thumbnail_uri": "GI/Preview/4.2/shuicao/shuicao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.2/shuicao/shuicao.json",
+      "atlas_uri": "GI/Preview/4.2/shuicao/shuicao.atlas",
+      "texture_uris": [
+        "GI/Preview/4.2/shuicao/shuicao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Preview/4.2/shuicao/shuicao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.2/shuicao",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.2/shuicao"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.6_role_niao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "role_niao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.6/role_niao/role_niao.png",
+      "thumbnail_uri": "GI/Preview/4.6/role_niao/role_niao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.6/role_niao/role_niao.json",
+      "atlas_uri": "GI/Preview/4.6/role_niao/role_niao.atlas",
+      "texture_uris": [
+        "GI/Preview/4.6/role_niao/role_niao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Preview/4.6/role_niao/role_niao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.6/role_niao",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.6/role_niao"
+}

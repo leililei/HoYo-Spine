@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_epiaol0820v2_chuan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "chuan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/epiaol0820v2/chuan/chuan.png",
+      "thumbnail_uri": "HoYoLab/BBS/epiaol0820v2/chuan/chuan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/epiaol0820v2/chuan/chuan.json",
+      "atlas_uri": "HoYoLab/BBS/epiaol0820v2/chuan/chuan.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/epiaol0820v2/chuan/chuan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HoYoLab/BBS/epiaol0820v2/chuan/chuan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/epiaol0820v2/chuan",
+    "Spine 版本": "4.0.33",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/epiaol0820v2/chuan"
+}

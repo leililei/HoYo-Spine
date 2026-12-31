@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250928review-u3t1cg_104_ying_npc",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "104_ying_npc"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250928review-u3t1cg/104_ying_npc/104_ying_npc.png",
+      "thumbnail_uri": "GI/Others/e20250928review-u3t1cg/104_ying_npc/104_ying_npc.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250928review-u3t1cg/104_ying_npc/104_ying_npc.json",
+      "atlas_uri": "GI/Others/e20250928review-u3t1cg/104_ying_npc/104_ying_npc.atlas",
+      "texture_uris": [
+        "GI/Others/e20250928review-u3t1cg/104_ying_npc/104_ying_npc.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20250928review-u3t1cg/104_ying_npc/104_ying_npc.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250928review-u3t1cg/104_ying_npc",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250928review-u3t1cg/104_ying_npc"
+}

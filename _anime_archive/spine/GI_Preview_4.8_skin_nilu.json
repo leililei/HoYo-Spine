@@ -1,0 +1,33 @@
+{
+  "id": "GI_Preview_4.8_skin_nilu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "skin_nilu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.8/skin_nilu/skin_nilu.png",
+      "thumbnail_uri": "GI/Preview/4.8/skin_nilu/skin_nilu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.8/skin_nilu/skin_nilu.json",
+      "atlas_uri": "GI/Preview/4.8/skin_nilu/skin_nilu.atlas",
+      "texture_uris": [
+        "GI/Preview/4.8/skin_nilu/skin_nilu.png",
+        "GI/Preview/4.8/skin_nilu/skin_nilu_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Preview/4.8/skin_nilu/skin_nilu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.8/skin_nilu",
+    "Spine 版本": "4.2.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.8/skin_nilu"
+}

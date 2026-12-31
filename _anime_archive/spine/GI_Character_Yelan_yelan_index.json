@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Yelan_yelan_index",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yelan_index"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Yelan/yelan_index/yelan_index.png",
+      "thumbnail_uri": "GI/Character/Yelan/yelan_index/yelan_index.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Yelan/yelan_index/yelan_index.json",
+      "atlas_uri": "GI/Character/Yelan/yelan_index/yelan_index.atlas",
+      "texture_uris": [
+        "GI/Character/Yelan/yelan_index/yelan_index.png",
+        "GI/Character/Yelan/yelan_index/yelan_index_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Yelan/yelan_index/yelan_index.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Yelan/yelan_index",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Yelan/yelan_index"
+}

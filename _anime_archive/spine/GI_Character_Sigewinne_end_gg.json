@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Sigewinne_end_gg",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "end_gg"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Sigewinne/end_gg/end_gg.png",
+      "thumbnail_uri": "GI/Character/Sigewinne/end_gg/end_gg.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Sigewinne/end_gg/end_gg.json",
+      "atlas_uri": "GI/Character/Sigewinne/end_gg/end_gg.atlas",
+      "texture_uris": [
+        "GI/Character/Sigewinne/end_gg/end_gg.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "GI/Character/Sigewinne/end_gg/end_gg.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Sigewinne/end_gg",
+    "Spine 版本": "4.2.20",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Sigewinne/end_gg"
+}

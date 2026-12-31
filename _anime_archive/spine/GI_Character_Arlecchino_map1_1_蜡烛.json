@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Arlecchino_map1_1_蜡烛",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "map1_1_蜡烛"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Arlecchino/map1_1_%E8%9C%A1%E7%83%9B/map1_1_%E8%9C%A1%E7%83%9B.png",
+      "thumbnail_uri": "GI/Character/Arlecchino/map1_1_%E8%9C%A1%E7%83%9B/map1_1_%E8%9C%A1%E7%83%9B.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Arlecchino/map1_1_%E8%9C%A1%E7%83%9B/map1_1_%E8%9C%A1%E7%83%9B.json",
+      "atlas_uri": "GI/Character/Arlecchino/map1_1_%E8%9C%A1%E7%83%9B/map1_1_%E8%9C%A1%E7%83%9B.atlas",
+      "texture_uris": [
+        "GI/Character/Arlecchino/map1_1_%E8%9C%A1%E7%83%9B/map1_1_%E8%9C%A1%E7%83%9B.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Arlecchino/map1_1_%E8%9C%A1%E7%83%9B/map1_1_%E8%9C%A1%E7%83%9B.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Arlecchino/map1_1_蜡烛",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Arlecchino/map1_1_%E8%9C%A1%E7%83%9B"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "SR_Preview_2.3_ruanmei",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ruanmei"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/2.3/ruanmei/ruanmei.png",
+      "thumbnail_uri": "SR/Preview/2.3/ruanmei/ruanmei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/2.3/ruanmei/ruanmei.json",
+      "atlas_uri": "SR/Preview/2.3/ruanmei/ruanmei.atlas",
+      "texture_uris": [
+        "SR/Preview/2.3/ruanmei/ruanmei.png",
+        "SR/Preview/2.3/ruanmei/ruanmei_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "SR/Preview/2.3/ruanmei/ruanmei.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/2.3/ruanmei",
+    "Spine 版本": "4.2.20",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/2.3/ruanmei"
+}

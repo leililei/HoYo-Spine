@@ -1,0 +1,34 @@
+{
+  "id": "GI_Preview_2.2_tuoma",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "tuoma"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.2/tuoma/tuoma.png",
+      "thumbnail_uri": "GI/Preview/2.2/tuoma/tuoma.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.2/tuoma/tuoma.json",
+      "atlas_uri": "GI/Preview/2.2/tuoma/tuoma.atlas",
+      "texture_uris": [
+        "GI/Preview/2.2/tuoma/tuoma.png",
+        "GI/Preview/2.2/tuoma/tuoma_2.png",
+        "GI/Preview/2.2/tuoma/tuoma_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.17",
+      "thumbnail_uri": "GI/Preview/2.2/tuoma/tuoma.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.2/tuoma",
+    "Spine 版本": "4.0.17",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.2/tuoma"
+}

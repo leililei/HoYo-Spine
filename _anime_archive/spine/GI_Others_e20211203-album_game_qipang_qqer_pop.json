@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20211203-album_game_qipang_qqer_pop",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_qipang_qqer_pop"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20211203-album/game_qipang_qqer_pop/game_qipang_qqer_pop.png",
+      "thumbnail_uri": "GI/Others/e20211203-album/game_qipang_qqer_pop/game_qipang_qqer_pop.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20211203-album/game_qipang_qqer_pop/game_qipang_qqer_pop.json",
+      "atlas_uri": "GI/Others/e20211203-album/game_qipang_qqer_pop/game_qipang_qqer_pop.atlas",
+      "texture_uris": [
+        "GI/Others/e20211203-album/game_qipang_qqer_pop/game_qipang_qqer_pop.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20211203-album/game_qipang_qqer_pop/game_qipang_qqer_pop.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20211203-album/game_qipang_qqer_pop",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20211203-album/game_qipang_qqer_pop"
+}

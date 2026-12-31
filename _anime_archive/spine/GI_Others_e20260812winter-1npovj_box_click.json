@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20260812winter-1npovj_box_click",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "box_click"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20260812winter-1npovj/box_click/box_click.png",
+      "thumbnail_uri": "GI/Others/e20260812winter-1npovj/box_click/box_click.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20260812winter-1npovj/box_click/box_click.json",
+      "atlas_uri": "GI/Others/e20260812winter-1npovj/box_click/box_click.atlas",
+      "texture_uris": [
+        "GI/Others/e20260812winter-1npovj/box_click/box_click.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20260812winter-1npovj/box_click/box_click.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20260812winter-1npovj/box_click",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20260812winter-1npovj/box_click"
+}

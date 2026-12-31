@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250620skk-fboy94_p2_lian_L",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p2_lian_L"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250620skk-fboy94/p2_lian_L/p2_lian_L.png",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/p2_lian_L/p2_lian_L.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250620skk-fboy94/p2_lian_L/p2_lian_L.json",
+      "atlas_uri": "GI/Others/e20250620skk-fboy94/p2_lian_L/p2_lian_L.atlas",
+      "texture_uris": [
+        "GI/Others/e20250620skk-fboy94/p2_lian_L/p2_lian_L.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/p2_lian_L/p2_lian_L.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250620skk-fboy94/p2_lian_L",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250620skk-fboy94/p2_lian_L"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20251231reserve-ygor75_loading_pass",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_pass"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20251231reserve-ygor75/loading_pass/loading_pass.png",
+      "thumbnail_uri": "GI/Others/e20251231reserve-ygor75/loading_pass/loading_pass.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20251231reserve-ygor75/loading_pass/loading_pass.json",
+      "atlas_uri": "GI/Others/e20251231reserve-ygor75/loading_pass/loading_pass.atlas",
+      "texture_uris": [
+        "GI/Others/e20251231reserve-ygor75/loading_pass/loading_pass.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20251231reserve-ygor75/loading_pass/loading_pass.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20251231reserve-ygor75/loading_pass",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20251231reserve-ygor75/loading_pass"
+}

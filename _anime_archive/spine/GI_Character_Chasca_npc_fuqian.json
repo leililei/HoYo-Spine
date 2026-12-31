@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chasca_npc_fuqian",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "npc_fuqian"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chasca/npc_fuqian/npc_fuqian.png",
+      "thumbnail_uri": "GI/Character/Chasca/npc_fuqian/npc_fuqian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chasca/npc_fuqian/npc_fuqian.json",
+      "atlas_uri": "GI/Character/Chasca/npc_fuqian/npc_fuqian.atlas",
+      "texture_uris": [
+        "GI/Character/Chasca/npc_fuqian/npc_fuqian.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Character/Chasca/npc_fuqian/npc_fuqian.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chasca/npc_fuqian",
+    "Spine 版本": "4.2.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chasca/npc_fuqian"
+}

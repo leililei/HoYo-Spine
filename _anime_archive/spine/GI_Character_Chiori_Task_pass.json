@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chiori_Task_pass",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Task_pass"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chiori/Task_pass/Task_pass.png",
+      "thumbnail_uri": "GI/Character/Chiori/Task_pass/Task_pass.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chiori/Task_pass/Task_pass.json",
+      "atlas_uri": "GI/Character/Chiori/Task_pass/Task_pass.atlas",
+      "texture_uris": [
+        "GI/Character/Chiori/Task_pass/Task_pass.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1-from-4.2.27-beta",
+      "thumbnail_uri": "GI/Character/Chiori/Task_pass/Task_pass.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chiori/Task_pass",
+    "Spine 版本": "4.0-from-4.1-from-4.2.27-beta",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chiori/Task_pass"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_1.5_jian",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "jian"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/1.5/jian/jian.png",
+      "thumbnail_uri": "GI/Preview/1.5/jian/jian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/1.5/jian/jian.json",
+      "atlas_uri": "GI/Preview/1.5/jian/jian.atlas",
+      "texture_uris": [
+        "GI/Preview/1.5/jian/jian.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Preview/1.5/jian/jian.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/1.5/jian",
+    "Spine 版本": "3.8.99",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/1.5/jian"
+}

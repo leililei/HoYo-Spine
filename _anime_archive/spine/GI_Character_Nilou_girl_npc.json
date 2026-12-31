@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Nilou_girl_npc",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "girl_npc"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Nilou/girl_npc/girl_npc.png",
+      "thumbnail_uri": "GI/Character/Nilou/girl_npc/girl_npc.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Nilou/girl_npc/girl_npc.json",
+      "atlas_uri": "GI/Character/Nilou/girl_npc/girl_npc.atlas",
+      "texture_uris": [
+        "GI/Character/Nilou/girl_npc/girl_npc.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Nilou/girl_npc/girl_npc.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Nilou/girl_npc",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Nilou/girl_npc"
+}

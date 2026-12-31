@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20210421-homeland_zhiw",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "zhiw"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20210421-homeland/zhiw/zhiw.png",
+      "thumbnail_uri": "GI/Others/e20210421-homeland/zhiw/zhiw.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20210421-homeland/zhiw/zhiw.json",
+      "atlas_uri": "GI/Others/e20210421-homeland/zhiw/zhiw.atlas",
+      "texture_uris": [
+        "GI/Others/e20210421-homeland/zhiw/zhiw.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Others/e20210421-homeland/zhiw/zhiw.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20210421-homeland/zhiw",
+    "Spine 版本": "3.8.99",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20210421-homeland/zhiw"
+}

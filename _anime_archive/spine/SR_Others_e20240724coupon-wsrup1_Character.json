@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240724coupon-wsrup1_Character",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Character"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240724coupon-wsrup1/Character/Character.png",
+      "thumbnail_uri": "SR/Others/e20240724coupon-wsrup1/Character/Character.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240724coupon-wsrup1/Character/Character.json",
+      "atlas_uri": "SR/Others/e20240724coupon-wsrup1/Character/Character.atlas",
+      "texture_uris": [
+        "SR/Others/e20240724coupon-wsrup1/Character/Character.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.22",
+      "thumbnail_uri": "SR/Others/e20240724coupon-wsrup1/Character/Character.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240724coupon-wsrup1/Character",
+    "Spine 版本": "4.2.22",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240724coupon-wsrup1/Character"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "GI_Preview_3.0_qianjin",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "qianjin"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.0/qianjin/qianjin.png",
+      "thumbnail_uri": "GI/Preview/3.0/qianjin/qianjin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.0/qianjin/qianjin.json",
+      "atlas_uri": "GI/Preview/3.0/qianjin/qianjin.atlas",
+      "texture_uris": [
+        "GI/Preview/3.0/qianjin/qianjin.png",
+        "GI/Preview/3.0/qianjin/qianjin_2.png",
+        "GI/Preview/3.0/qianjin/qianjin_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/3.0/qianjin/qianjin.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.0/qianjin",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.0/qianjin"
+}

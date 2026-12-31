@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20220817puzzle-qgrp_map_xumi_shuisilemu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "map_xumi_shuisilemu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_xumi_shuisilemu/map_xumi_shuisilemu.png",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_xumi_shuisilemu/map_xumi_shuisilemu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_xumi_shuisilemu/map_xumi_shuisilemu.json",
+      "atlas_uri": "GI/Others/20220817puzzle-qgrp/map_xumi_shuisilemu/map_xumi_shuisilemu.atlas",
+      "texture_uris": [
+        "GI/Others/20220817puzzle-qgrp/map_xumi_shuisilemu/map_xumi_shuisilemu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_xumi_shuisilemu/map_xumi_shuisilemu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20220817puzzle-qgrp/map_xumi_shuisilemu",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20220817puzzle-qgrp/map_xumi_shuisilemu"
+}

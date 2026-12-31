@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_4.2_Shenli_LingRen",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Shenli_LingRen"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/4.2/Shenli_LingRen/Shenli_LingRen.png",
+      "thumbnail_uri": "GI/Home/4.2/Shenli_LingRen/Shenli_LingRen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/4.2/Shenli_LingRen/Shenli_LingRen.json",
+      "atlas_uri": "GI/Home/4.2/Shenli_LingRen/Shenli_LingRen.atlas",
+      "texture_uris": [
+        "GI/Home/4.2/Shenli_LingRen/Shenli_LingRen.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.64",
+      "thumbnail_uri": "GI/Home/4.2/Shenli_LingRen/Shenli_LingRen.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/4.2/Shenli_LingRen",
+    "Spine 版本": "4.0.64",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/4.2/Shenli_LingRen"
+}

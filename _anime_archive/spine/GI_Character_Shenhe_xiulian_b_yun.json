@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Shenhe_xiulian_b_yun",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xiulian_b_yun"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Shenhe/xiulian_b_yun/xiulian_b_yun.png",
+      "thumbnail_uri": "GI/Character/Shenhe/xiulian_b_yun/xiulian_b_yun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Shenhe/xiulian_b_yun/xiulian_b_yun.json",
+      "atlas_uri": "GI/Character/Shenhe/xiulian_b_yun/xiulian_b_yun.atlas",
+      "texture_uris": [
+        "GI/Character/Shenhe/xiulian_b_yun/xiulian_b_yun.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Shenhe/xiulian_b_yun/xiulian_b_yun.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Shenhe/xiulian_b_yun",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Shenhe/xiulian_b_yun"
+}

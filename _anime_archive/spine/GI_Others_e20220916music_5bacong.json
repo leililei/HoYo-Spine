@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220916music_5bacong",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "5bacong"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220916music/5bacong/5bacong.png",
+      "thumbnail_uri": "GI/Others/e20220916music/5bacong/5bacong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220916music/5bacong/5bacong.json",
+      "atlas_uri": "GI/Others/e20220916music/5bacong/5bacong.atlas",
+      "texture_uris": [
+        "GI/Others/e20220916music/5bacong/5bacong.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220916music/5bacong/5bacong.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220916music/5bacong",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220916music/5bacong"
+}

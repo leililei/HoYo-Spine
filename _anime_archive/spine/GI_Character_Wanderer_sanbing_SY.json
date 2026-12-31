@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Wanderer_sanbing_SY",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "sanbing_SY"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Wanderer/sanbing_SY/sanbing_SY.png",
+      "thumbnail_uri": "GI/Character/Wanderer/sanbing_SY/sanbing_SY.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Wanderer/sanbing_SY/sanbing_SY.json",
+      "atlas_uri": "GI/Character/Wanderer/sanbing_SY/sanbing_SY.atlas",
+      "texture_uris": [
+        "GI/Character/Wanderer/sanbing_SY/sanbing_SY.png",
+        "GI/Character/Wanderer/sanbing_SY/sanbing_SY_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.64",
+      "thumbnail_uri": "GI/Character/Wanderer/sanbing_SY/sanbing_SY.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Wanderer/sanbing_SY",
+    "Spine 版本": "4.0.64",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Wanderer/sanbing_SY"
+}

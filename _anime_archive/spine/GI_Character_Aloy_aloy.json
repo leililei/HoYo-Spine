@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Aloy_aloy",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "aloy"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Aloy/aloy/aloy.png",
+      "thumbnail_uri": "GI/Character/Aloy/aloy/aloy.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Aloy/aloy/aloy.json",
+      "atlas_uri": "GI/Character/Aloy/aloy/aloy.atlas",
+      "texture_uris": [
+        "GI/Character/Aloy/aloy/aloy.png",
+        "GI/Character/Aloy/aloy/aloy_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Aloy/aloy/aloy.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Aloy/aloy",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Aloy/aloy"
+}

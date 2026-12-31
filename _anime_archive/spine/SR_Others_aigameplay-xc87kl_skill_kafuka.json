@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_aigameplay-xc87kl_skill_kafuka",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "skill_kafuka"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/aigameplay-xc87kl/skill_kafuka/skill_kafuka.png",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/skill_kafuka/skill_kafuka.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/aigameplay-xc87kl/skill_kafuka/skill_kafuka.json",
+      "atlas_uri": "SR/Others/aigameplay-xc87kl/skill_kafuka/skill_kafuka.atlas",
+      "texture_uris": [
+        "SR/Others/aigameplay-xc87kl/skill_kafuka/skill_kafuka.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/skill_kafuka/skill_kafuka.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/aigameplay-xc87kl/skill_kafuka",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/aigameplay-xc87kl/skill_kafuka"
+}

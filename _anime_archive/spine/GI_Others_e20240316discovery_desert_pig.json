@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240316discovery_desert_pig",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "desert_pig"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240316discovery/desert_pig/desert_pig.png",
+      "thumbnail_uri": "GI/Others/e20240316discovery/desert_pig/desert_pig.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240316discovery/desert_pig/desert_pig.json",
+      "atlas_uri": "GI/Others/e20240316discovery/desert_pig/desert_pig.atlas",
+      "texture_uris": [
+        "GI/Others/e20240316discovery/desert_pig/desert_pig.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.25-beta",
+      "thumbnail_uri": "GI/Others/e20240316discovery/desert_pig/desert_pig.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240316discovery/desert_pig",
+    "Spine 版本": "4.2.25-beta",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240316discovery/desert_pig"
+}

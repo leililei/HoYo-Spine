@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240426anniversary-so6swc_p6_peipei",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p6_peipei"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240426anniversary-so6swc/p6_peipei/p6_peipei.png",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/p6_peipei/p6_peipei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240426anniversary-so6swc/p6_peipei/p6_peipei.json",
+      "atlas_uri": "SR/Others/e20240426anniversary-so6swc/p6_peipei/p6_peipei.atlas",
+      "texture_uris": [
+        "SR/Others/e20240426anniversary-so6swc/p6_peipei/p6_peipei.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1-from-4.2.65-beta",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/p6_peipei/p6_peipei.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240426anniversary-so6swc/p6_peipei",
+    "Spine 版本": "4.0-from-4.1-from-4.2.65-beta",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240426anniversary-so6swc/p6_peipei"
+}

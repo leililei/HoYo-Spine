@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20221125aranara_building",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "building"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221125aranara/building/building.png",
+      "thumbnail_uri": "GI/Others/e20221125aranara/building/building.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221125aranara/building/building.json",
+      "atlas_uri": "GI/Others/e20221125aranara/building/building.atlas",
+      "texture_uris": [
+        "GI/Others/e20221125aranara/building/building.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20221125aranara/building/building.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221125aranara/building",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221125aranara/building"
+}

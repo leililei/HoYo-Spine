@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_ys73preview7dlgjw_loading_guazui_d",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_guazui_d"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/ys73preview7dlgjw/loading_guazui_d/loading_guazui_d.png",
+      "thumbnail_uri": "GI/Others/ys73preview7dlgjw/loading_guazui_d/loading_guazui_d.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/ys73preview7dlgjw/loading_guazui_d/loading_guazui_d.json",
+      "atlas_uri": "GI/Others/ys73preview7dlgjw/loading_guazui_d/loading_guazui_d.atlas",
+      "texture_uris": [
+        "GI/Others/ys73preview7dlgjw/loading_guazui_d/loading_guazui_d.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/ys73preview7dlgjw/loading_guazui_d/loading_guazui_d.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/ys73preview7dlgjw/loading_guazui_d",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/ys73preview7dlgjw/loading_guazui_d"
+}

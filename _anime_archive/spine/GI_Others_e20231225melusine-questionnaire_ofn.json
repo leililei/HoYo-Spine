@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20231225melusine-questionnaire_ofn",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ofn"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20231225melusine-questionnaire/ofn/ofn.png",
+      "thumbnail_uri": "GI/Others/e20231225melusine-questionnaire/ofn/ofn.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20231225melusine-questionnaire/ofn/ofn.json",
+      "atlas_uri": "GI/Others/e20231225melusine-questionnaire/ofn/ofn.atlas",
+      "texture_uris": [
+        "GI/Others/e20231225melusine-questionnaire/ofn/ofn.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Others/e20231225melusine-questionnaire/ofn/ofn.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20231225melusine-questionnaire/ofn",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20231225melusine-questionnaire/ofn"
+}

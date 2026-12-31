@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_2.4_WebYunLi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "WebYunLi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/2.4/WebYunLi/WebYunLi.png",
+      "thumbnail_uri": "SR/Preview/2.4/WebYunLi/WebYunLi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/2.4/WebYunLi/WebYunLi.json",
+      "atlas_uri": "SR/Preview/2.4/WebYunLi/WebYunLi.atlas",
+      "texture_uris": [
+        "SR/Preview/2.4/WebYunLi/WebYunLi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Preview/2.4/WebYunLi/WebYunLi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/2.4/WebYunLi",
+    "Spine 版本": "4.2.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/2.4/WebYunLi"
+}

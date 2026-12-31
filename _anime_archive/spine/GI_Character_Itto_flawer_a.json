@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Itto_flawer_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "flawer_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Itto/flawer_a/flawer_a.png",
+      "thumbnail_uri": "GI/Character/Itto/flawer_a/flawer_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Itto/flawer_a/flawer_a.json",
+      "atlas_uri": "GI/Character/Itto/flawer_a/flawer_a.atlas",
+      "texture_uris": [
+        "GI/Character/Itto/flawer_a/flawer_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Itto/flawer_a/flawer_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Itto/flawer_a",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Itto/flawer_a"
+}

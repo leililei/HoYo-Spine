@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_2.8_DLUK",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "DLUK"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.8/DLUK/DLUK.png",
+      "thumbnail_uri": "GI/Preview/2.8/DLUK/DLUK.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.8/DLUK/DLUK.json",
+      "atlas_uri": "GI/Preview/2.8/DLUK/DLUK.atlas",
+      "texture_uris": [
+        "GI/Preview/2.8/DLUK/DLUK.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/2.8/DLUK/DLUK.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.8/DLUK",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.8/DLUK"
+}

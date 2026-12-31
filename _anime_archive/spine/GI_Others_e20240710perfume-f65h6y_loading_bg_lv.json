@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240710perfume-f65h6y_loading_bg_lv",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_bg_lv"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240710perfume-f65h6y/loading_bg_lv/loading_bg_lv.png",
+      "thumbnail_uri": "GI/Others/e20240710perfume-f65h6y/loading_bg_lv/loading_bg_lv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240710perfume-f65h6y/loading_bg_lv/loading_bg_lv.json",
+      "atlas_uri": "GI/Others/e20240710perfume-f65h6y/loading_bg_lv/loading_bg_lv.atlas",
+      "texture_uris": [
+        "GI/Others/e20240710perfume-f65h6y/loading_bg_lv/loading_bg_lv.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.29",
+      "thumbnail_uri": "GI/Others/e20240710perfume-f65h6y/loading_bg_lv/loading_bg_lv.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240710perfume-f65h6y/loading_bg_lv",
+    "Spine 版本": "4.2.29",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240710perfume-f65h6y/loading_bg_lv"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20230724music_loading_hd",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_hd"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20230724music/loading_hd/loading_hd.png",
+      "thumbnail_uri": "HI3/e20230724music/loading_hd/loading_hd.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20230724music/loading_hd/loading_hd.json",
+      "atlas_uri": "HI3/e20230724music/loading_hd/loading_hd.atlas",
+      "texture_uris": [
+        "HI3/e20230724music/loading_hd/loading_hd.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "HI3/e20230724music/loading_hd/loading_hd.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20230724music/loading_hd",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "e20230724music"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20230724music/loading_hd"
+}

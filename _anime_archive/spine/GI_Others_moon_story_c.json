@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_moon_story_c",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "story_c"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/moon/story_c/story_c.png",
+      "thumbnail_uri": "GI/Others/moon/story_c/story_c.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/moon/story_c/story_c.json",
+      "atlas_uri": "GI/Others/moon/story_c/story_c.atlas",
+      "texture_uris": [
+        "GI/Others/moon/story_c/story_c.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Others/moon/story_c/story_c.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/moon/story_c",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/moon/story_c"
+}

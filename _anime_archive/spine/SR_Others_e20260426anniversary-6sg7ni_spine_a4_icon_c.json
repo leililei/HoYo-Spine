@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20260426anniversary-6sg7ni_spine_a4_icon_c",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "a4_icon_c"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20260426anniversary-6sg7ni/spine/a4_icon_c/a4_icon_c.png",
+      "thumbnail_uri": "SR/Others/e20260426anniversary-6sg7ni/spine/a4_icon_c/a4_icon_c.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20260426anniversary-6sg7ni/spine/a4_icon_c/a4_icon_c.json",
+      "atlas_uri": "SR/Others/e20260426anniversary-6sg7ni/spine/a4_icon_c/a4_icon_c.atlas",
+      "texture_uris": [
+        "SR/Others/e20260426anniversary-6sg7ni/spine/a4_icon_c/a4_icon_c.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Others/e20260426anniversary-6sg7ni/spine/a4_icon_c/a4_icon_c.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20260426anniversary-6sg7ni/spine/a4_icon_c",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20260426anniversary-6sg7ni/spine/a4_icon_c"
+}

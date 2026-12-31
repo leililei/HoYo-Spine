@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_aigameplay-xc87kl_cardskill_fire",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "cardskill_fire"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/aigameplay-xc87kl/cardskill_fire/cardskill_fire.png",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/cardskill_fire/cardskill_fire.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/aigameplay-xc87kl/cardskill_fire/cardskill_fire.json",
+      "atlas_uri": "SR/Others/aigameplay-xc87kl/cardskill_fire/cardskill_fire.atlas",
+      "texture_uris": [
+        "SR/Others/aigameplay-xc87kl/cardskill_fire/cardskill_fire.png"
+      ],
+      "format": "json",
+      "spine_version": "4.3.26",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/cardskill_fire/cardskill_fire.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/aigameplay-xc87kl/cardskill_fire",
+    "Spine 版本": "4.3.26",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/aigameplay-xc87kl/cardskill_fire"
+}

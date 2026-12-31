@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220415travel-tq8y_ABD_B",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ABD_B"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220415travel-tq8y/ABD_B/ABD_B.png",
+      "thumbnail_uri": "GI/Others/e20220415travel-tq8y/ABD_B/ABD_B.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220415travel-tq8y/ABD_B/ABD_B.json",
+      "atlas_uri": "GI/Others/e20220415travel-tq8y/ABD_B/ABD_B.atlas",
+      "texture_uris": [
+        "GI/Others/e20220415travel-tq8y/ABD_B/ABD_B.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220415travel-tq8y/ABD_B/ABD_B.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220415travel-tq8y/ABD_B",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220415travel-tq8y/ABD_B"
+}

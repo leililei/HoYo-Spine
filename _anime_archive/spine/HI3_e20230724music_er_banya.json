@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20230724music_er_banya",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "er_banya"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20230724music/er_banya/er_banya.png",
+      "thumbnail_uri": "HI3/e20230724music/er_banya/er_banya.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20230724music/er_banya/er_banya.json",
+      "atlas_uri": "HI3/e20230724music/er_banya/er_banya.atlas",
+      "texture_uris": [
+        "HI3/e20230724music/er_banya/er_banya.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "HI3/e20230724music/er_banya/er_banya.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20230724music/er_banya",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "e20230724music"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20230724music/er_banya"
+}

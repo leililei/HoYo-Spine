@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_5.4_xigewen",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xigewen"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/5.4/xigewen/xigewen.png",
+      "thumbnail_uri": "GI/Home/5.4/xigewen/xigewen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/5.4/xigewen/xigewen.json",
+      "atlas_uri": "GI/Home/5.4/xigewen/xigewen.atlas",
+      "texture_uris": [
+        "GI/Home/5.4/xigewen/xigewen.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1-from-4.2.20",
+      "thumbnail_uri": "GI/Home/5.4/xigewen/xigewen.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/5.4/xigewen",
+    "Spine 版本": "4.0-from-4.1-from-4.2.20",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/5.4/xigewen"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240709jade-10ch0z_Jade_WithHeadXY",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Jade_WithHeadXY"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240709jade-10ch0z/Jade_WithHeadXY/Jade_WithHeadXY.png",
+      "thumbnail_uri": "SR/Others/e20240709jade-10ch0z/Jade_WithHeadXY/Jade_WithHeadXY.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240709jade-10ch0z/Jade_WithHeadXY/Jade_WithHeadXY.json",
+      "atlas_uri": "SR/Others/e20240709jade-10ch0z/Jade_WithHeadXY/Jade_WithHeadXY.atlas",
+      "texture_uris": [
+        "SR/Others/e20240709jade-10ch0z/Jade_WithHeadXY/Jade_WithHeadXY.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.32",
+      "thumbnail_uri": "SR/Others/e20240709jade-10ch0z/Jade_WithHeadXY/Jade_WithHeadXY.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240709jade-10ch0z/Jade_WithHeadXY",
+    "Spine 版本": "4.2.32",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240709jade-10ch0z/Jade_WithHeadXY"
+}

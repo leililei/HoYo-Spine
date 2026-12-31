@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chiori_g2_balloon",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "g2_balloon"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chiori/g2_balloon/g2_balloon.png",
+      "thumbnail_uri": "GI/Character/Chiori/g2_balloon/g2_balloon.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chiori/g2_balloon/g2_balloon.json",
+      "atlas_uri": "GI/Character/Chiori/g2_balloon/g2_balloon.atlas",
+      "texture_uris": [
+        "GI/Character/Chiori/g2_balloon/g2_balloon.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "GI/Character/Chiori/g2_balloon/g2_balloon.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chiori/g2_balloon",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chiori/g2_balloon"
+}

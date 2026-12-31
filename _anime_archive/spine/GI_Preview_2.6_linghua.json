@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_2.6_linghua",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "linghua"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.6/linghua/linghua.png",
+      "thumbnail_uri": "GI/Preview/2.6/linghua/linghua.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.6/linghua/linghua.json",
+      "atlas_uri": "GI/Preview/2.6/linghua/linghua.atlas",
+      "texture_uris": [
+        "GI/Preview/2.6/linghua/linghua.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/2.6/linghua/linghua.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.6/linghua",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.6/linghua"
+}

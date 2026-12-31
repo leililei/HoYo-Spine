@@ -1,0 +1,33 @@
+{
+  "id": "GI_Home_4.1_NWLT",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "NWLT"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/4.1/NWLT/NWLT.png",
+      "thumbnail_uri": "GI/Home/4.1/NWLT/NWLT.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/4.1/NWLT/NWLT.json",
+      "atlas_uri": "GI/Home/4.1/NWLT/NWLT.atlas",
+      "texture_uris": [
+        "GI/Home/4.1/NWLT/NWLT.png",
+        "GI/Home/4.1/NWLT/NWLT_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "GI/Home/4.1/NWLT/NWLT.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/4.1/NWLT",
+    "Spine 版本": "4.1.23",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/4.1/NWLT"
+}

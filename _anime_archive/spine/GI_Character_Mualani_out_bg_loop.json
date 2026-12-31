@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Mualani_out_bg_loop",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "out_bg_loop"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Mualani/out_bg_loop/out_bg_loop.png",
+      "thumbnail_uri": "GI/Character/Mualani/out_bg_loop/out_bg_loop.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Mualani/out_bg_loop/out_bg_loop.json",
+      "atlas_uri": "GI/Character/Mualani/out_bg_loop/out_bg_loop.atlas",
+      "texture_uris": [
+        "GI/Character/Mualani/out_bg_loop/out_bg_loop.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Character/Mualani/out_bg_loop/out_bg_loop.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Mualani/out_bg_loop",
+    "Spine 版本": "4.2.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Mualani/out_bg_loop"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_5.6_aikefei",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "aikefei"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/5.6/aikefei/aikefei.png",
+      "thumbnail_uri": "GI/Home/5.6/aikefei/aikefei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/5.6/aikefei/aikefei.json",
+      "atlas_uri": "GI/Home/5.6/aikefei/aikefei.atlas",
+      "texture_uris": [
+        "GI/Home/5.6/aikefei/aikefei.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "GI/Home/5.6/aikefei/aikefei.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/5.6/aikefei",
+    "Spine 版本": "4.2.40",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/5.6/aikefei"
+}

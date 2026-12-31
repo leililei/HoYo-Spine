@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Mualani_pop_win",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "pop_win"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Mualani/pop_win/pop_win.png",
+      "thumbnail_uri": "GI/Character/Mualani/pop_win/pop_win.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Mualani/pop_win/pop_win.json",
+      "atlas_uri": "GI/Character/Mualani/pop_win/pop_win.atlas",
+      "texture_uris": [
+        "GI/Character/Mualani/pop_win/pop_win.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Character/Mualani/pop_win/pop_win.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Mualani/pop_win",
+    "Spine 版本": "4.2.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Mualani/pop_win"
+}

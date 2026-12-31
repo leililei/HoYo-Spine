@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20230928anniversary-data_p2_xier",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p2_xier"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20230928anniversary-data/p2_xier/p2_xier.png",
+      "thumbnail_uri": "HI3/e20230928anniversary-data/p2_xier/p2_xier.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20230928anniversary-data/p2_xier/p2_xier.json",
+      "atlas_uri": "HI3/e20230928anniversary-data/p2_xier/p2_xier.atlas",
+      "texture_uris": [
+        "HI3/e20230928anniversary-data/p2_xier/p2_xier.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "HI3/e20230928anniversary-data/p2_xier/p2_xier.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20230928anniversary-data/p2_xier",
+    "Spine 版本": "4.1.23",
+    "类型": "e20230928anniversary-data"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20230928anniversary-data/p2_xier"
+}

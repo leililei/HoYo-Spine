@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_1.3_kv_jianzhu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_jianzhu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/1.3/kv_jianzhu/kv_jianzhu.png",
+      "thumbnail_uri": "SR/Preview/1.3/kv_jianzhu/kv_jianzhu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/1.3/kv_jianzhu/kv_jianzhu.json",
+      "atlas_uri": "SR/Preview/1.3/kv_jianzhu/kv_jianzhu.atlas",
+      "texture_uris": [
+        "SR/Preview/1.3/kv_jianzhu/kv_jianzhu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "SR/Preview/1.3/kv_jianzhu/kv_jianzhu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/1.3/kv_jianzhu",
+    "Spine 版本": "4.1.23",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/1.3/kv_jianzhu"
+}

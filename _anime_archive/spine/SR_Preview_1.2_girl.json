@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_1.2_girl",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "girl"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/1.2/girl/girl.png",
+      "thumbnail_uri": "SR/Preview/1.2/girl/girl.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/1.2/girl/girl.json",
+      "atlas_uri": "SR/Preview/1.2/girl/girl.atlas",
+      "texture_uris": [
+        "SR/Preview/1.2/girl/girl.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "SR/Preview/1.2/girl/girl.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/1.2/girl",
+    "Spine 版本": "4.1.23",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/1.2/girl"
+}

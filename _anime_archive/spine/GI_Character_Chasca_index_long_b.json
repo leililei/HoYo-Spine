@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chasca_index_long_b",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_long_b"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chasca/index_long_b/index_long_b.png",
+      "thumbnail_uri": "GI/Character/Chasca/index_long_b/index_long_b.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chasca/index_long_b/index_long_b.json",
+      "atlas_uri": "GI/Character/Chasca/index_long_b/index_long_b.atlas",
+      "texture_uris": [
+        "GI/Character/Chasca/index_long_b/index_long_b.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Character/Chasca/index_long_b/index_long_b.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chasca/index_long_b",
+    "Spine 版本": "4.2.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chasca/index_long_b"
+}

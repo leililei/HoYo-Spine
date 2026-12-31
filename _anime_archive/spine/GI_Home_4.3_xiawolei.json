@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_4.3_xiawolei",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xiawolei"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/4.3/xiawolei/xiawolei.png",
+      "thumbnail_uri": "GI/Home/4.3/xiawolei/xiawolei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/4.3/xiawolei/xiawolei.json",
+      "atlas_uri": "GI/Home/4.3/xiawolei/xiawolei.atlas",
+      "texture_uris": [
+        "GI/Home/4.3/xiawolei/xiawolei.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Home/4.3/xiawolei/xiawolei.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/4.3/xiawolei",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/4.3/xiawolei"
+}

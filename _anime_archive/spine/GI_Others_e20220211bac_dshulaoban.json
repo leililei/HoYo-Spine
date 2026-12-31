@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220211bac_dshulaoban",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "dshulaoban"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220211bac/dshulaoban/dshulaoban.png",
+      "thumbnail_uri": "GI/Others/e20220211bac/dshulaoban/dshulaoban.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220211bac/dshulaoban/dshulaoban.json",
+      "atlas_uri": "GI/Others/e20220211bac/dshulaoban/dshulaoban.atlas",
+      "texture_uris": [
+        "GI/Others/e20220211bac/dshulaoban/dshulaoban.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220211bac/dshulaoban/dshulaoban.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220211bac/dshulaoban",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220211bac/dshulaoban"
+}

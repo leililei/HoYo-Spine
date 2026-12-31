@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_1.2_qiehuan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "qiehuan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/1.2/qiehuan/qiehuan.png",
+      "thumbnail_uri": "GI/Preview/1.2/qiehuan/qiehuan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/1.2/qiehuan/qiehuan.json",
+      "atlas_uri": "GI/Preview/1.2/qiehuan/qiehuan.atlas",
+      "texture_uris": [
+        "GI/Preview/1.2/qiehuan/qiehuan.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Preview/1.2/qiehuan/qiehuan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/1.2/qiehuan",
+    "Spine 版本": "3.8.99",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/1.2/qiehuan"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "Miyoushe_index_appHanaCG2bubbleother",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "appHanaCG2bubbleother"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "Miyoushe/index/appHanaCG2bubbleother/appHanaCG2bubbleother.png",
+      "thumbnail_uri": "Miyoushe/index/appHanaCG2bubbleother/appHanaCG2bubbleother.png"
+    },
+    {
+      "type": "spine",
+      "uri": "Miyoushe/index/appHanaCG2bubbleother/appHanaCG2bubbleother.json",
+      "atlas_uri": "Miyoushe/index/appHanaCG2bubbleother/appHanaCG2bubbleother.atlas",
+      "texture_uris": [
+        "Miyoushe/index/appHanaCG2bubbleother/appHanaCG2bubbleother.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "Miyoushe/index/appHanaCG2bubbleother/appHanaCG2bubbleother.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "Miyoushe",
+    "路径": "Miyoushe/index/appHanaCG2bubbleother",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "index"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/Miyoushe/index/appHanaCG2bubbleother"
+}

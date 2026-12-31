@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Nahida_naxida_sleep",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "naxida_sleep"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Nahida/naxida_sleep/naxida_sleep.png",
+      "thumbnail_uri": "GI/Character/Nahida/naxida_sleep/naxida_sleep.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Nahida/naxida_sleep/naxida_sleep.json",
+      "atlas_uri": "GI/Character/Nahida/naxida_sleep/naxida_sleep.atlas",
+      "texture_uris": [
+        "GI/Character/Nahida/naxida_sleep/naxida_sleep.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Nahida/naxida_sleep/naxida_sleep.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Nahida/naxida_sleep",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Nahida/naxida_sleep"
+}

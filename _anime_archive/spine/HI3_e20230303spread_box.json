@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20230303spread_box",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "box"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20230303spread/box/box.png",
+      "thumbnail_uri": "HI3/e20230303spread/box/box.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20230303spread/box/box.json",
+      "atlas_uri": "HI3/e20230303spread/box/box.atlas",
+      "texture_uris": [
+        "HI3/e20230303spread/box/box.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.19",
+      "thumbnail_uri": "HI3/e20230303spread/box/box.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20230303spread/box",
+    "Spine 版本": "4.0-from-4.1.19",
+    "类型": "e20230303spread"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20230303spread/box"
+}

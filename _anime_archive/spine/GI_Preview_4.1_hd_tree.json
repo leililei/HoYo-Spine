@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.1_hd_tree",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "hd_tree"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.1/hd_tree/hd_tree.png",
+      "thumbnail_uri": "GI/Preview/4.1/hd_tree/hd_tree.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.1/hd_tree/hd_tree.json",
+      "atlas_uri": "GI/Preview/4.1/hd_tree/hd_tree.atlas",
+      "texture_uris": [
+        "GI/Preview/4.1/hd_tree/hd_tree.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Preview/4.1/hd_tree/hd_tree.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.1/hd_tree",
+    "Spine 版本": "4.1.17",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.1/hd_tree"
+}

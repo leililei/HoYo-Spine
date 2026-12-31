@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Lyney_lini",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "lini"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Lyney/lini/lini.png",
+      "thumbnail_uri": "GI/Character/Lyney/lini/lini.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Lyney/lini/lini.json",
+      "atlas_uri": "GI/Character/Lyney/lini/lini.atlas",
+      "texture_uris": [
+        "GI/Character/Lyney/lini/lini.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Character/Lyney/lini/lini.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Lyney/lini",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Lyney/lini"
+}

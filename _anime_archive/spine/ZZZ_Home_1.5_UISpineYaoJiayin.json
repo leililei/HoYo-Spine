@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Home_1.5_UISpineYaoJiayin",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "UISpineYaoJiayin"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Home/1.5/UISpineYaoJiayin/UISpineYaoJiayin.png",
+      "thumbnail_uri": "ZZZ/Home/1.5/UISpineYaoJiayin/UISpineYaoJiayin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Home/1.5/UISpineYaoJiayin/UISpineYaoJiayin.json",
+      "atlas_uri": "ZZZ/Home/1.5/UISpineYaoJiayin/UISpineYaoJiayin.atlas",
+      "texture_uris": [
+        "ZZZ/Home/1.5/UISpineYaoJiayin/UISpineYaoJiayin.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.38",
+      "thumbnail_uri": "ZZZ/Home/1.5/UISpineYaoJiayin/UISpineYaoJiayin.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Home/1.5/UISpineYaoJiayin",
+    "Spine 版本": "4.2.38",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Home/1.5/UISpineYaoJiayin"
+}

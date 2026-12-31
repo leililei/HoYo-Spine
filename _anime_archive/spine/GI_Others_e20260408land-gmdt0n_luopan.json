@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20260408land-gmdt0n_luopan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "luopan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20260408land-gmdt0n/luopan/luopan.png",
+      "thumbnail_uri": "GI/Others/e20260408land-gmdt0n/luopan/luopan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20260408land-gmdt0n/luopan/luopan.json",
+      "atlas_uri": "GI/Others/e20260408land-gmdt0n/luopan/luopan.atlas",
+      "texture_uris": [
+        "GI/Others/e20260408land-gmdt0n/luopan/luopan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20260408land-gmdt0n/luopan/luopan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20260408land-gmdt0n/luopan",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20260408land-gmdt0n/luopan"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "GI_Preview_2.8_pingzang",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "pingzang"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.8/pingzang/pingzang.png",
+      "thumbnail_uri": "GI/Preview/2.8/pingzang/pingzang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.8/pingzang/pingzang.json",
+      "atlas_uri": "GI/Preview/2.8/pingzang/pingzang.atlas",
+      "texture_uris": [
+        "GI/Preview/2.8/pingzang/pingzang.png",
+        "GI/Preview/2.8/pingzang/pingzang_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/2.8/pingzang/pingzang.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.8/pingzang",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.8/pingzang"
+}

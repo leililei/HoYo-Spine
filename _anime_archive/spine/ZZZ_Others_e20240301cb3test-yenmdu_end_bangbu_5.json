@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20240301cb3test-yenmdu_end_bangbu_5",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "end_bangbu_5"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/end_bangbu_5/end_bangbu_5.png",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/end_bangbu_5/end_bangbu_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/end_bangbu_5/end_bangbu_5.json",
+      "atlas_uri": "ZZZ/Others/e20240301cb3test-yenmdu/end_bangbu_5/end_bangbu_5.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20240301cb3test-yenmdu/end_bangbu_5/end_bangbu_5.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/end_bangbu_5/end_bangbu_5.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20240301cb3test-yenmdu/end_bangbu_5",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20240301cb3test-yenmdu/end_bangbu_5"
+}

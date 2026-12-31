@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_20230802action_kfk",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kfk"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/20230802action/kfk/kfk.png",
+      "thumbnail_uri": "SR/Others/20230802action/kfk/kfk.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/20230802action/kfk/kfk.json",
+      "atlas_uri": "SR/Others/20230802action/kfk/kfk.atlas",
+      "texture_uris": [
+        "SR/Others/20230802action/kfk/kfk.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "SR/Others/20230802action/kfk/kfk.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/20230802action/kfk",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/20230802action/kfk"
+}

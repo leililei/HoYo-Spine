@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Alhaitham_BOOK",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "BOOK"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Alhaitham/BOOK/BOOK.png",
+      "thumbnail_uri": "GI/Character/Alhaitham/BOOK/BOOK.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Alhaitham/BOOK/BOOK.json",
+      "atlas_uri": "GI/Character/Alhaitham/BOOK/BOOK.atlas",
+      "texture_uris": [
+        "GI/Character/Alhaitham/BOOK/BOOK.png",
+        "GI/Character/Alhaitham/BOOK/BOOK_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Character/Alhaitham/BOOK/BOOK.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Alhaitham/BOOK",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Alhaitham/BOOK"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20231230card-d0a2c0_mian_icon_l",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "mian_icon_l"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20231230card-d0a2c0/mian_icon_l/mian_icon_l.png",
+      "thumbnail_uri": "SR/Others/e20231230card-d0a2c0/mian_icon_l/mian_icon_l.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20231230card-d0a2c0/mian_icon_l/mian_icon_l.json",
+      "atlas_uri": "SR/Others/e20231230card-d0a2c0/mian_icon_l/mian_icon_l.atlas",
+      "texture_uris": [
+        "SR/Others/e20231230card-d0a2c0/mian_icon_l/mian_icon_l.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "SR/Others/e20231230card-d0a2c0/mian_icon_l/mian_icon_l.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20231230card-d0a2c0/mian_icon_l",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20231230card-d0a2c0/mian_icon_l"
+}

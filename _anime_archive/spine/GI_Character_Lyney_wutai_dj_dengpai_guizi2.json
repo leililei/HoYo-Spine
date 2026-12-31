@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Lyney_wutai_dj_dengpai_guizi2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "wutai_dj_dengpai_guizi2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Lyney/wutai_dj_dengpai_guizi2/wutai_dj_dengpai_guizi2.png",
+      "thumbnail_uri": "GI/Character/Lyney/wutai_dj_dengpai_guizi2/wutai_dj_dengpai_guizi2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Lyney/wutai_dj_dengpai_guizi2/wutai_dj_dengpai_guizi2.json",
+      "atlas_uri": "GI/Character/Lyney/wutai_dj_dengpai_guizi2/wutai_dj_dengpai_guizi2.atlas",
+      "texture_uris": [
+        "GI/Character/Lyney/wutai_dj_dengpai_guizi2/wutai_dj_dengpai_guizi2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Character/Lyney/wutai_dj_dengpai_guizi2/wutai_dj_dengpai_guizi2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Lyney/wutai_dj_dengpai_guizi2",
+    "Spine 版本": "4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Lyney/wutai_dj_dengpai_guizi2"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Furina_fupang_tips_bg",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "fupang_tips_bg"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Furina/fupang_tips_bg/fupang_tips_bg.png",
+      "thumbnail_uri": "GI/Character/Furina/fupang_tips_bg/fupang_tips_bg.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Furina/fupang_tips_bg/fupang_tips_bg.json",
+      "atlas_uri": "GI/Character/Furina/fupang_tips_bg/fupang_tips_bg.atlas",
+      "texture_uris": [
+        "GI/Character/Furina/fupang_tips_bg/fupang_tips_bg.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Furina/fupang_tips_bg/fupang_tips_bg.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Furina/fupang_tips_bg",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Furina/fupang_tips_bg"
+}

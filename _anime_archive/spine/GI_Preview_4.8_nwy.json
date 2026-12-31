@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.8_nwy",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "nwy"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.8/nwy/nwy.png",
+      "thumbnail_uri": "GI/Preview/4.8/nwy/nwy.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.8/nwy/nwy.json",
+      "atlas_uri": "GI/Preview/4.8/nwy/nwy.atlas",
+      "texture_uris": [
+        "GI/Preview/4.8/nwy/nwy.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.32",
+      "thumbnail_uri": "GI/Preview/4.8/nwy/nwy.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.8/nwy",
+    "Spine 版本": "4.2.32",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.8/nwy"
+}

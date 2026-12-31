@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_2.8_phoenix",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "phoenix"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.8/phoenix/phoenix.png",
+      "thumbnail_uri": "GI/Preview/2.8/phoenix/phoenix.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.8/phoenix/phoenix.json",
+      "atlas_uri": "GI/Preview/2.8/phoenix/phoenix.atlas",
+      "texture_uris": [
+        "GI/Preview/2.8/phoenix/phoenix.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/2.8/phoenix/phoenix.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.8/phoenix",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.8/phoenix"
+}

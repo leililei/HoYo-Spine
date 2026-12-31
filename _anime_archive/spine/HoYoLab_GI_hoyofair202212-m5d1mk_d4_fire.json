@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_hoyofair202212-m5d1mk_d4_fire",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "d4_fire"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/hoyofair202212-m5d1mk/d4_fire/d4_fire.png",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202212-m5d1mk/d4_fire/d4_fire.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/hoyofair202212-m5d1mk/d4_fire/d4_fire.json",
+      "atlas_uri": "HoYoLab/GI/hoyofair202212-m5d1mk/d4_fire/d4_fire.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/hoyofair202212-m5d1mk/d4_fire/d4_fire.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "HoYoLab/GI/hoyofair202212-m5d1mk/d4_fire/d4_fire.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/hoyofair202212-m5d1mk/d4_fire",
+    "Spine 版本": "4.1.17",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/hoyofair202212-m5d1mk/d4_fire"
+}

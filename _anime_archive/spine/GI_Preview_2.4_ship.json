@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_2.4_ship",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ship"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.4/ship/ship.png",
+      "thumbnail_uri": "GI/Preview/2.4/ship/ship.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.4/ship/ship.json",
+      "atlas_uri": "GI/Preview/2.4/ship/ship.atlas",
+      "texture_uris": [
+        "GI/Preview/2.4/ship/ship.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/2.4/ship/ship.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.4/ship",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.4/ship"
+}

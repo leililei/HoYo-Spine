@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20220817puzzle-qgrp_map_daoqi_guidouchong_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "map_daoqi_guidouchong_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_daoqi_guidouchong_a/map_daoqi_guidouchong_a.png",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_daoqi_guidouchong_a/map_daoqi_guidouchong_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_daoqi_guidouchong_a/map_daoqi_guidouchong_a.json",
+      "atlas_uri": "GI/Others/20220817puzzle-qgrp/map_daoqi_guidouchong_a/map_daoqi_guidouchong_a.atlas",
+      "texture_uris": [
+        "GI/Others/20220817puzzle-qgrp/map_daoqi_guidouchong_a/map_daoqi_guidouchong_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.64",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_daoqi_guidouchong_a/map_daoqi_guidouchong_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20220817puzzle-qgrp/map_daoqi_guidouchong_a",
+    "Spine 版本": "4.0.64",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20220817puzzle-qgrp/map_daoqi_guidouchong_a"
+}

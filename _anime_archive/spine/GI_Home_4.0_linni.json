@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_4.0_linni",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "linni"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/4.0/linni/linni.png",
+      "thumbnail_uri": "GI/Home/4.0/linni/linni.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/4.0/linni/linni.json",
+      "atlas_uri": "GI/Home/4.0/linni/linni.atlas",
+      "texture_uris": [
+        "GI/Home/4.0/linni/linni.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Home/4.0/linni/linni.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/4.0/linni",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/4.0/linni"
+}

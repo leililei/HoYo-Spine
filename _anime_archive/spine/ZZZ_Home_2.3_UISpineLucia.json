@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Home_2.3_UISpineLucia",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "UISpineLucia"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Home/2.3/UISpineLucia/UISpineLucia.png",
+      "thumbnail_uri": "ZZZ/Home/2.3/UISpineLucia/UISpineLucia.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Home/2.3/UISpineLucia/UISpineLucia.json",
+      "atlas_uri": "ZZZ/Home/2.3/UISpineLucia/UISpineLucia.atlas",
+      "texture_uris": [
+        "ZZZ/Home/2.3/UISpineLucia/UISpineLucia.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "ZZZ/Home/2.3/UISpineLucia/UISpineLucia.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Home/2.3/UISpineLucia",
+    "Spine 版本": "4.2.43",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Home/2.3/UISpineLucia"
+}

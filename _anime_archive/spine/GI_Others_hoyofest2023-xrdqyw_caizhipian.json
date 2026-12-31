@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_hoyofest2023-xrdqyw_caizhipian",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "caizhipian"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/hoyofest2023-xrdqyw/caizhipian/caizhipian.png",
+      "thumbnail_uri": "GI/Others/hoyofest2023-xrdqyw/caizhipian/caizhipian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/hoyofest2023-xrdqyw/caizhipian/caizhipian.json",
+      "atlas_uri": "GI/Others/hoyofest2023-xrdqyw/caizhipian/caizhipian.atlas",
+      "texture_uris": [
+        "GI/Others/hoyofest2023-xrdqyw/caizhipian/caizhipian.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Others/hoyofest2023-xrdqyw/caizhipian/caizhipian.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/hoyofest2023-xrdqyw/caizhipian",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/hoyofest2023-xrdqyw/caizhipian"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "GI_Home_5.1_qianzhi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "qianzhi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/5.1/qianzhi/qianzhi.png",
+      "thumbnail_uri": "GI/Home/5.1/qianzhi/qianzhi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/5.1/qianzhi/qianzhi.json",
+      "atlas_uri": "GI/Home/5.1/qianzhi/qianzhi.atlas",
+      "texture_uris": [
+        "GI/Home/5.1/qianzhi/qianzhi.png",
+        "GI/Home/5.1/qianzhi/qianzhi_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Home/5.1/qianzhi/qianzhi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/5.1/qianzhi",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/5.1/qianzhi"
+}

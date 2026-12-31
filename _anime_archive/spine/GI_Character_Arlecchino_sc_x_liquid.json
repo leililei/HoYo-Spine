@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Arlecchino_sc_x_liquid",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "sc_x_liquid"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Arlecchino/sc_x_liquid/sc_x_liquid.png",
+      "thumbnail_uri": "GI/Character/Arlecchino/sc_x_liquid/sc_x_liquid.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Arlecchino/sc_x_liquid/sc_x_liquid.json",
+      "atlas_uri": "GI/Character/Arlecchino/sc_x_liquid/sc_x_liquid.atlas",
+      "texture_uris": [
+        "GI/Character/Arlecchino/sc_x_liquid/sc_x_liquid.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Arlecchino/sc_x_liquid/sc_x_liquid.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Arlecchino/sc_x_liquid",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Arlecchino/sc_x_liquid"
+}

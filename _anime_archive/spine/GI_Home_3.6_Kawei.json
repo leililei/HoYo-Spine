@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_3.6_Kawei",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Kawei"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/3.6/Kawei/Kawei.png",
+      "thumbnail_uri": "GI/Home/3.6/Kawei/Kawei.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/3.6/Kawei/Kawei.json",
+      "atlas_uri": "GI/Home/3.6/Kawei/Kawei.atlas",
+      "texture_uris": [
+        "GI/Home/3.6/Kawei/Kawei.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Home/3.6/Kawei/Kawei.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/3.6/Kawei",
+    "Spine 版本": "4.1.17",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/3.6/Kawei"
+}

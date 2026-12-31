@@ -1,0 +1,33 @@
+{
+  "id": "SR_Preview_1.5_yinzhilihui",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yinzhilihui"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/1.5/yinzhilihui/yinzhilihui.png",
+      "thumbnail_uri": "SR/Preview/1.5/yinzhilihui/yinzhilihui.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/1.5/yinzhilihui/yinzhilihui.json",
+      "atlas_uri": "SR/Preview/1.5/yinzhilihui/yinzhilihui.atlas",
+      "texture_uris": [
+        "SR/Preview/1.5/yinzhilihui/yinzhilihui.png",
+        "SR/Preview/1.5/yinzhilihui/yinzhilihui_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "SR/Preview/1.5/yinzhilihui/yinzhilihui.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/1.5/yinzhilihui",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/1.5/yinzhilihui"
+}

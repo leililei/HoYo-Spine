@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20260426anniversary-6sg7ni_caidan_spine_1414",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "1414"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20260426anniversary-6sg7ni/caidan_spine/1414/1414.png",
+      "thumbnail_uri": "SR/Others/e20260426anniversary-6sg7ni/caidan_spine/1414/1414.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20260426anniversary-6sg7ni/caidan_spine/1414/1414.json",
+      "atlas_uri": "SR/Others/e20260426anniversary-6sg7ni/caidan_spine/1414/1414.atlas",
+      "texture_uris": [
+        "SR/Others/e20260426anniversary-6sg7ni/caidan_spine/1414/1414.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Others/e20260426anniversary-6sg7ni/caidan_spine/1414/1414.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20260426anniversary-6sg7ni/caidan_spine/1414",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20260426anniversary-6sg7ni/caidan_spine/1414"
+}

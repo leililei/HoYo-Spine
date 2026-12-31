@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20220817puzzle-qgrp_map_mengde_yu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "map_mengde_yu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_mengde_yu/map_mengde_yu.png",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_mengde_yu/map_mengde_yu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_mengde_yu/map_mengde_yu.json",
+      "atlas_uri": "GI/Others/20220817puzzle-qgrp/map_mengde_yu/map_mengde_yu.atlas",
+      "texture_uris": [
+        "GI/Others/20220817puzzle-qgrp/map_mengde_yu/map_mengde_yu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_mengde_yu/map_mengde_yu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20220817puzzle-qgrp/map_mengde_yu",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20220817puzzle-qgrp/map_mengde_yu"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240316discovery_ocean_jellyfish",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ocean_jellyfish"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240316discovery/ocean_jellyfish/ocean_jellyfish.png",
+      "thumbnail_uri": "GI/Others/e20240316discovery/ocean_jellyfish/ocean_jellyfish.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240316discovery/ocean_jellyfish/ocean_jellyfish.json",
+      "atlas_uri": "GI/Others/e20240316discovery/ocean_jellyfish/ocean_jellyfish.atlas",
+      "texture_uris": [
+        "GI/Others/e20240316discovery/ocean_jellyfish/ocean_jellyfish.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.26-beta",
+      "thumbnail_uri": "GI/Others/e20240316discovery/ocean_jellyfish/ocean_jellyfish.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240316discovery/ocean_jellyfish",
+    "Spine 版本": "4.2.26-beta",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240316discovery/ocean_jellyfish"
+}

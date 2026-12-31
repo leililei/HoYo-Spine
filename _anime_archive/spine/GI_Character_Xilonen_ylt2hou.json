@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xilonen_ylt2hou",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ylt2hou"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xilonen/ylt2hou/ylt2hou.png",
+      "thumbnail_uri": "GI/Character/Xilonen/ylt2hou/ylt2hou.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xilonen/ylt2hou/ylt2hou.json",
+      "atlas_uri": "GI/Character/Xilonen/ylt2hou/ylt2hou.atlas",
+      "texture_uris": [
+        "GI/Character/Xilonen/ylt2hou/ylt2hou.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Character/Xilonen/ylt2hou/ylt2hou.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xilonen/ylt2hou",
+    "Spine 版本": "4.2.36",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xilonen/ylt2hou"
+}

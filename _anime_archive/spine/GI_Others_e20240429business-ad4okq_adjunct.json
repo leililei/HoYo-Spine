@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240429business-ad4okq_adjunct",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "adjunct"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240429business-ad4okq/adjunct/adjunct.png",
+      "thumbnail_uri": "GI/Others/e20240429business-ad4okq/adjunct/adjunct.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240429business-ad4okq/adjunct/adjunct.json",
+      "atlas_uri": "GI/Others/e20240429business-ad4okq/adjunct/adjunct.atlas",
+      "texture_uris": [
+        "GI/Others/e20240429business-ad4okq/adjunct/adjunct.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Others/e20240429business-ad4okq/adjunct/adjunct.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240429business-ad4okq/adjunct",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240429business-ad4okq/adjunct"
+}

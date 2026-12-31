@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20211203-album_index_xiangzi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_xiangzi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20211203-album/index_xiangzi/index_xiangzi.png",
+      "thumbnail_uri": "GI/Others/e20211203-album/index_xiangzi/index_xiangzi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20211203-album/index_xiangzi/index_xiangzi.json",
+      "atlas_uri": "GI/Others/e20211203-album/index_xiangzi/index_xiangzi.atlas",
+      "texture_uris": [
+        "GI/Others/e20211203-album/index_xiangzi/index_xiangzi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20211203-album/index_xiangzi/index_xiangzi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20211203-album/index_xiangzi",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20211203-album/index_xiangzi"
+}

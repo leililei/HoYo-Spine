@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20260928-review-kkmxf9_p3_bg_hau_A",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p3_bg_hau_A"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20260928-review-kkmxf9/p3_bg_hau_A/p3_bg_hau_A.png",
+      "thumbnail_uri": "GI/Others/e20260928-review-kkmxf9/p3_bg_hau_A/p3_bg_hau_A.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20260928-review-kkmxf9/p3_bg_hau_A/p3_bg_hau_A.json",
+      "atlas_uri": "GI/Others/e20260928-review-kkmxf9/p3_bg_hau_A/p3_bg_hau_A.atlas",
+      "texture_uris": [
+        "GI/Others/e20260928-review-kkmxf9/p3_bg_hau_A/p3_bg_hau_A.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20260928-review-kkmxf9/p3_bg_hau_A/p3_bg_hau_A.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20260928-review-kkmxf9/p3_bg_hau_A",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20260928-review-kkmxf9/p3_bg_hau_A"
+}

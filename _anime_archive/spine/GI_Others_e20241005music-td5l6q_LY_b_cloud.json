@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20241005music-td5l6q_LY_b_cloud",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "LY_b_cloud"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20241005music-td5l6q/LY_b_cloud/LY_b_cloud.png",
+      "thumbnail_uri": "GI/Others/e20241005music-td5l6q/LY_b_cloud/LY_b_cloud.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20241005music-td5l6q/LY_b_cloud/LY_b_cloud.json",
+      "atlas_uri": "GI/Others/e20241005music-td5l6q/LY_b_cloud/LY_b_cloud.atlas",
+      "texture_uris": [
+        "GI/Others/e20241005music-td5l6q/LY_b_cloud/LY_b_cloud.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Others/e20241005music-td5l6q/LY_b_cloud/LY_b_cloud.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20241005music-td5l6q/LY_b_cloud",
+    "Spine 版本": "4.2.36",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20241005music-td5l6q/LY_b_cloud"
+}

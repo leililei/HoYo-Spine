@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20220817puzzle-qgrp_paiman",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "paiman"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20220817puzzle-qgrp/paiman/paiman.png",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/paiman/paiman.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20220817puzzle-qgrp/paiman/paiman.json",
+      "atlas_uri": "GI/Others/20220817puzzle-qgrp/paiman/paiman.atlas",
+      "texture_uris": [
+        "GI/Others/20220817puzzle-qgrp/paiman/paiman.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/paiman/paiman.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20220817puzzle-qgrp/paiman",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20220817puzzle-qgrp/paiman"
+}

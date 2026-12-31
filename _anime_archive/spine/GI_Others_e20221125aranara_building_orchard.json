@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20221125aranara_building_orchard",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "building_orchard"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221125aranara/building_orchard/building_orchard.png",
+      "thumbnail_uri": "GI/Others/e20221125aranara/building_orchard/building_orchard.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221125aranara/building_orchard/building_orchard.json",
+      "atlas_uri": "GI/Others/e20221125aranara/building_orchard/building_orchard.atlas",
+      "texture_uris": [
+        "GI/Others/e20221125aranara/building_orchard/building_orchard.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Others/e20221125aranara/building_orchard/building_orchard.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221125aranara/building_orchard",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221125aranara/building_orchard"
+}

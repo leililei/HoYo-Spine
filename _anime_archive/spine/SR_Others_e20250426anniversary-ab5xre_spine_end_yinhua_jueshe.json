@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20250426anniversary-ab5xre_spine_end_yinhua_jueshe",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "end_yinhua_jueshe"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/end_yinhua_jueshe/end_yinhua_jueshe.png",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/end_yinhua_jueshe/end_yinhua_jueshe.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/end_yinhua_jueshe/end_yinhua_jueshe.json",
+      "atlas_uri": "SR/Others/e20250426anniversary-ab5xre/spine/end_yinhua_jueshe/end_yinhua_jueshe.atlas",
+      "texture_uris": [
+        "SR/Others/e20250426anniversary-ab5xre/spine/end_yinhua_jueshe/end_yinhua_jueshe.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/end_yinhua_jueshe/end_yinhua_jueshe.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20250426anniversary-ab5xre/spine/end_yinhua_jueshe",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20250426anniversary-ab5xre/spine/end_yinhua_jueshe"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20221221novel-mf6wnm_close_zhezhao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "close_zhezhao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221221novel-mf6wnm/close_zhezhao/close_zhezhao.png",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/close_zhezhao/close_zhezhao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221221novel-mf6wnm/close_zhezhao/close_zhezhao.json",
+      "atlas_uri": "GI/Others/e20221221novel-mf6wnm/close_zhezhao/close_zhezhao.atlas",
+      "texture_uris": [
+        "GI/Others/e20221221novel-mf6wnm/close_zhezhao/close_zhezhao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/close_zhezhao/close_zhezhao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221221novel-mf6wnm/close_zhezhao",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221221novel-mf6wnm/close_zhezhao"
+}

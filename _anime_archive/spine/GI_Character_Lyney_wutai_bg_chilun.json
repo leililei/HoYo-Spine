@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Lyney_wutai_bg_chilun",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "wutai_bg_chilun"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Lyney/wutai_bg_chilun/wutai_bg_chilun.png",
+      "thumbnail_uri": "GI/Character/Lyney/wutai_bg_chilun/wutai_bg_chilun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Lyney/wutai_bg_chilun/wutai_bg_chilun.json",
+      "atlas_uri": "GI/Character/Lyney/wutai_bg_chilun/wutai_bg_chilun.atlas",
+      "texture_uris": [
+        "GI/Character/Lyney/wutai_bg_chilun/wutai_bg_chilun.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Lyney/wutai_bg_chilun/wutai_bg_chilun.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Lyney/wutai_bg_chilun",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Lyney/wutai_bg_chilun"
+}

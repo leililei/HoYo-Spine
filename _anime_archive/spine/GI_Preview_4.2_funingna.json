@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.2_funingna",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "funingna"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.2/funingna/funingna.png",
+      "thumbnail_uri": "GI/Preview/4.2/funingna/funingna.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.2/funingna/funingna.json",
+      "atlas_uri": "GI/Preview/4.2/funingna/funingna.atlas",
+      "texture_uris": [
+        "GI/Preview/4.2/funingna/funingna.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Preview/4.2/funingna/funingna.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.2/funingna",
+    "Spine 版本": "4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.2/funingna"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Xianyun_xianyun",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xianyun"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/xianyun/xianyun.png",
+      "thumbnail_uri": "GI/Character/Xianyun/xianyun/xianyun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/xianyun/xianyun.json",
+      "atlas_uri": "GI/Character/Xianyun/xianyun/xianyun.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/xianyun/xianyun.png",
+        "GI/Character/Xianyun/xianyun/xianyun_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/xianyun/xianyun.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/xianyun",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/xianyun"
+}

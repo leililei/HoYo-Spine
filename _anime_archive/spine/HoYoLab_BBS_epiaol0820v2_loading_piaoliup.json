@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_epiaol0820v2_loading_piaoliup",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_piaoliup"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/epiaol0820v2/loading_piaoliup/loading_piaoliup.png",
+      "thumbnail_uri": "HoYoLab/BBS/epiaol0820v2/loading_piaoliup/loading_piaoliup.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/epiaol0820v2/loading_piaoliup/loading_piaoliup.json",
+      "atlas_uri": "HoYoLab/BBS/epiaol0820v2/loading_piaoliup/loading_piaoliup.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/epiaol0820v2/loading_piaoliup/loading_piaoliup.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HoYoLab/BBS/epiaol0820v2/loading_piaoliup/loading_piaoliup.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/epiaol0820v2/loading_piaoliup",
+    "Spine 版本": "4.0.33",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/epiaol0820v2/loading_piaoliup"
+}

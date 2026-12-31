@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Neuvillette_chuanglian",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "chuanglian"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Neuvillette/chuanglian/chuanglian.png",
+      "thumbnail_uri": "GI/Character/Neuvillette/chuanglian/chuanglian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Neuvillette/chuanglian/chuanglian.json",
+      "atlas_uri": "GI/Character/Neuvillette/chuanglian/chuanglian.atlas",
+      "texture_uris": [
+        "GI/Character/Neuvillette/chuanglian/chuanglian.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Neuvillette/chuanglian/chuanglian.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Neuvillette/chuanglian",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Neuvillette/chuanglian"
+}

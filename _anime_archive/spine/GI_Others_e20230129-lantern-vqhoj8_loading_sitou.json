@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230129-lantern-vqhoj8_loading_sitou",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_sitou"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230129-lantern-vqhoj8/loading_sitou/loading_sitou.png",
+      "thumbnail_uri": "GI/Others/e20230129-lantern-vqhoj8/loading_sitou/loading_sitou.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230129-lantern-vqhoj8/loading_sitou/loading_sitou.json",
+      "atlas_uri": "GI/Others/e20230129-lantern-vqhoj8/loading_sitou/loading_sitou.atlas",
+      "texture_uris": [
+        "GI/Others/e20230129-lantern-vqhoj8/loading_sitou/loading_sitou.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Others/e20230129-lantern-vqhoj8/loading_sitou/loading_sitou.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230129-lantern-vqhoj8/loading_sitou",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230129-lantern-vqhoj8/loading_sitou"
+}

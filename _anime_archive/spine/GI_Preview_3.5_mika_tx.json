@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.5_mika_tx",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "mika_tx"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.5/mika_tx/mika_tx.png",
+      "thumbnail_uri": "GI/Preview/3.5/mika_tx/mika_tx.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.5/mika_tx/mika_tx.json",
+      "atlas_uri": "GI/Preview/3.5/mika_tx/mika_tx.atlas",
+      "texture_uris": [
+        "GI/Preview/3.5/mika_tx/mika_tx.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Preview/3.5/mika_tx/mika_tx.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.5/mika_tx",
+    "Spine 版本": "4.1.17",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.5/mika_tx"
+}

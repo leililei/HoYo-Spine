@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.6_sanbing",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "sanbing"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.6/sanbing/sanbing.png",
+      "thumbnail_uri": "GI/Preview/4.6/sanbing/sanbing.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.6/sanbing/sanbing.json",
+      "atlas_uri": "GI/Preview/4.6/sanbing/sanbing.atlas",
+      "texture_uris": [
+        "GI/Preview/4.6/sanbing/sanbing.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.64",
+      "thumbnail_uri": "GI/Preview/4.6/sanbing/sanbing.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.6/sanbing",
+    "Spine 版本": "4.0.64",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.6/sanbing"
+}

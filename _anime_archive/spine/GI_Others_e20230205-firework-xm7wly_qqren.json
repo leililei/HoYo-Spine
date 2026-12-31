@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230205-firework-xm7wly_qqren",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "qqren"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230205-firework-xm7wly/qqren/qqren.png",
+      "thumbnail_uri": "GI/Others/e20230205-firework-xm7wly/qqren/qqren.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230205-firework-xm7wly/qqren/qqren.json",
+      "atlas_uri": "GI/Others/e20230205-firework-xm7wly/qqren/qqren.atlas",
+      "texture_uris": [
+        "GI/Others/e20230205-firework-xm7wly/qqren/qqren.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.18",
+      "thumbnail_uri": "GI/Others/e20230205-firework-xm7wly/qqren/qqren.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230205-firework-xm7wly/qqren",
+    "Spine 版本": "4.0-from-4.1.18",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230205-firework-xm7wly/qqren"
+}

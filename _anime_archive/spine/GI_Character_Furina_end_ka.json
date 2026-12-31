@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Furina_end_ka",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "end_ka"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Furina/end_ka/end_ka.png",
+      "thumbnail_uri": "GI/Character/Furina/end_ka/end_ka.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Furina/end_ka/end_ka.json",
+      "atlas_uri": "GI/Character/Furina/end_ka/end_ka.atlas",
+      "texture_uris": [
+        "GI/Character/Furina/end_ka/end_ka.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Furina/end_ka/end_ka.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Furina/end_ka",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Furina/end_ka"
+}

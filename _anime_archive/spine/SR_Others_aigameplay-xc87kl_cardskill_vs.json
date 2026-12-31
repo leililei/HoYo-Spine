@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_aigameplay-xc87kl_cardskill_vs",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "cardskill_vs"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/aigameplay-xc87kl/cardskill_vs/cardskill_vs.png",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/cardskill_vs/cardskill_vs.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/aigameplay-xc87kl/cardskill_vs/cardskill_vs.json",
+      "atlas_uri": "SR/Others/aigameplay-xc87kl/cardskill_vs/cardskill_vs.atlas",
+      "texture_uris": [
+        "SR/Others/aigameplay-xc87kl/cardskill_vs/cardskill_vs.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/cardskill_vs/cardskill_vs.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/aigameplay-xc87kl/cardskill_vs",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/aigameplay-xc87kl/cardskill_vs"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Wanderer_LNL_SOLO",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "LNL_SOLO"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Wanderer/LNL_SOLO/LNL_SOLO.png",
+      "thumbnail_uri": "GI/Character/Wanderer/LNL_SOLO/LNL_SOLO.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Wanderer/LNL_SOLO/LNL_SOLO.json",
+      "atlas_uri": "GI/Character/Wanderer/LNL_SOLO/LNL_SOLO.atlas",
+      "texture_uris": [
+        "GI/Character/Wanderer/LNL_SOLO/LNL_SOLO.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Character/Wanderer/LNL_SOLO/LNL_SOLO.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Wanderer/LNL_SOLO",
+    "Spine 版本": "4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Wanderer/LNL_SOLO"
+}

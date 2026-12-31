@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20250426anniversary-ab5xre_spine_portrait1312",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "portrait1312"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/portrait1312/portrait1312.png",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/portrait1312/portrait1312.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/portrait1312/portrait1312.json",
+      "atlas_uri": "SR/Others/e20250426anniversary-ab5xre/spine/portrait1312/portrait1312.atlas",
+      "texture_uris": [
+        "SR/Others/e20250426anniversary-ab5xre/spine/portrait1312/portrait1312.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/portrait1312/portrait1312.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20250426anniversary-ab5xre/spine/portrait1312",
+    "Spine 版本": "4.2.40",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20250426anniversary-ab5xre/spine/portrait1312"
+}

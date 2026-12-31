@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.7_evt3_photo",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "evt3_photo"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.7/evt3_photo/evt3_photo.png",
+      "thumbnail_uri": "GI/Preview/3.7/evt3_photo/evt3_photo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.7/evt3_photo/evt3_photo.json",
+      "atlas_uri": "GI/Preview/3.7/evt3_photo/evt3_photo.atlas",
+      "texture_uris": [
+        "GI/Preview/3.7/evt3_photo/evt3_photo.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.21",
+      "thumbnail_uri": "GI/Preview/3.7/evt3_photo/evt3_photo.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.7/evt3_photo",
+    "Spine 版本": "4.0-from-4.1.21",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.7/evt3_photo"
+}

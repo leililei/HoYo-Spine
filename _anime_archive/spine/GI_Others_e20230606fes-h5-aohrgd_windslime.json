@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230606fes-h5-aohrgd_windslime",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "windslime"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230606fes-h5-aohrgd/windslime/windslime.png",
+      "thumbnail_uri": "GI/Others/e20230606fes-h5-aohrgd/windslime/windslime.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230606fes-h5-aohrgd/windslime/windslime.json",
+      "atlas_uri": "GI/Others/e20230606fes-h5-aohrgd/windslime/windslime.atlas",
+      "texture_uris": [
+        "GI/Others/e20230606fes-h5-aohrgd/windslime/windslime.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Others/e20230606fes-h5-aohrgd/windslime/windslime.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230606fes-h5-aohrgd/windslime",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230606fes-h5-aohrgd/windslime"
+}

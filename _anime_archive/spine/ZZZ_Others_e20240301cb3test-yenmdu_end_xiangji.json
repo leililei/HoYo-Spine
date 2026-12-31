@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20240301cb3test-yenmdu_end_xiangji",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "end_xiangji"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/end_xiangji/end_xiangji.png",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/end_xiangji/end_xiangji.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/end_xiangji/end_xiangji.json",
+      "atlas_uri": "ZZZ/Others/e20240301cb3test-yenmdu/end_xiangji/end_xiangji.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20240301cb3test-yenmdu/end_xiangji/end_xiangji.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/end_xiangji/end_xiangji.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20240301cb3test-yenmdu/end_xiangji",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20240301cb3test-yenmdu/end_xiangji"
+}

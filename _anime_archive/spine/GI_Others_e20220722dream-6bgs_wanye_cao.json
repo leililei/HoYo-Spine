@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220722dream-6bgs_wanye_cao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "wanye_cao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220722dream-6bgs/wanye_cao/wanye_cao.png",
+      "thumbnail_uri": "GI/Others/e20220722dream-6bgs/wanye_cao/wanye_cao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220722dream-6bgs/wanye_cao/wanye_cao.json",
+      "atlas_uri": "GI/Others/e20220722dream-6bgs/wanye_cao/wanye_cao.atlas",
+      "texture_uris": [
+        "GI/Others/e20220722dream-6bgs/wanye_cao/wanye_cao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220722dream-6bgs/wanye_cao/wanye_cao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220722dream-6bgs/wanye_cao",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220722dream-6bgs/wanye_cao"
+}

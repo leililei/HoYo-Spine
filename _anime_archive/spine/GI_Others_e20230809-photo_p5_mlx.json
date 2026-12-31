@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230809-photo_p5_mlx",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p5_mlx"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230809-photo/p5_mlx/p5_mlx.png",
+      "thumbnail_uri": "GI/Others/e20230809-photo/p5_mlx/p5_mlx.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230809-photo/p5_mlx/p5_mlx.json",
+      "atlas_uri": "GI/Others/e20230809-photo/p5_mlx/p5_mlx.atlas",
+      "texture_uris": [
+        "GI/Others/e20230809-photo/p5_mlx/p5_mlx.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "GI/Others/e20230809-photo/p5_mlx/p5_mlx.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230809-photo/p5_mlx",
+    "Spine 版本": "4.1.23",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230809-photo/p5_mlx"
+}

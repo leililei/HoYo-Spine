@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20241204collection-j5tizj_狼哥2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "狼哥2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E7%8B%BC%E5%93%A52/%E7%8B%BC%E5%93%A52.png",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E7%8B%BC%E5%93%A52/%E7%8B%BC%E5%93%A52.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E7%8B%BC%E5%93%A52/%E7%8B%BC%E5%93%A52.json",
+      "atlas_uri": "ZZZ/Others/e20241204collection-j5tizj/%E7%8B%BC%E5%93%A52/%E7%8B%BC%E5%93%A52.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20241204collection-j5tizj/%E7%8B%BC%E5%93%A52/%E7%8B%BC%E5%93%A52.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.37",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E7%8B%BC%E5%93%A52/%E7%8B%BC%E5%93%A52.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20241204collection-j5tizj/狼哥2",
+    "Spine 版本": "4.2.37",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20241204collection-j5tizj/%E7%8B%BC%E5%93%A52"
+}

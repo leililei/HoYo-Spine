@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20221125aranara_Building_user",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Building_user"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221125aranara/Building_user/Building_user.png",
+      "thumbnail_uri": "GI/Others/e20221125aranara/Building_user/Building_user.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221125aranara/Building_user/Building_user.json",
+      "atlas_uri": "GI/Others/e20221125aranara/Building_user/Building_user.atlas",
+      "texture_uris": [
+        "GI/Others/e20221125aranara/Building_user/Building_user.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20221125aranara/Building_user/Building_user.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221125aranara/Building_user",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221125aranara/Building_user"
+}

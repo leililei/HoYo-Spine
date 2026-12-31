@@ -1,0 +1,32 @@
+{
+  "id": "Miyoushe_index_HanaCG2BG",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "HanaCG2BG"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "Miyoushe/index/HanaCG2BG/HanaCG2BG.png",
+      "thumbnail_uri": "Miyoushe/index/HanaCG2BG/HanaCG2BG.png"
+    },
+    {
+      "type": "spine",
+      "uri": "Miyoushe/index/HanaCG2BG/HanaCG2BG.json",
+      "atlas_uri": "Miyoushe/index/HanaCG2BG/HanaCG2BG.atlas",
+      "texture_uris": [
+        "Miyoushe/index/HanaCG2BG/HanaCG2BG.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "Miyoushe/index/HanaCG2BG/HanaCG2BG.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "Miyoushe",
+    "路径": "Miyoushe/index/HanaCG2BG",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "index"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/Miyoushe/index/HanaCG2BG"
+}

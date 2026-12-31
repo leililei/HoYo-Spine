@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_funina_mubu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "funina_mubu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/funina_mubu/funina_mubu.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/funina_mubu/funina_mubu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/funina_mubu/funina_mubu.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/funina_mubu/funina_mubu.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/funina_mubu/funina_mubu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/funina_mubu/funina_mubu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/funina_mubu",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/funina_mubu"
+}

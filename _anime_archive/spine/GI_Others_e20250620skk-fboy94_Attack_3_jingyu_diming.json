@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250620skk-fboy94_Attack_3_jingyu_diming",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Attack_3_jingyu_diming"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250620skk-fboy94/Attack_3_jingyu_diming/Attack_3_jingyu_diming.png",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/Attack_3_jingyu_diming/Attack_3_jingyu_diming.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250620skk-fboy94/Attack_3_jingyu_diming/Attack_3_jingyu_diming.json",
+      "atlas_uri": "GI/Others/e20250620skk-fboy94/Attack_3_jingyu_diming/Attack_3_jingyu_diming.atlas",
+      "texture_uris": [
+        "GI/Others/e20250620skk-fboy94/Attack_3_jingyu_diming/Attack_3_jingyu_diming.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/Attack_3_jingyu_diming/Attack_3_jingyu_diming.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250620skk-fboy94/Attack_3_jingyu_diming",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250620skk-fboy94/Attack_3_jingyu_diming"
+}

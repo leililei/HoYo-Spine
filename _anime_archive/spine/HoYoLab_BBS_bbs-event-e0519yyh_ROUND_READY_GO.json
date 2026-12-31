@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_bbs-event-e0519yyh_ROUND_READY_GO",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ROUND_READY_GO"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/bbs-event-e0519yyh/ROUND_READY_GO/ROUND_READY_GO.png",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-e0519yyh/ROUND_READY_GO/ROUND_READY_GO.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/bbs-event-e0519yyh/ROUND_READY_GO/ROUND_READY_GO.json",
+      "atlas_uri": "HoYoLab/BBS/bbs-event-e0519yyh/ROUND_READY_GO/ROUND_READY_GO.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/bbs-event-e0519yyh/ROUND_READY_GO/ROUND_READY_GO.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-e0519yyh/ROUND_READY_GO/ROUND_READY_GO.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/bbs-event-e0519yyh/ROUND_READY_GO",
+    "Spine 版本": "4.0.33",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/bbs-event-e0519yyh/ROUND_READY_GO"
+}

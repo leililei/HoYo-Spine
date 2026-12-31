@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_moon_click_xx",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "click_xx"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/moon/click_xx/click_xx.png",
+      "thumbnail_uri": "GI/Others/moon/click_xx/click_xx.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/moon/click_xx/click_xx.json",
+      "atlas_uri": "GI/Others/moon/click_xx/click_xx.atlas",
+      "texture_uris": [
+        "GI/Others/moon/click_xx/click_xx.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Others/moon/click_xx/click_xx.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/moon/click_xx",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/moon/click_xx"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.8_kv_huapeng_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_huapeng_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.8/kv_huapeng_a/kv_huapeng_a.png",
+      "thumbnail_uri": "GI/Preview/4.8/kv_huapeng_a/kv_huapeng_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.8/kv_huapeng_a/kv_huapeng_a.json",
+      "atlas_uri": "GI/Preview/4.8/kv_huapeng_a/kv_huapeng_a.atlas",
+      "texture_uris": [
+        "GI/Preview/4.8/kv_huapeng_a/kv_huapeng_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.32",
+      "thumbnail_uri": "GI/Preview/4.8/kv_huapeng_a/kv_huapeng_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.8/kv_huapeng_a",
+    "Spine 版本": "4.2.32",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.8/kv_huapeng_a"
+}

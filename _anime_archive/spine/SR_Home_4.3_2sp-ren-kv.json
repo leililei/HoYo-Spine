@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_4.3_2sp-ren-kv",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "2sp-ren-kv"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/4.3/2sp-ren-kv/2sp-ren-kv.png",
+      "thumbnail_uri": "SR/Home/4.3/2sp-ren-kv/2sp-ren-kv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/4.3/2sp-ren-kv/2sp-ren-kv.json",
+      "atlas_uri": "SR/Home/4.3/2sp-ren-kv/2sp-ren-kv.atlas",
+      "texture_uris": [
+        "SR/Home/4.3/2sp-ren-kv/2sp-ren-kv.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Home/4.3/2sp-ren-kv/2sp-ren-kv.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/4.3/2sp-ren-kv",
+    "Spine 版本": "4.2.43",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/4.3/2sp-ren-kv"
+}

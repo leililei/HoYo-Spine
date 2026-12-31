@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_5.2_qiasika",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "qiasika"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/5.2/qiasika/qiasika.png",
+      "thumbnail_uri": "GI/Home/5.2/qiasika/qiasika.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/5.2/qiasika/qiasika.json",
+      "atlas_uri": "GI/Home/5.2/qiasika/qiasika.atlas",
+      "texture_uris": [
+        "GI/Home/5.2/qiasika/qiasika.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Home/5.2/qiasika/qiasika.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/5.2/qiasika",
+    "Spine 版本": "4.2.33",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/5.2/qiasika"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "GI_Others_e20261001ugc-ali0ea_ct_a_img",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ct_a_img"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20261001ugc-ali0ea/ct_a_img/ct_a_img.png",
+      "thumbnail_uri": "GI/Others/e20261001ugc-ali0ea/ct_a_img/ct_a_img.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20261001ugc-ali0ea/ct_a_img/ct_a_img.json",
+      "atlas_uri": "GI/Others/e20261001ugc-ali0ea/ct_a_img/ct_a_img.atlas",
+      "texture_uris": [
+        "GI/Others/e20261001ugc-ali0ea/ct_a_img/ct_a_img.png",
+        "GI/Others/e20261001ugc-ali0ea/ct_a_img/ct_a_img_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20261001ugc-ali0ea/ct_a_img/ct_a_img.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20261001ugc-ali0ea/ct_a_img",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20261001ugc-ali0ea/ct_a_img"
+}

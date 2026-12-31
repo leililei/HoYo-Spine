@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Wanderer_bizhi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "bizhi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Wanderer/bizhi/bizhi.png",
+      "thumbnail_uri": "GI/Character/Wanderer/bizhi/bizhi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Wanderer/bizhi/bizhi.json",
+      "atlas_uri": "GI/Character/Wanderer/bizhi/bizhi.atlas",
+      "texture_uris": [
+        "GI/Character/Wanderer/bizhi/bizhi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Character/Wanderer/bizhi/bizhi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Wanderer/bizhi",
+    "Spine 版本": "4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Wanderer/bizhi"
+}

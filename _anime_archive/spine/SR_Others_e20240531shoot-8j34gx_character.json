@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240531shoot-8j34gx_character",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "character"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240531shoot-8j34gx/character/character.png",
+      "thumbnail_uri": "SR/Others/e20240531shoot-8j34gx/character/character.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240531shoot-8j34gx/character/character.json",
+      "atlas_uri": "SR/Others/e20240531shoot-8j34gx/character/character.atlas",
+      "texture_uris": [
+        "SR/Others/e20240531shoot-8j34gx/character/character.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1-from-4.2.20",
+      "thumbnail_uri": "SR/Others/e20240531shoot-8j34gx/character/character.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240531shoot-8j34gx/character",
+    "Spine 版本": "4.1-from-4.2.20",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240531shoot-8j34gx/character"
+}

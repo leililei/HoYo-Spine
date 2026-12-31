@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20230428ai-0x2qd1_left_deco",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "left_deco"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20230428ai-0x2qd1/left_deco/left_deco.png",
+      "thumbnail_uri": "SR/Others/e20230428ai-0x2qd1/left_deco/left_deco.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20230428ai-0x2qd1/left_deco/left_deco.json",
+      "atlas_uri": "SR/Others/e20230428ai-0x2qd1/left_deco/left_deco.atlas",
+      "texture_uris": [
+        "SR/Others/e20230428ai-0x2qd1/left_deco/left_deco.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.20",
+      "thumbnail_uri": "SR/Others/e20230428ai-0x2qd1/left_deco/left_deco.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20230428ai-0x2qd1/left_deco",
+    "Spine 版本": "4.0-from-4.1.20",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20230428ai-0x2qd1/left_deco"
+}

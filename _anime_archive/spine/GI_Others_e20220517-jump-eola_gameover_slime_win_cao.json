@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220517-jump-eola_gameover_slime_win_cao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "gameover_slime_win_cao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220517-jump-eola/gameover_slime_win_cao/gameover_slime_win_cao.png",
+      "thumbnail_uri": "GI/Others/e20220517-jump-eola/gameover_slime_win_cao/gameover_slime_win_cao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220517-jump-eola/gameover_slime_win_cao/gameover_slime_win_cao.json",
+      "atlas_uri": "GI/Others/e20220517-jump-eola/gameover_slime_win_cao/gameover_slime_win_cao.atlas",
+      "texture_uris": [
+        "GI/Others/e20220517-jump-eola/gameover_slime_win_cao/gameover_slime_win_cao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220517-jump-eola/gameover_slime_win_cao/gameover_slime_win_cao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220517-jump-eola/gameover_slime_win_cao",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220517-jump-eola/gameover_slime_win_cao"
+}

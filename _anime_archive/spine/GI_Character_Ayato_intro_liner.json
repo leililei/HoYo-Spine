@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Ayato_intro_liner",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "intro_liner"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Ayato/intro_liner/intro_liner.png",
+      "thumbnail_uri": "GI/Character/Ayato/intro_liner/intro_liner.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Ayato/intro_liner/intro_liner.json",
+      "atlas_uri": "GI/Character/Ayato/intro_liner/intro_liner.atlas",
+      "texture_uris": [
+        "GI/Character/Ayato/intro_liner/intro_liner.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Ayato/intro_liner/intro_liner.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Ayato/intro_liner",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Ayato/intro_liner"
+}

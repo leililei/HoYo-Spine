@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_2.1_flash",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "flash"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.1/flash/flash.png",
+      "thumbnail_uri": "GI/Preview/2.1/flash/flash.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.1/flash/flash.json",
+      "atlas_uri": "GI/Preview/2.1/flash/flash.atlas",
+      "texture_uris": [
+        "GI/Preview/2.1/flash/flash.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.19",
+      "thumbnail_uri": "GI/Preview/2.1/flash/flash.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.1/flash",
+    "Spine 版本": "4.0.19",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.1/flash"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Tighnari_yezi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yezi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Tighnari/yezi/yezi.png",
+      "thumbnail_uri": "GI/Character/Tighnari/yezi/yezi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Tighnari/yezi/yezi.json",
+      "atlas_uri": "GI/Character/Tighnari/yezi/yezi.atlas",
+      "texture_uris": [
+        "GI/Character/Tighnari/yezi/yezi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Tighnari/yezi/yezi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Tighnari/yezi",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Tighnari/yezi"
+}

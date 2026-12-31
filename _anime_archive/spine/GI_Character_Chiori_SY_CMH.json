@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chiori_SY_CMH",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "SY_CMH"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chiori/SY_CMH/SY_CMH.png",
+      "thumbnail_uri": "GI/Character/Chiori/SY_CMH/SY_CMH.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chiori/SY_CMH/SY_CMH.json",
+      "atlas_uri": "GI/Character/Chiori/SY_CMH/SY_CMH.atlas",
+      "texture_uris": [
+        "GI/Character/Chiori/SY_CMH/SY_CMH.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "GI/Character/Chiori/SY_CMH/SY_CMH.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chiori/SY_CMH",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chiori/SY_CMH"
+}

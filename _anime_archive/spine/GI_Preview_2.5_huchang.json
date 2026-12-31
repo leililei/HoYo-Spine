@@ -1,0 +1,34 @@
+{
+  "id": "GI_Preview_2.5_huchang",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "huchang"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.5/huchang/huchang.png",
+      "thumbnail_uri": "GI/Preview/2.5/huchang/huchang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.5/huchang/huchang.json",
+      "atlas_uri": "GI/Preview/2.5/huchang/huchang.atlas",
+      "texture_uris": [
+        "GI/Preview/2.5/huchang/huchang.png",
+        "GI/Preview/2.5/huchang/huchang_2.png",
+        "GI/Preview/2.5/huchang/huchang_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/2.5/huchang/huchang.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.5/huchang",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.5/huchang"
+}

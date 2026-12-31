@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_10_DiXiya_Background",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "10_DiXiya_Background"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/10_DiXiya_Background/10_DiXiya_Background.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/10_DiXiya_Background/10_DiXiya_Background.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/10_DiXiya_Background/10_DiXiya_Background.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/10_DiXiya_Background/10_DiXiya_Background.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/10_DiXiya_Background/10_DiXiya_Background.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/10_DiXiya_Background/10_DiXiya_Background.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/10_DiXiya_Background",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/10_DiXiya_Background"
+}

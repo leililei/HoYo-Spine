@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_4.6_pc04_46kv_an",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "pc04_46kv_an"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/4.6/pc04_46kv_an/pc04_46kv_an.png",
+      "thumbnail_uri": "SR/Home/4.6/pc04_46kv_an/pc04_46kv_an.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/4.6/pc04_46kv_an/pc04_46kv_an.json",
+      "atlas_uri": "SR/Home/4.6/pc04_46kv_an/pc04_46kv_an.atlas",
+      "texture_uris": [
+        "SR/Home/4.6/pc04_46kv_an/pc04_46kv_an.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Home/4.6/pc04_46kv_an/pc04_46kv_an.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/4.6/pc04_46kv_an",
+    "Spine 版本": "4.2.43",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/4.6/pc04_46kv_an"
+}

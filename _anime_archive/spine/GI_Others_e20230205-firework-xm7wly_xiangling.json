@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230205-firework-xm7wly_xiangling",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xiangling"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230205-firework-xm7wly/xiangling/xiangling.png",
+      "thumbnail_uri": "GI/Others/e20230205-firework-xm7wly/xiangling/xiangling.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230205-firework-xm7wly/xiangling/xiangling.json",
+      "atlas_uri": "GI/Others/e20230205-firework-xm7wly/xiangling/xiangling.atlas",
+      "texture_uris": [
+        "GI/Others/e20230205-firework-xm7wly/xiangling/xiangling.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.18",
+      "thumbnail_uri": "GI/Others/e20230205-firework-xm7wly/xiangling/xiangling.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230205-firework-xm7wly/xiangling",
+    "Spine 版本": "4.0-from-4.1.18",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230205-firework-xm7wly/xiangling"
+}

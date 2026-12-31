@@ -1,0 +1,34 @@
+{
+  "id": "SR_Home_4.8_耀嘉音立绘",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "耀嘉音立绘"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/4.8/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98.png",
+      "thumbnail_uri": "SR/Home/4.8/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/4.8/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98.json",
+      "atlas_uri": "SR/Home/4.8/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98.atlas",
+      "texture_uris": [
+        "SR/Home/4.8/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98.png",
+        "SR/Home/4.8/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98_2.png",
+        "SR/Home/4.8/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.19",
+      "thumbnail_uri": "SR/Home/4.8/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/4.8/耀嘉音立绘",
+    "Spine 版本": "4.1.19",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/4.8/%E8%80%80%E5%98%89%E9%9F%B3%E7%AB%8B%E7%BB%98"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_bbs-achievements-search_loading_liuxing_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_liuxing_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/bbs-achievements-search/loading_liuxing_a/loading_liuxing_a.png",
+      "thumbnail_uri": "HoYoLab/GI/bbs-achievements-search/loading_liuxing_a/loading_liuxing_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/bbs-achievements-search/loading_liuxing_a/loading_liuxing_a.json",
+      "atlas_uri": "HoYoLab/GI/bbs-achievements-search/loading_liuxing_a/loading_liuxing_a.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/bbs-achievements-search/loading_liuxing_a/loading_liuxing_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "HoYoLab/GI/bbs-achievements-search/loading_liuxing_a/loading_liuxing_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/bbs-achievements-search/loading_liuxing_a",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/bbs-achievements-search/loading_liuxing_a"
+}

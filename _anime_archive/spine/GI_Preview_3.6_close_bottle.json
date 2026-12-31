@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.6_close_bottle",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "close_bottle"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.6/close_bottle/close_bottle.png",
+      "thumbnail_uri": "GI/Preview/3.6/close_bottle/close_bottle.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.6/close_bottle/close_bottle.json",
+      "atlas_uri": "GI/Preview/3.6/close_bottle/close_bottle.atlas",
+      "texture_uris": [
+        "GI/Preview/3.6/close_bottle/close_bottle.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Preview/3.6/close_bottle/close_bottle.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.6/close_bottle",
+    "Spine 版本": "4.1.17",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.6/close_bottle"
+}

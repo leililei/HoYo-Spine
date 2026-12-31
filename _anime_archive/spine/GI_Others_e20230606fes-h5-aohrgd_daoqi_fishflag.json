@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230606fes-h5-aohrgd_daoqi_fishflag",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "daoqi_fishflag"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230606fes-h5-aohrgd/daoqi_fishflag/daoqi_fishflag.png",
+      "thumbnail_uri": "GI/Others/e20230606fes-h5-aohrgd/daoqi_fishflag/daoqi_fishflag.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230606fes-h5-aohrgd/daoqi_fishflag/daoqi_fishflag.json",
+      "atlas_uri": "GI/Others/e20230606fes-h5-aohrgd/daoqi_fishflag/daoqi_fishflag.atlas",
+      "texture_uris": [
+        "GI/Others/e20230606fes-h5-aohrgd/daoqi_fishflag/daoqi_fishflag.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Others/e20230606fes-h5-aohrgd/daoqi_fishflag/daoqi_fishflag.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230606fes-h5-aohrgd/daoqi_fishflag",
+    "Spine 版本": "4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230606fes-h5-aohrgd/daoqi_fishflag"
+}

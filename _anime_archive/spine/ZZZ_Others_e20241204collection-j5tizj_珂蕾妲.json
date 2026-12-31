@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20241204collection-j5tizj_珂蕾妲",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "珂蕾妲"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E7%8F%82%E8%95%BE%E5%A6%B2/%E7%8F%82%E8%95%BE%E5%A6%B2.png",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E7%8F%82%E8%95%BE%E5%A6%B2/%E7%8F%82%E8%95%BE%E5%A6%B2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E7%8F%82%E8%95%BE%E5%A6%B2/%E7%8F%82%E8%95%BE%E5%A6%B2.json",
+      "atlas_uri": "ZZZ/Others/e20241204collection-j5tizj/%E7%8F%82%E8%95%BE%E5%A6%B2/%E7%8F%82%E8%95%BE%E5%A6%B2.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20241204collection-j5tizj/%E7%8F%82%E8%95%BE%E5%A6%B2/%E7%8F%82%E8%95%BE%E5%A6%B2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.37",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E7%8F%82%E8%95%BE%E5%A6%B2/%E7%8F%82%E8%95%BE%E5%A6%B2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20241204collection-j5tizj/珂蕾妲",
+    "Spine 版本": "4.2.37",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20241204collection-j5tizj/%E7%8F%82%E8%95%BE%E5%A6%B2"
+}

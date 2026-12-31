@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Itto_yidou_drawing",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yidou_drawing"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Itto/yidou_drawing/yidou_drawing.png",
+      "thumbnail_uri": "GI/Character/Itto/yidou_drawing/yidou_drawing.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Itto/yidou_drawing/yidou_drawing.json",
+      "atlas_uri": "GI/Character/Itto/yidou_drawing/yidou_drawing.atlas",
+      "texture_uris": [
+        "GI/Character/Itto/yidou_drawing/yidou_drawing.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Itto/yidou_drawing/yidou_drawing.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Itto/yidou_drawing",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Itto/yidou_drawing"
+}

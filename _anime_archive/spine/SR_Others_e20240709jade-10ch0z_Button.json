@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240709jade-10ch0z_Button",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Button"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240709jade-10ch0z/Button/Button.png",
+      "thumbnail_uri": "SR/Others/e20240709jade-10ch0z/Button/Button.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240709jade-10ch0z/Button/Button.json",
+      "atlas_uri": "SR/Others/e20240709jade-10ch0z/Button/Button.atlas",
+      "texture_uris": [
+        "SR/Others/e20240709jade-10ch0z/Button/Button.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.32",
+      "thumbnail_uri": "SR/Others/e20240709jade-10ch0z/Button/Button.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240709jade-10ch0z/Button",
+    "Spine 版本": "4.2.32",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240709jade-10ch0z/Button"
+}

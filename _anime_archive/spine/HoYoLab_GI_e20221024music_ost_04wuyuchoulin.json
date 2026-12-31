@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20221024music_ost_04wuyuchoulin",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "04wuyuchoulin"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20221024music_ost/04wuyuchoulin/04wuyuchoulin.png",
+      "thumbnail_uri": "HoYoLab/GI/e20221024music_ost/04wuyuchoulin/04wuyuchoulin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20221024music_ost/04wuyuchoulin/04wuyuchoulin.json",
+      "atlas_uri": "HoYoLab/GI/e20221024music_ost/04wuyuchoulin/04wuyuchoulin.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20221024music_ost/04wuyuchoulin/04wuyuchoulin.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.11",
+      "thumbnail_uri": "HoYoLab/GI/e20221024music_ost/04wuyuchoulin/04wuyuchoulin.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20221024music_ost/04wuyuchoulin",
+    "Spine 版本": "4.0-from-4.1.11",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20221024music_ost/04wuyuchoulin"
+}

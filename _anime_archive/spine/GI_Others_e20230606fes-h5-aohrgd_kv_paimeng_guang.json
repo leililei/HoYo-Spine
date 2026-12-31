@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230606fes-h5-aohrgd_kv_paimeng_guang",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_paimeng_guang"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230606fes-h5-aohrgd/kv_paimeng_guang/kv_paimeng_guang.png",
+      "thumbnail_uri": "GI/Others/e20230606fes-h5-aohrgd/kv_paimeng_guang/kv_paimeng_guang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230606fes-h5-aohrgd/kv_paimeng_guang/kv_paimeng_guang.json",
+      "atlas_uri": "GI/Others/e20230606fes-h5-aohrgd/kv_paimeng_guang/kv_paimeng_guang.atlas",
+      "texture_uris": [
+        "GI/Others/e20230606fes-h5-aohrgd/kv_paimeng_guang/kv_paimeng_guang.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Others/e20230606fes-h5-aohrgd/kv_paimeng_guang/kv_paimeng_guang.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230606fes-h5-aohrgd/kv_paimeng_guang",
+    "Spine 版本": "4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230606fes-h5-aohrgd/kv_paimeng_guang"
+}

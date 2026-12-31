@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Itto_sky_mouotain_cloud",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "sky_mouotain_cloud"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Itto/sky_mouotain_cloud/sky_mouotain_cloud.png",
+      "thumbnail_uri": "GI/Character/Itto/sky_mouotain_cloud/sky_mouotain_cloud.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Itto/sky_mouotain_cloud/sky_mouotain_cloud.json",
+      "atlas_uri": "GI/Character/Itto/sky_mouotain_cloud/sky_mouotain_cloud.atlas",
+      "texture_uris": [
+        "GI/Character/Itto/sky_mouotain_cloud/sky_mouotain_cloud.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Itto/sky_mouotain_cloud/sky_mouotain_cloud.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Itto/sky_mouotain_cloud",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Itto/sky_mouotain_cloud"
+}

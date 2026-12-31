@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20240706-dripfest-hczagt_m_aibi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "m_aibi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20240706-dripfest-hczagt/m_aibi/m_aibi.png",
+      "thumbnail_uri": "ZZZ/Others/e20240706-dripfest-hczagt/m_aibi/m_aibi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20240706-dripfest-hczagt/m_aibi/m_aibi.json",
+      "atlas_uri": "ZZZ/Others/e20240706-dripfest-hczagt/m_aibi/m_aibi.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20240706-dripfest-hczagt/m_aibi/m_aibi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.32",
+      "thumbnail_uri": "ZZZ/Others/e20240706-dripfest-hczagt/m_aibi/m_aibi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20240706-dripfest-hczagt/m_aibi",
+    "Spine 版本": "4.2.32",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20240706-dripfest-hczagt/m_aibi"
+}

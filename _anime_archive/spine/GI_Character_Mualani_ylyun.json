@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Mualani_ylyun",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ylyun"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Mualani/ylyun/ylyun.png",
+      "thumbnail_uri": "GI/Character/Mualani/ylyun/ylyun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Mualani/ylyun/ylyun.json",
+      "atlas_uri": "GI/Character/Mualani/ylyun/ylyun.atlas",
+      "texture_uris": [
+        "GI/Character/Mualani/ylyun/ylyun.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.35",
+      "thumbnail_uri": "GI/Character/Mualani/ylyun/ylyun.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Mualani/ylyun",
+    "Spine 版本": "4.2.35",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Mualani/ylyun"
+}

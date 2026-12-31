@@ -1,0 +1,33 @@
+{
+  "id": "GI_Preview_2.1_leishen",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "leishen"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.1/leishen/leishen.png",
+      "thumbnail_uri": "GI/Preview/2.1/leishen/leishen.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.1/leishen/leishen.json",
+      "atlas_uri": "GI/Preview/2.1/leishen/leishen.atlas",
+      "texture_uris": [
+        "GI/Preview/2.1/leishen/leishen.png",
+        "GI/Preview/2.1/leishen/leishen_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.19",
+      "thumbnail_uri": "GI/Preview/2.1/leishen/leishen.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.1/leishen",
+    "Spine 版本": "4.0.19",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.1/leishen"
+}

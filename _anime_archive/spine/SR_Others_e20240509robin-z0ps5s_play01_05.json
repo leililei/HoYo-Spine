@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240509robin-z0ps5s_play01_05",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "play01_05"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240509robin-z0ps5s/play01_05/play01_05.png",
+      "thumbnail_uri": "SR/Others/e20240509robin-z0ps5s/play01_05/play01_05.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240509robin-z0ps5s/play01_05/play01_05.json",
+      "atlas_uri": "SR/Others/e20240509robin-z0ps5s/play01_05/play01_05.atlas",
+      "texture_uris": [
+        "SR/Others/e20240509robin-z0ps5s/play01_05/play01_05.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "SR/Others/e20240509robin-z0ps5s/play01_05/play01_05.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240509robin-z0ps5s/play01_05",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240509robin-z0ps5s/play01_05"
+}

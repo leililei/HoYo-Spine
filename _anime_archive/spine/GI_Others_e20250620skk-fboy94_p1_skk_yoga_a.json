@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250620skk-fboy94_p1_skk_yoga_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p1_skk_yoga_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250620skk-fboy94/p1_skk_yoga_a/p1_skk_yoga_a.png",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/p1_skk_yoga_a/p1_skk_yoga_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250620skk-fboy94/p1_skk_yoga_a/p1_skk_yoga_a.json",
+      "atlas_uri": "GI/Others/e20250620skk-fboy94/p1_skk_yoga_a/p1_skk_yoga_a.atlas",
+      "texture_uris": [
+        "GI/Others/e20250620skk-fboy94/p1_skk_yoga_a/p1_skk_yoga_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/p1_skk_yoga_a/p1_skk_yoga_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250620skk-fboy94/p1_skk_yoga_a",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250620skk-fboy94/p1_skk_yoga_a"
+}

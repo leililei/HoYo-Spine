@@ -1,0 +1,33 @@
+{
+  "id": "GI_Preview_4.0_zhongli",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "zhongli"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.0/zhongli/zhongli.png",
+      "thumbnail_uri": "GI/Preview/4.0/zhongli/zhongli.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.0/zhongli/zhongli.json",
+      "atlas_uri": "GI/Preview/4.0/zhongli/zhongli.atlas",
+      "texture_uris": [
+        "GI/Preview/4.0/zhongli/zhongli.png",
+        "GI/Preview/4.0/zhongli/zhongli_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/4.0/zhongli/zhongli.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.0/zhongli",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.0/zhongli"
+}

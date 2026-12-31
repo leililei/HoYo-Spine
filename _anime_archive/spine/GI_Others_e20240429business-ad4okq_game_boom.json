@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240429business-ad4okq_game_boom",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_boom"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240429business-ad4okq/game_boom/game_boom.png",
+      "thumbnail_uri": "GI/Others/e20240429business-ad4okq/game_boom/game_boom.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240429business-ad4okq/game_boom/game_boom.json",
+      "atlas_uri": "GI/Others/e20240429business-ad4okq/game_boom/game_boom.atlas",
+      "texture_uris": [
+        "GI/Others/e20240429business-ad4okq/game_boom/game_boom.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Others/e20240429business-ad4okq/game_boom/game_boom.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240429business-ad4okq/game_boom",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240429business-ad4okq/game_boom"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.4_closeshot_yydeng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "closeshot_yydeng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.4/closeshot_yydeng/closeshot_yydeng.png",
+      "thumbnail_uri": "GI/Preview/3.4/closeshot_yydeng/closeshot_yydeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.4/closeshot_yydeng/closeshot_yydeng.json",
+      "atlas_uri": "GI/Preview/3.4/closeshot_yydeng/closeshot_yydeng.atlas",
+      "texture_uris": [
+        "GI/Preview/3.4/closeshot_yydeng/closeshot_yydeng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/3.4/closeshot_yydeng/closeshot_yydeng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.4/closeshot_yydeng",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.4/closeshot_yydeng"
+}

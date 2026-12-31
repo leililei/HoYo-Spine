@@ -1,0 +1,34 @@
+{
+  "id": "HoYoLab_BBS_bbs-event-20230908mimo_loading_circle",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_circle"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/bbs-event-20230908mimo/loading_circle/loading_circle.png",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-20230908mimo/loading_circle/loading_circle.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/bbs-event-20230908mimo/loading_circle/loading_circle.json",
+      "atlas_uri": "HoYoLab/BBS/bbs-event-20230908mimo/loading_circle/loading_circle.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/bbs-event-20230908mimo/loading_circle/loading_circle.png",
+        "HoYoLab/BBS/bbs-event-20230908mimo/loading_circle/loading_circle_2.png",
+        "HoYoLab/BBS/bbs-event-20230908mimo/loading_circle/loading_circle_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-20230908mimo/loading_circle/loading_circle.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/bbs-event-20230908mimo/loading_circle",
+    "Spine 版本": "4.1.17",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/bbs-event-20230908mimo/loading_circle"
+}

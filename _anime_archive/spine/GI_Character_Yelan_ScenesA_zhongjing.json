@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Yelan_ScenesA_zhongjing",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ScenesA_zhongjing"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Yelan/ScenesA_zhongjing/ScenesA_zhongjing.png",
+      "thumbnail_uri": "GI/Character/Yelan/ScenesA_zhongjing/ScenesA_zhongjing.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Yelan/ScenesA_zhongjing/ScenesA_zhongjing.json",
+      "atlas_uri": "GI/Character/Yelan/ScenesA_zhongjing/ScenesA_zhongjing.atlas",
+      "texture_uris": [
+        "GI/Character/Yelan/ScenesA_zhongjing/ScenesA_zhongjing.png",
+        "GI/Character/Yelan/ScenesA_zhongjing/ScenesA_zhongjing_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Yelan/ScenesA_zhongjing/ScenesA_zhongjing.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Yelan/ScenesA_zhongjing",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Yelan/ScenesA_zhongjing"
+}

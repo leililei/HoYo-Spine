@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xianyun_XianYun_KV_02_Leaves",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "XianYun_KV_02_Leaves"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/XianYun_KV_02_Leaves/XianYun_KV_02_Leaves.png",
+      "thumbnail_uri": "GI/Character/Xianyun/XianYun_KV_02_Leaves/XianYun_KV_02_Leaves.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/XianYun_KV_02_Leaves/XianYun_KV_02_Leaves.json",
+      "atlas_uri": "GI/Character/Xianyun/XianYun_KV_02_Leaves/XianYun_KV_02_Leaves.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/XianYun_KV_02_Leaves/XianYun_KV_02_Leaves.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/XianYun_KV_02_Leaves/XianYun_KV_02_Leaves.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/XianYun_KV_02_Leaves",
+    "Spine 版本": "4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/XianYun_KV_02_Leaves"
+}

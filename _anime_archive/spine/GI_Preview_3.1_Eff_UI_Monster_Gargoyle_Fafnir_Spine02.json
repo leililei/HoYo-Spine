@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.1_Eff_UI_Monster_Gargoyle_Fafnir_Spine02",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Eff_UI_Monster_Gargoyle_Fafnir_Spine02"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.1/Eff_UI_Monster_Gargoyle_Fafnir_Spine02/Eff_UI_Monster_Gargoyle_Fafnir_Spine02.png",
+      "thumbnail_uri": "GI/Preview/3.1/Eff_UI_Monster_Gargoyle_Fafnir_Spine02/Eff_UI_Monster_Gargoyle_Fafnir_Spine02.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.1/Eff_UI_Monster_Gargoyle_Fafnir_Spine02/Eff_UI_Monster_Gargoyle_Fafnir_Spine02.json",
+      "atlas_uri": "GI/Preview/3.1/Eff_UI_Monster_Gargoyle_Fafnir_Spine02/Eff_UI_Monster_Gargoyle_Fafnir_Spine02.atlas",
+      "texture_uris": [
+        "GI/Preview/3.1/Eff_UI_Monster_Gargoyle_Fafnir_Spine02/Eff_UI_Monster_Gargoyle_Fafnir_Spine02.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/3.1/Eff_UI_Monster_Gargoyle_Fafnir_Spine02/Eff_UI_Monster_Gargoyle_Fafnir_Spine02.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.1/Eff_UI_Monster_Gargoyle_Fafnir_Spine02",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.1/Eff_UI_Monster_Gargoyle_Fafnir_Spine02"
+}

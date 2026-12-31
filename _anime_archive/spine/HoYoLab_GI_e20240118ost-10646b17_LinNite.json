@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_LinNite",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "LinNite"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/LinNite/LinNite.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/LinNite/LinNite.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/LinNite/LinNite.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/LinNite/LinNite.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/LinNite/LinNite.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/LinNite/LinNite.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/LinNite",
+    "Spine 版本": "4.1.24",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/LinNite"
+}

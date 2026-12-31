@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Xianyun_XianYun_KV_01_Light",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "XianYun_KV_01_Light"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/XianYun_KV_01_Light/XianYun_KV_01_Light.png",
+      "thumbnail_uri": "GI/Character/Xianyun/XianYun_KV_01_Light/XianYun_KV_01_Light.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/XianYun_KV_01_Light/XianYun_KV_01_Light.json",
+      "atlas_uri": "GI/Character/Xianyun/XianYun_KV_01_Light/XianYun_KV_01_Light.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/XianYun_KV_01_Light/XianYun_KV_01_Light.png",
+        "GI/Character/Xianyun/XianYun_KV_01_Light/XianYun_KV_01_Light_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/XianYun_KV_01_Light/XianYun_KV_01_Light.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/XianYun_KV_01_Light",
+    "Spine 版本": "4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/XianYun_KV_01_Light"
+}

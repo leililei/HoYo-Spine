@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20230930public-welfare_loading_yinfu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_yinfu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20230930public-welfare/loading_yinfu/loading_yinfu.png",
+      "thumbnail_uri": "HI3/e20230930public-welfare/loading_yinfu/loading_yinfu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20230930public-welfare/loading_yinfu/loading_yinfu.json",
+      "atlas_uri": "HI3/e20230930public-welfare/loading_yinfu/loading_yinfu.atlas",
+      "texture_uris": [
+        "HI3/e20230930public-welfare/loading_yinfu/loading_yinfu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "HI3/e20230930public-welfare/loading_yinfu/loading_yinfu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20230930public-welfare/loading_yinfu",
+    "Spine 版本": "4.1.23",
+    "类型": "e20230930public-welfare"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20230930public-welfare/loading_yinfu"
+}

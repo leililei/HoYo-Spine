@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Xianyun_tc",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "tc"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/tc/tc.png",
+      "thumbnail_uri": "GI/Character/Xianyun/tc/tc.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/tc/tc.json",
+      "atlas_uri": "GI/Character/Xianyun/tc/tc.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/tc/tc.png",
+        "GI/Character/Xianyun/tc/tc_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/tc/tc.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/tc",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/tc"
+}

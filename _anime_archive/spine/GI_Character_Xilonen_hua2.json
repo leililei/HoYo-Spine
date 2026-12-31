@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xilonen_hua2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "hua2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xilonen/hua2/hua2.png",
+      "thumbnail_uri": "GI/Character/Xilonen/hua2/hua2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xilonen/hua2/hua2.json",
+      "atlas_uri": "GI/Character/Xilonen/hua2/hua2.atlas",
+      "texture_uris": [
+        "GI/Character/Xilonen/hua2/hua2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Character/Xilonen/hua2/hua2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xilonen/hua2",
+    "Spine 版本": "4.2.36",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xilonen/hua2"
+}

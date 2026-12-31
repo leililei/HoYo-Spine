@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20221221novel-mf6wnm_guanqia_leaf",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "guanqia_leaf"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221221novel-mf6wnm/guanqia_leaf/guanqia_leaf.png",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/guanqia_leaf/guanqia_leaf.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221221novel-mf6wnm/guanqia_leaf/guanqia_leaf.json",
+      "atlas_uri": "GI/Others/e20221221novel-mf6wnm/guanqia_leaf/guanqia_leaf.atlas",
+      "texture_uris": [
+        "GI/Others/e20221221novel-mf6wnm/guanqia_leaf/guanqia_leaf.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/guanqia_leaf/guanqia_leaf.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221221novel-mf6wnm/guanqia_leaf",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221221novel-mf6wnm/guanqia_leaf"
+}

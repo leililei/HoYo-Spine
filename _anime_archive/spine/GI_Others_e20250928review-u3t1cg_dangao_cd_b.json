@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250928review-u3t1cg_dangao_cd_b",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "dangao_cd_b"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250928review-u3t1cg/dangao_cd_b/dangao_cd_b.png",
+      "thumbnail_uri": "GI/Others/e20250928review-u3t1cg/dangao_cd_b/dangao_cd_b.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250928review-u3t1cg/dangao_cd_b/dangao_cd_b.json",
+      "atlas_uri": "GI/Others/e20250928review-u3t1cg/dangao_cd_b/dangao_cd_b.atlas",
+      "texture_uris": [
+        "GI/Others/e20250928review-u3t1cg/dangao_cd_b/dangao_cd_b.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20250928review-u3t1cg/dangao_cd_b/dangao_cd_b.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250928review-u3t1cg/dangao_cd_b",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250928review-u3t1cg/dangao_cd_b"
+}

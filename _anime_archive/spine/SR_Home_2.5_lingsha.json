@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_2.5_lingsha",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "lingsha"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/2.5/lingsha/lingsha.png",
+      "thumbnail_uri": "SR/Home/2.5/lingsha/lingsha.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/2.5/lingsha/lingsha.json",
+      "atlas_uri": "SR/Home/2.5/lingsha/lingsha.atlas",
+      "texture_uris": [
+        "SR/Home/2.5/lingsha/lingsha.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Home/2.5/lingsha/lingsha.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/2.5/lingsha",
+    "Spine 版本": "4.2.33",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/2.5/lingsha"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "HNA_Home_20250829_kv_nanawu_mob",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_nanawu_mob"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HNA/Home/20250829/kv_nanawu_mob/kv_nanawu_mob.png",
+      "thumbnail_uri": "HNA/Home/20250829/kv_nanawu_mob/kv_nanawu_mob.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HNA/Home/20250829/kv_nanawu_mob/kv_nanawu_mob.json",
+      "atlas_uri": "HNA/Home/20250829/kv_nanawu_mob/kv_nanawu_mob.atlas",
+      "texture_uris": [
+        "HNA/Home/20250829/kv_nanawu_mob/kv_nanawu_mob.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "HNA/Home/20250829/kv_nanawu_mob/kv_nanawu_mob.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HNA",
+    "路径": "HNA/Home/20250829/kv_nanawu_mob",
+    "Spine 版本": "4.2.43",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HNA/Home/20250829/kv_nanawu_mob"
+}

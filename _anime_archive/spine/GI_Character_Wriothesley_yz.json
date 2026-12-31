@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Wriothesley_yz",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yz"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Wriothesley/yz/yz.png",
+      "thumbnail_uri": "GI/Character/Wriothesley/yz/yz.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Wriothesley/yz/yz.json",
+      "atlas_uri": "GI/Character/Wriothesley/yz/yz.atlas",
+      "texture_uris": [
+        "GI/Character/Wriothesley/yz/yz.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Wriothesley/yz/yz.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Wriothesley/yz",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Wriothesley/yz"
+}

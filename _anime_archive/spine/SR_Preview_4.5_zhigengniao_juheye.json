@@ -1,0 +1,34 @@
+{
+  "id": "SR_Preview_4.5_zhigengniao_juheye",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "zhigengniao_juheye"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/4.5/zhigengniao_juheye/zhigengniao_juheye.png",
+      "thumbnail_uri": "SR/Preview/4.5/zhigengniao_juheye/zhigengniao_juheye.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/4.5/zhigengniao_juheye/zhigengniao_juheye.json",
+      "atlas_uri": "SR/Preview/4.5/zhigengniao_juheye/zhigengniao_juheye.atlas",
+      "texture_uris": [
+        "SR/Preview/4.5/zhigengniao_juheye/zhigengniao_juheye.png",
+        "SR/Preview/4.5/zhigengniao_juheye/zhigengniao_juheye_2.png",
+        "SR/Preview/4.5/zhigengniao_juheye/zhigengniao_juheye_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.58",
+      "thumbnail_uri": "SR/Preview/4.5/zhigengniao_juheye/zhigengniao_juheye.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/4.5/zhigengniao_juheye",
+    "Spine 版本": "4.0.58",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/4.5/zhigengniao_juheye"
+}

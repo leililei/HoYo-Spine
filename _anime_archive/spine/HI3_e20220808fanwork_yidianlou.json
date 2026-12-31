@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20220808fanwork_yidianlou",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yidianlou"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20220808fanwork/yidianlou/yidianlou.png",
+      "thumbnail_uri": "HI3/e20220808fanwork/yidianlou/yidianlou.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20220808fanwork/yidianlou/yidianlou.json",
+      "atlas_uri": "HI3/e20220808fanwork/yidianlou/yidianlou.atlas",
+      "texture_uris": [
+        "HI3/e20220808fanwork/yidianlou/yidianlou.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HI3/e20220808fanwork/yidianlou/yidianlou.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20220808fanwork/yidianlou",
+    "Spine 版本": "4.0.33",
+    "类型": "e20220808fanwork"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20220808fanwork/yidianlou"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_3.5_kv_haiseyin_bg",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_haiseyin_bg"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/3.5/kv_haiseyin_bg/kv_haiseyin_bg.png",
+      "thumbnail_uri": "SR/Preview/3.5/kv_haiseyin_bg/kv_haiseyin_bg.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/3.5/kv_haiseyin_bg/kv_haiseyin_bg.json",
+      "atlas_uri": "SR/Preview/3.5/kv_haiseyin_bg/kv_haiseyin_bg.atlas",
+      "texture_uris": [
+        "SR/Preview/3.5/kv_haiseyin_bg/kv_haiseyin_bg.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Preview/3.5/kv_haiseyin_bg/kv_haiseyin_bg.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/3.5/kv_haiseyin_bg",
+    "Spine 版本": "4.2.43",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/3.5/kv_haiseyin_bg"
+}

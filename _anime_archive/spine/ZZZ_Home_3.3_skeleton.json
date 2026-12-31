@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Home_3.3_skeleton",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "skeleton"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Home/3.3/skeleton/skeleton.png",
+      "thumbnail_uri": "ZZZ/Home/3.3/skeleton/skeleton.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Home/3.3/skeleton/skeleton.json",
+      "atlas_uri": "ZZZ/Home/3.3/skeleton/skeleton.atlas",
+      "texture_uris": [
+        "ZZZ/Home/3.3/skeleton/skeleton.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "ZZZ/Home/3.3/skeleton/skeleton.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Home/3.3/skeleton",
+    "Spine 版本": "4.2.40",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Home/3.3/skeleton"
+}

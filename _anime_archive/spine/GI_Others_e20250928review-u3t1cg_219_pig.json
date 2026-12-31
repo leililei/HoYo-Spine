@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250928review-u3t1cg_219_pig",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "219_pig"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250928review-u3t1cg/219_pig/219_pig.png",
+      "thumbnail_uri": "GI/Others/e20250928review-u3t1cg/219_pig/219_pig.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250928review-u3t1cg/219_pig/219_pig.json",
+      "atlas_uri": "GI/Others/e20250928review-u3t1cg/219_pig/219_pig.atlas",
+      "texture_uris": [
+        "GI/Others/e20250928review-u3t1cg/219_pig/219_pig.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20250928review-u3t1cg/219_pig/219_pig.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250928review-u3t1cg/219_pig",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250928review-u3t1cg/219_pig"
+}

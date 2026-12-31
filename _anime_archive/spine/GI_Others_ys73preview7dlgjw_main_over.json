@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_ys73preview7dlgjw_main_over",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "main_over"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/ys73preview7dlgjw/main_over/main_over.png",
+      "thumbnail_uri": "GI/Others/ys73preview7dlgjw/main_over/main_over.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/ys73preview7dlgjw/main_over/main_over.json",
+      "atlas_uri": "GI/Others/ys73preview7dlgjw/main_over/main_over.atlas",
+      "texture_uris": [
+        "GI/Others/ys73preview7dlgjw/main_over/main_over.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/ys73preview7dlgjw/main_over/main_over.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/ys73preview7dlgjw/main_over",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/ys73preview7dlgjw/main_over"
+}

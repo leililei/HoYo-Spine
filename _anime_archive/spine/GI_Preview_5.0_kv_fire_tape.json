@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_5.0_kv_fire_tape",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_fire_tape"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/5.0/kv_fire_tape/kv_fire_tape.png",
+      "thumbnail_uri": "GI/Preview/5.0/kv_fire_tape/kv_fire_tape.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/5.0/kv_fire_tape/kv_fire_tape.json",
+      "atlas_uri": "GI/Preview/5.0/kv_fire_tape/kv_fire_tape.atlas",
+      "texture_uris": [
+        "GI/Preview/5.0/kv_fire_tape/kv_fire_tape.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Preview/5.0/kv_fire_tape/kv_fire_tape.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/5.0/kv_fire_tape",
+    "Spine 版本": "4.2.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/5.0/kv_fire_tape"
+}

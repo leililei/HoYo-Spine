@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Yelan_ScenesA_langan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ScenesA_langan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Yelan/ScenesA_langan/ScenesA_langan.png",
+      "thumbnail_uri": "GI/Character/Yelan/ScenesA_langan/ScenesA_langan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Yelan/ScenesA_langan/ScenesA_langan.json",
+      "atlas_uri": "GI/Character/Yelan/ScenesA_langan/ScenesA_langan.atlas",
+      "texture_uris": [
+        "GI/Character/Yelan/ScenesA_langan/ScenesA_langan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Yelan/ScenesA_langan/ScenesA_langan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Yelan/ScenesA_langan",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Yelan/ScenesA_langan"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20240718bet-nruuba_xina_tx",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xina_tx"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20240718bet-nruuba/xina_tx/xina_tx.png",
+      "thumbnail_uri": "HI3/e20240718bet-nruuba/xina_tx/xina_tx.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20240718bet-nruuba/xina_tx/xina_tx.json",
+      "atlas_uri": "HI3/e20240718bet-nruuba/xina_tx/xina_tx.atlas",
+      "texture_uris": [
+        "HI3/e20240718bet-nruuba/xina_tx/xina_tx.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "HI3/e20240718bet-nruuba/xina_tx/xina_tx.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20240718bet-nruuba/xina_tx",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "e20240718bet-nruuba"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20240718bet-nruuba/xina_tx"
+}

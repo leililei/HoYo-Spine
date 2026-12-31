@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240208lantern-vc7vnh_game_5_option_2_emoji_girl",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_5_option_2_emoji_girl"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240208lantern-vc7vnh/game_5_option_2_emoji_girl/game_5_option_2_emoji_girl.png",
+      "thumbnail_uri": "GI/Others/e20240208lantern-vc7vnh/game_5_option_2_emoji_girl/game_5_option_2_emoji_girl.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240208lantern-vc7vnh/game_5_option_2_emoji_girl/game_5_option_2_emoji_girl.json",
+      "atlas_uri": "GI/Others/e20240208lantern-vc7vnh/game_5_option_2_emoji_girl/game_5_option_2_emoji_girl.atlas",
+      "texture_uris": [
+        "GI/Others/e20240208lantern-vc7vnh/game_5_option_2_emoji_girl/game_5_option_2_emoji_girl.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Others/e20240208lantern-vc7vnh/game_5_option_2_emoji_girl/game_5_option_2_emoji_girl.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240208lantern-vc7vnh/game_5_option_2_emoji_girl",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240208lantern-vc7vnh/game_5_option_2_emoji_girl"
+}

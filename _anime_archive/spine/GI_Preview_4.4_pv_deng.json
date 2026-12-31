@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.4_pv_deng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "pv_deng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.4/pv_deng/pv_deng.png",
+      "thumbnail_uri": "GI/Preview/4.4/pv_deng/pv_deng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.4/pv_deng/pv_deng.json",
+      "atlas_uri": "GI/Preview/4.4/pv_deng/pv_deng.atlas",
+      "texture_uris": [
+        "GI/Preview/4.4/pv_deng/pv_deng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Preview/4.4/pv_deng/pv_deng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.4/pv_deng",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.4/pv_deng"
+}

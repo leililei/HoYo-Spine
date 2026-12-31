@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Arlecchino_p45",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p45"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Arlecchino/p45/p45.png",
+      "thumbnail_uri": "GI/Character/Arlecchino/p45/p45.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Arlecchino/p45/p45.json",
+      "atlas_uri": "GI/Character/Arlecchino/p45/p45.atlas",
+      "texture_uris": [
+        "GI/Character/Arlecchino/p45/p45.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Arlecchino/p45/p45.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Arlecchino/p45",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Arlecchino/p45"
+}

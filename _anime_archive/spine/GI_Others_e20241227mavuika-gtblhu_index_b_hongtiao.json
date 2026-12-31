@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20241227mavuika-gtblhu_index_b_hongtiao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_b_hongtiao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20241227mavuika-gtblhu/index_b_hongtiao/index_b_hongtiao.png",
+      "thumbnail_uri": "GI/Others/e20241227mavuika-gtblhu/index_b_hongtiao/index_b_hongtiao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20241227mavuika-gtblhu/index_b_hongtiao/index_b_hongtiao.json",
+      "atlas_uri": "GI/Others/e20241227mavuika-gtblhu/index_b_hongtiao/index_b_hongtiao.atlas",
+      "texture_uris": [
+        "GI/Others/e20241227mavuika-gtblhu/index_b_hongtiao/index_b_hongtiao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Others/e20241227mavuika-gtblhu/index_b_hongtiao/index_b_hongtiao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20241227mavuika-gtblhu/index_b_hongtiao",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20241227mavuika-gtblhu/index_b_hongtiao"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20240301cb3test-yenmdu_game_zhuanpang",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_zhuanpang"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/game_zhuanpang/game_zhuanpang.png",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/game_zhuanpang/game_zhuanpang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/game_zhuanpang/game_zhuanpang.json",
+      "atlas_uri": "ZZZ/Others/e20240301cb3test-yenmdu/game_zhuanpang/game_zhuanpang.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20240301cb3test-yenmdu/game_zhuanpang/game_zhuanpang.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/game_zhuanpang/game_zhuanpang.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20240301cb3test-yenmdu/game_zhuanpang",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20240301cb3test-yenmdu/game_zhuanpang"
+}

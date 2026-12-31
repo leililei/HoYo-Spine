@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_1.5_hanya3",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "hanya3"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/1.5/hanya3/hanya3.png",
+      "thumbnail_uri": "SR/Preview/1.5/hanya3/hanya3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/1.5/hanya3/hanya3.json",
+      "atlas_uri": "SR/Preview/1.5/hanya3/hanya3.atlas",
+      "texture_uris": [
+        "SR/Preview/1.5/hanya3/hanya3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "SR/Preview/1.5/hanya3/hanya3.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/1.5/hanya3",
+    "Spine 版本": "4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/1.5/hanya3"
+}

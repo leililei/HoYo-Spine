@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240709jade-10ch0z_loading_chain",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_chain"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240709jade-10ch0z/loading_chain/loading_chain.png",
+      "thumbnail_uri": "SR/Others/e20240709jade-10ch0z/loading_chain/loading_chain.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240709jade-10ch0z/loading_chain/loading_chain.json",
+      "atlas_uri": "SR/Others/e20240709jade-10ch0z/loading_chain/loading_chain.atlas",
+      "texture_uris": [
+        "SR/Others/e20240709jade-10ch0z/loading_chain/loading_chain.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.22",
+      "thumbnail_uri": "SR/Others/e20240709jade-10ch0z/loading_chain/loading_chain.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240709jade-10ch0z/loading_chain",
+    "Spine 版本": "4.2.22",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240709jade-10ch0z/loading_chain"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20251231reserve-ygor75_p1_floor",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p1_floor"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20251231reserve-ygor75/p1_floor/p1_floor.png",
+      "thumbnail_uri": "GI/Others/e20251231reserve-ygor75/p1_floor/p1_floor.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20251231reserve-ygor75/p1_floor/p1_floor.json",
+      "atlas_uri": "GI/Others/e20251231reserve-ygor75/p1_floor/p1_floor.atlas",
+      "texture_uris": [
+        "GI/Others/e20251231reserve-ygor75/p1_floor/p1_floor.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20251231reserve-ygor75/p1_floor/p1_floor.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20251231reserve-ygor75/p1_floor",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20251231reserve-ygor75/p1_floor"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20221102exam_dangandai",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "dangandai"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20221102exam/dangandai/dangandai.png",
+      "thumbnail_uri": "SR/Others/e20221102exam/dangandai/dangandai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20221102exam/dangandai/dangandai.json",
+      "atlas_uri": "SR/Others/e20221102exam/dangandai/dangandai.atlas",
+      "texture_uris": [
+        "SR/Others/e20221102exam/dangandai/dangandai.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "SR/Others/e20221102exam/dangandai/dangandai.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20221102exam/dangandai",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20221102exam/dangandai"
+}

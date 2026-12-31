@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230205-firework-xm7wly_keli",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "keli"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230205-firework-xm7wly/keli/keli.png",
+      "thumbnail_uri": "GI/Others/e20230205-firework-xm7wly/keli/keli.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230205-firework-xm7wly/keli/keli.json",
+      "atlas_uri": "GI/Others/e20230205-firework-xm7wly/keli/keli.atlas",
+      "texture_uris": [
+        "GI/Others/e20230205-firework-xm7wly/keli/keli.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.18",
+      "thumbnail_uri": "GI/Others/e20230205-firework-xm7wly/keli/keli.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230205-firework-xm7wly/keli",
+    "Spine 版本": "4.0-from-4.1.18",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230205-firework-xm7wly/keli"
+}

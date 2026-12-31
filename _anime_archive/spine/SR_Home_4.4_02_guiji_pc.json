@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_4.4_02_guiji_pc",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "02_guiji_pc"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/4.4/02_guiji_pc/02_guiji_pc.png",
+      "thumbnail_uri": "SR/Home/4.4/02_guiji_pc/02_guiji_pc.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/4.4/02_guiji_pc/02_guiji_pc.json",
+      "atlas_uri": "SR/Home/4.4/02_guiji_pc/02_guiji_pc.atlas",
+      "texture_uris": [
+        "SR/Home/4.4/02_guiji_pc/02_guiji_pc.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Home/4.4/02_guiji_pc/02_guiji_pc.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/4.4/02_guiji_pc",
+    "Spine 版本": "4.2.43",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/4.4/02_guiji_pc"
+}

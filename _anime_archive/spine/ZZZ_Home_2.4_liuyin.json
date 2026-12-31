@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Home_2.4_liuyin",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "liuyin"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Home/2.4/liuyin/liuyin.png",
+      "thumbnail_uri": "ZZZ/Home/2.4/liuyin/liuyin.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Home/2.4/liuyin/liuyin.json",
+      "atlas_uri": "ZZZ/Home/2.4/liuyin/liuyin.atlas",
+      "texture_uris": [
+        "ZZZ/Home/2.4/liuyin/liuyin.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "ZZZ/Home/2.4/liuyin/liuyin.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Home/2.4/liuyin",
+    "Spine 版本": "4.2.43",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Home/2.4/liuyin"
+}

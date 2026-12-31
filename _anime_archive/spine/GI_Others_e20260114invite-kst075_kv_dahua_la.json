@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20260114invite-kst075_kv_dahua_la",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_dahua_la"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20260114invite-kst075/kv_dahua_la/kv_dahua_la.png",
+      "thumbnail_uri": "GI/Others/e20260114invite-kst075/kv_dahua_la/kv_dahua_la.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20260114invite-kst075/kv_dahua_la/kv_dahua_la.json",
+      "atlas_uri": "GI/Others/e20260114invite-kst075/kv_dahua_la/kv_dahua_la.atlas",
+      "texture_uris": [
+        "GI/Others/e20260114invite-kst075/kv_dahua_la/kv_dahua_la.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20260114invite-kst075/kv_dahua_la/kv_dahua_la.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20260114invite-kst075/kv_dahua_la",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20260114invite-kst075/kv_dahua_la"
+}

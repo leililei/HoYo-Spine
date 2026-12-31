@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_baishu_sun_c",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "baishu_sun_c"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/baishu_sun_c/baishu_sun_c.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/baishu_sun_c/baishu_sun_c.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/baishu_sun_c/baishu_sun_c.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/baishu_sun_c/baishu_sun_c.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/baishu_sun_c/baishu_sun_c.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/baishu_sun_c/baishu_sun_c.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/baishu_sun_c",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/baishu_sun_c"
+}

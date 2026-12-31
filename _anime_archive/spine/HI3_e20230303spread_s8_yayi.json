@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20230303spread_s8_yayi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "s8_yayi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20230303spread/s8_yayi/s8_yayi.png",
+      "thumbnail_uri": "HI3/e20230303spread/s8_yayi/s8_yayi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20230303spread/s8_yayi/s8_yayi.json",
+      "atlas_uri": "HI3/e20230303spread/s8_yayi/s8_yayi.atlas",
+      "texture_uris": [
+        "HI3/e20230303spread/s8_yayi/s8_yayi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.19",
+      "thumbnail_uri": "HI3/e20230303spread/s8_yayi/s8_yayi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20230303spread/s8_yayi",
+    "Spine 版本": "4.0-from-4.1.19",
+    "类型": "e20230303spread"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20230303spread/s8_yayi"
+}

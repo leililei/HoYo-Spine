@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Kinich_BGliuspine",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "BGliuspine"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Kinich/BGliuspine/BGliuspine.png",
+      "thumbnail_uri": "GI/Character/Kinich/BGliuspine/BGliuspine.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Kinich/BGliuspine/BGliuspine.json",
+      "atlas_uri": "GI/Character/Kinich/BGliuspine/BGliuspine.atlas",
+      "texture_uris": [
+        "GI/Character/Kinich/BGliuspine/BGliuspine.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.35",
+      "thumbnail_uri": "GI/Character/Kinich/BGliuspine/BGliuspine.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Kinich/BGliuspine",
+    "Spine 版本": "4.2.35",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Kinich/BGliuspine"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "GI_Home_4.4_xiao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xiao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/4.4/xiao/xiao.png",
+      "thumbnail_uri": "GI/Home/4.4/xiao/xiao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/4.4/xiao/xiao.json",
+      "atlas_uri": "GI/Home/4.4/xiao/xiao.atlas",
+      "texture_uris": [
+        "GI/Home/4.4/xiao/xiao.png",
+        "GI/Home/4.4/xiao/xiao_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Home/4.4/xiao/xiao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/4.4/xiao",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/4.4/xiao"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240316discovery_ocean_haibao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ocean_haibao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240316discovery/ocean_haibao/ocean_haibao.png",
+      "thumbnail_uri": "GI/Others/e20240316discovery/ocean_haibao/ocean_haibao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240316discovery/ocean_haibao/ocean_haibao.json",
+      "atlas_uri": "GI/Others/e20240316discovery/ocean_haibao/ocean_haibao.atlas",
+      "texture_uris": [
+        "GI/Others/e20240316discovery/ocean_haibao/ocean_haibao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.26-beta",
+      "thumbnail_uri": "GI/Others/e20240316discovery/ocean_haibao/ocean_haibao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240316discovery/ocean_haibao",
+    "Spine 版本": "4.2.26-beta",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240316discovery/ocean_haibao"
+}

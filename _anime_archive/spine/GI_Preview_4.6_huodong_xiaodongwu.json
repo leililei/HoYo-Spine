@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.6_huodong_xiaodongwu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "huodong_xiaodongwu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.6/huodong_xiaodongwu/huodong_xiaodongwu.png",
+      "thumbnail_uri": "GI/Preview/4.6/huodong_xiaodongwu/huodong_xiaodongwu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.6/huodong_xiaodongwu/huodong_xiaodongwu.json",
+      "atlas_uri": "GI/Preview/4.6/huodong_xiaodongwu/huodong_xiaodongwu.atlas",
+      "texture_uris": [
+        "GI/Preview/4.6/huodong_xiaodongwu/huodong_xiaodongwu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Preview/4.6/huodong_xiaodongwu/huodong_xiaodongwu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.6/huodong_xiaodongwu",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.6/huodong_xiaodongwu"
+}

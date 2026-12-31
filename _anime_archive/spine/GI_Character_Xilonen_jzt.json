@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xilonen_jzt",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "jzt"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xilonen/jzt/jzt.png",
+      "thumbnail_uri": "GI/Character/Xilonen/jzt/jzt.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xilonen/jzt/jzt.json",
+      "atlas_uri": "GI/Character/Xilonen/jzt/jzt.atlas",
+      "texture_uris": [
+        "GI/Character/Xilonen/jzt/jzt.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Character/Xilonen/jzt/jzt.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xilonen/jzt",
+    "Spine 版本": "4.2.36",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xilonen/jzt"
+}

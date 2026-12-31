@@ -1,0 +1,32 @@
+{
+  "id": "HNA_Home_20250829_loading_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HNA/Home/20250829/loading_a/loading_a.png",
+      "thumbnail_uri": "HNA/Home/20250829/loading_a/loading_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HNA/Home/20250829/loading_a/loading_a.json",
+      "atlas_uri": "HNA/Home/20250829/loading_a/loading_a.atlas",
+      "texture_uris": [
+        "HNA/Home/20250829/loading_a/loading_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "HNA/Home/20250829/loading_a/loading_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HNA",
+    "路径": "HNA/Home/20250829/loading_a",
+    "Spine 版本": "4.2.42",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HNA/Home/20250829/loading_a"
+}

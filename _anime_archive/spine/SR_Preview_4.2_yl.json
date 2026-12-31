@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_4.2_yl",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yl"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/4.2/yl/yl.png",
+      "thumbnail_uri": "SR/Preview/4.2/yl/yl.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/4.2/yl/yl.json",
+      "atlas_uri": "SR/Preview/4.2/yl/yl.atlas",
+      "texture_uris": [
+        "SR/Preview/4.2/yl/yl.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Preview/4.2/yl/yl.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/4.2/yl",
+    "Spine 版本": "4.2.43",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/4.2/yl"
+}

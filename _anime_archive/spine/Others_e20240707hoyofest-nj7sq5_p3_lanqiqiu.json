@@ -1,0 +1,32 @@
+{
+  "id": "Others_e20240707hoyofest-nj7sq5_p3_lanqiqiu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p3_lanqiqiu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "Others/e20240707hoyofest-nj7sq5/p3_lanqiqiu/p3_lanqiqiu.png",
+      "thumbnail_uri": "Others/e20240707hoyofest-nj7sq5/p3_lanqiqiu/p3_lanqiqiu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "Others/e20240707hoyofest-nj7sq5/p3_lanqiqiu/p3_lanqiqiu.json",
+      "atlas_uri": "Others/e20240707hoyofest-nj7sq5/p3_lanqiqiu/p3_lanqiqiu.atlas",
+      "texture_uris": [
+        "Others/e20240707hoyofest-nj7sq5/p3_lanqiqiu/p3_lanqiqiu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.29",
+      "thumbnail_uri": "Others/e20240707hoyofest-nj7sq5/p3_lanqiqiu/p3_lanqiqiu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "Others",
+    "路径": "Others/e20240707hoyofest-nj7sq5/p3_lanqiqiu",
+    "Spine 版本": "4.2.29",
+    "类型": "e20240707hoyofest-nj7sq5"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/Others/e20240707hoyofest-nj7sq5/p3_lanqiqiu"
+}

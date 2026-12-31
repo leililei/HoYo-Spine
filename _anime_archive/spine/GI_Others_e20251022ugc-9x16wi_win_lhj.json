@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20251022ugc-9x16wi_win_lhj",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "win_lhj"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20251022ugc-9x16wi/win_lhj/win_lhj.png",
+      "thumbnail_uri": "GI/Others/e20251022ugc-9x16wi/win_lhj/win_lhj.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20251022ugc-9x16wi/win_lhj/win_lhj.json",
+      "atlas_uri": "GI/Others/e20251022ugc-9x16wi/win_lhj/win_lhj.atlas",
+      "texture_uris": [
+        "GI/Others/e20251022ugc-9x16wi/win_lhj/win_lhj.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20251022ugc-9x16wi/win_lhj/win_lhj.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20251022ugc-9x16wi/win_lhj",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20251022ugc-9x16wi/win_lhj"
+}

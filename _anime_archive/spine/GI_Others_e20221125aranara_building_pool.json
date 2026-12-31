@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20221125aranara_building_pool",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "building_pool"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221125aranara/building_pool/building_pool.png",
+      "thumbnail_uri": "GI/Others/e20221125aranara/building_pool/building_pool.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221125aranara/building_pool/building_pool.json",
+      "atlas_uri": "GI/Others/e20221125aranara/building_pool/building_pool.atlas",
+      "texture_uris": [
+        "GI/Others/e20221125aranara/building_pool/building_pool.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Others/e20221125aranara/building_pool/building_pool.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221125aranara/building_pool",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221125aranara/building_pool"
+}

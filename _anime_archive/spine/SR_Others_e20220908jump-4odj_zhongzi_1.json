@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20220908jump-4odj_zhongzi_1",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "zhongzi_1"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20220908jump-4odj/zhongzi_1/zhongzi_1.png",
+      "thumbnail_uri": "SR/Others/e20220908jump-4odj/zhongzi_1/zhongzi_1.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20220908jump-4odj/zhongzi_1/zhongzi_1.json",
+      "atlas_uri": "SR/Others/e20220908jump-4odj/zhongzi_1/zhongzi_1.atlas",
+      "texture_uris": [
+        "SR/Others/e20220908jump-4odj/zhongzi_1/zhongzi_1.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "SR/Others/e20220908jump-4odj/zhongzi_1/zhongzi_1.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20220908jump-4odj/zhongzi_1",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20220908jump-4odj/zhongzi_1"
+}

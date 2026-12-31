@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20251010ugc-4j4d66_guiye",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "guiye"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20251010ugc-4j4d66/guiye/guiye.png",
+      "thumbnail_uri": "GI/Others/e20251010ugc-4j4d66/guiye/guiye.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20251010ugc-4j4d66/guiye/guiye.json",
+      "atlas_uri": "GI/Others/e20251010ugc-4j4d66/guiye/guiye.atlas",
+      "texture_uris": [
+        "GI/Others/e20251010ugc-4j4d66/guiye/guiye.png"
+      ],
+      "format": "json",
+      "spine_version": "4.3.39-beta",
+      "thumbnail_uri": "GI/Others/e20251010ugc-4j4d66/guiye/guiye.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20251010ugc-4j4d66/guiye",
+    "Spine 版本": "4.3.39-beta",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20251010ugc-4j4d66/guiye"
+}

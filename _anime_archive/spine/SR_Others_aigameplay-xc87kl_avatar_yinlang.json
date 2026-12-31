@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_aigameplay-xc87kl_avatar_yinlang",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "avatar_yinlang"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/aigameplay-xc87kl/avatar_yinlang/avatar_yinlang.png",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/avatar_yinlang/avatar_yinlang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/aigameplay-xc87kl/avatar_yinlang/avatar_yinlang.json",
+      "atlas_uri": "SR/Others/aigameplay-xc87kl/avatar_yinlang/avatar_yinlang.atlas",
+      "texture_uris": [
+        "SR/Others/aigameplay-xc87kl/avatar_yinlang/avatar_yinlang.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/avatar_yinlang/avatar_yinlang.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/aigameplay-xc87kl/avatar_yinlang",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/aigameplay-xc87kl/avatar_yinlang"
+}

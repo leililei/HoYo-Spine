@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Xilonen_xnnkv",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xnnkv"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xilonen/xnnkv/xnnkv.png",
+      "thumbnail_uri": "GI/Character/Xilonen/xnnkv/xnnkv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xilonen/xnnkv/xnnkv.json",
+      "atlas_uri": "GI/Character/Xilonen/xnnkv/xnnkv.atlas",
+      "texture_uris": [
+        "GI/Character/Xilonen/xnnkv/xnnkv.png",
+        "GI/Character/Xilonen/xnnkv/xnnkv_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Character/Xilonen/xnnkv/xnnkv.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xilonen/xnnkv",
+    "Spine 版本": "4.2.36",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xilonen/xnnkv"
+}

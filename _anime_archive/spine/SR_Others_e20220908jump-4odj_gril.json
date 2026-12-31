@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20220908jump-4odj_gril",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "gril"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20220908jump-4odj/gril/gril.png",
+      "thumbnail_uri": "SR/Others/e20220908jump-4odj/gril/gril.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20220908jump-4odj/gril/gril.json",
+      "atlas_uri": "SR/Others/e20220908jump-4odj/gril/gril.atlas",
+      "texture_uris": [
+        "SR/Others/e20220908jump-4odj/gril/gril.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.09",
+      "thumbnail_uri": "SR/Others/e20220908jump-4odj/gril/gril.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20220908jump-4odj/gril",
+    "Spine 版本": "4.0-from-4.1.09",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20220908jump-4odj/gril"
+}

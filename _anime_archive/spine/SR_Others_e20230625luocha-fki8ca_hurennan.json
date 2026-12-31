@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20230625luocha-fki8ca_hurennan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "hurennan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20230625luocha-fki8ca/hurennan/hurennan.png",
+      "thumbnail_uri": "SR/Others/e20230625luocha-fki8ca/hurennan/hurennan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20230625luocha-fki8ca/hurennan/hurennan.json",
+      "atlas_uri": "SR/Others/e20230625luocha-fki8ca/hurennan/hurennan.atlas",
+      "texture_uris": [
+        "SR/Others/e20230625luocha-fki8ca/hurennan/hurennan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "SR/Others/e20230625luocha-fki8ca/hurennan/hurennan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20230625luocha-fki8ca/hurennan",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20230625luocha-fki8ca/hurennan"
+}

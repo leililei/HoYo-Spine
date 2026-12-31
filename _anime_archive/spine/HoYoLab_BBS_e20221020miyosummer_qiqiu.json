@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_e20221020miyosummer_qiqiu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "qiqiu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/e20221020miyosummer/qiqiu/qiqiu.png",
+      "thumbnail_uri": "HoYoLab/BBS/e20221020miyosummer/qiqiu/qiqiu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/e20221020miyosummer/qiqiu/qiqiu.json",
+      "atlas_uri": "HoYoLab/BBS/e20221020miyosummer/qiqiu/qiqiu.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/e20221020miyosummer/qiqiu/qiqiu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HoYoLab/BBS/e20221020miyosummer/qiqiu/qiqiu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/e20221020miyosummer/qiqiu",
+    "Spine 版本": "4.0.33",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/e20221020miyosummer/qiqiu"
+}

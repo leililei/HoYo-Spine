@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20221221novel-mf6wnm_middle_lamp",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "middle_lamp"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221221novel-mf6wnm/middle_lamp/middle_lamp.png",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/middle_lamp/middle_lamp.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221221novel-mf6wnm/middle_lamp/middle_lamp.json",
+      "atlas_uri": "GI/Others/e20221221novel-mf6wnm/middle_lamp/middle_lamp.atlas",
+      "texture_uris": [
+        "GI/Others/e20221221novel-mf6wnm/middle_lamp/middle_lamp.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/middle_lamp/middle_lamp.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221221novel-mf6wnm/middle_lamp",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221221novel-mf6wnm/middle_lamp"
+}

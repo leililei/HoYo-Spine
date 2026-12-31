@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20231227filmfest-qw321w_normal_item_beike",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "normal_item_beike"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20231227filmfest-qw321w/normal_item_beike/normal_item_beike.png",
+      "thumbnail_uri": "GI/Others/e20231227filmfest-qw321w/normal_item_beike/normal_item_beike.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20231227filmfest-qw321w/normal_item_beike/normal_item_beike.json",
+      "atlas_uri": "GI/Others/e20231227filmfest-qw321w/normal_item_beike/normal_item_beike.atlas",
+      "texture_uris": [
+        "GI/Others/e20231227filmfest-qw321w/normal_item_beike/normal_item_beike.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Others/e20231227filmfest-qw321w/normal_item_beike/normal_item_beike.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20231227filmfest-qw321w/normal_item_beike",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20231227filmfest-qw321w/normal_item_beike"
+}

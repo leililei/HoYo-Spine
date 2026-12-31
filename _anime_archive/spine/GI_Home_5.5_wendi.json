@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_5.5_wendi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "wendi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/5.5/wendi/wendi.png",
+      "thumbnail_uri": "GI/Home/5.5/wendi/wendi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/5.5/wendi/wendi.json",
+      "atlas_uri": "GI/Home/5.5/wendi/wendi.atlas",
+      "texture_uris": [
+        "GI/Home/5.5/wendi/wendi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "GI/Home/5.5/wendi/wendi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/5.5/wendi",
+    "Spine 版本": "4.2.40",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/5.5/wendi"
+}

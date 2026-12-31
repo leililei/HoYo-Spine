@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.1_shuimu2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "shuimu2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.1/shuimu2/shuimu2.png",
+      "thumbnail_uri": "GI/Preview/4.1/shuimu2/shuimu2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.1/shuimu2/shuimu2.json",
+      "atlas_uri": "GI/Preview/4.1/shuimu2/shuimu2.atlas",
+      "texture_uris": [
+        "GI/Preview/4.1/shuimu2/shuimu2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Preview/4.1/shuimu2/shuimu2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.1/shuimu2",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.1/shuimu2"
+}

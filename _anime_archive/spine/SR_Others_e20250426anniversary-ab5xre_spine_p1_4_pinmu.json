@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20250426anniversary-ab5xre_spine_p1_4_pinmu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p1_4_pinmu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/p1_4_pinmu/p1_4_pinmu.png",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/p1_4_pinmu/p1_4_pinmu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/p1_4_pinmu/p1_4_pinmu.json",
+      "atlas_uri": "SR/Others/e20250426anniversary-ab5xre/spine/p1_4_pinmu/p1_4_pinmu.atlas",
+      "texture_uris": [
+        "SR/Others/e20250426anniversary-ab5xre/spine/p1_4_pinmu/p1_4_pinmu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/p1_4_pinmu/p1_4_pinmu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20250426anniversary-ab5xre/spine/p1_4_pinmu",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20250426anniversary-ab5xre/spine/p1_4_pinmu"
+}

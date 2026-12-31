@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20250426anniversary-ab5xre_spine_index_pop_bg",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_pop_bg"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/index_pop_bg/index_pop_bg.png",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/index_pop_bg/index_pop_bg.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/index_pop_bg/index_pop_bg.json",
+      "atlas_uri": "SR/Others/e20250426anniversary-ab5xre/spine/index_pop_bg/index_pop_bg.atlas",
+      "texture_uris": [
+        "SR/Others/e20250426anniversary-ab5xre/spine/index_pop_bg/index_pop_bg.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/index_pop_bg/index_pop_bg.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20250426anniversary-ab5xre/spine/index_pop_bg",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20250426anniversary-ab5xre/spine/index_pop_bg"
+}

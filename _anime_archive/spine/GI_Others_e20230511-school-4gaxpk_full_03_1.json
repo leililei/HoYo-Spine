@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230511-school-4gaxpk_full_03_1",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "full_03_1"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230511-school-4gaxpk/full_03_1/full_03_1.png",
+      "thumbnail_uri": "GI/Others/e20230511-school-4gaxpk/full_03_1/full_03_1.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230511-school-4gaxpk/full_03_1/full_03_1.json",
+      "atlas_uri": "GI/Others/e20230511-school-4gaxpk/full_03_1/full_03_1.atlas",
+      "texture_uris": [
+        "GI/Others/e20230511-school-4gaxpk/full_03_1/full_03_1.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.20",
+      "thumbnail_uri": "GI/Others/e20230511-school-4gaxpk/full_03_1/full_03_1.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230511-school-4gaxpk/full_03_1",
+    "Spine 版本": "4.0-from-4.1.20",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230511-school-4gaxpk/full_03_1"
+}

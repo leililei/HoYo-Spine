@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Nahida_yelliow_boy",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yelliow_boy"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Nahida/yelliow_boy/yelliow_boy.png",
+      "thumbnail_uri": "GI/Character/Nahida/yelliow_boy/yelliow_boy.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Nahida/yelliow_boy/yelliow_boy.json",
+      "atlas_uri": "GI/Character/Nahida/yelliow_boy/yelliow_boy.atlas",
+      "texture_uris": [
+        "GI/Character/Nahida/yelliow_boy/yelliow_boy.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Nahida/yelliow_boy/yelliow_boy.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Nahida/yelliow_boy",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Nahida/yelliow_boy"
+}

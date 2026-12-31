@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chiori_SY_MLX",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "SY_MLX"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chiori/SY_MLX/SY_MLX.png",
+      "thumbnail_uri": "GI/Character/Chiori/SY_MLX/SY_MLX.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chiori/SY_MLX/SY_MLX.json",
+      "atlas_uri": "GI/Character/Chiori/SY_MLX/SY_MLX.atlas",
+      "texture_uris": [
+        "GI/Character/Chiori/SY_MLX/SY_MLX.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "GI/Character/Chiori/SY_MLX/SY_MLX.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chiori/SY_MLX",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chiori/SY_MLX"
+}

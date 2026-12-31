@@ -1,0 +1,34 @@
+{
+  "id": "SR_Preview_4.0_kv40",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv40"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/4.0/kv40/kv40.png",
+      "thumbnail_uri": "SR/Preview/4.0/kv40/kv40.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/4.0/kv40/kv40.json",
+      "atlas_uri": "SR/Preview/4.0/kv40/kv40.atlas",
+      "texture_uris": [
+        "SR/Preview/4.0/kv40/kv40.png",
+        "SR/Preview/4.0/kv40/kv40_2.png",
+        "SR/Preview/4.0/kv40/kv40_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "SR/Preview/4.0/kv40/kv40.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/4.0/kv40",
+    "Spine 版本": "4.2.42",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/4.0/kv40"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_2.8_index_feixieer",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_feixieer"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.8/index_feixieer/index_feixieer.png",
+      "thumbnail_uri": "GI/Preview/2.8/index_feixieer/index_feixieer.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.8/index_feixieer/index_feixieer.json",
+      "atlas_uri": "GI/Preview/2.8/index_feixieer/index_feixieer.atlas",
+      "texture_uris": [
+        "GI/Preview/2.8/index_feixieer/index_feixieer.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/2.8/index_feixieer/index_feixieer.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.8/index_feixieer",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.8/index_feixieer"
+}

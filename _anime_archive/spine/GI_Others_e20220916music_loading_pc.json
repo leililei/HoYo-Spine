@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220916music_loading_pc",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_pc"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220916music/loading_pc/loading_pc.png",
+      "thumbnail_uri": "GI/Others/e20220916music/loading_pc/loading_pc.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220916music/loading_pc/loading_pc.json",
+      "atlas_uri": "GI/Others/e20220916music/loading_pc/loading_pc.atlas",
+      "texture_uris": [
+        "GI/Others/e20220916music/loading_pc/loading_pc.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220916music/loading_pc/loading_pc.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220916music/loading_pc",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220916music/loading_pc"
+}

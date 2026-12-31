@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_2.0_danheng_yinyue",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "danheng_yinyue"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/2.0/danheng_yinyue/danheng_yinyue.png",
+      "thumbnail_uri": "SR/Preview/2.0/danheng_yinyue/danheng_yinyue.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/2.0/danheng_yinyue/danheng_yinyue.json",
+      "atlas_uri": "SR/Preview/2.0/danheng_yinyue/danheng_yinyue.atlas",
+      "texture_uris": [
+        "SR/Preview/2.0/danheng_yinyue/danheng_yinyue.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "SR/Preview/2.0/danheng_yinyue/danheng_yinyue.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/2.0/danheng_yinyue",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/2.0/danheng_yinyue"
+}

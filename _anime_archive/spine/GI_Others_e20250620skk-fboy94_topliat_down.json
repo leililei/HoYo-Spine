@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250620skk-fboy94_topliat_down",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "topliat_down"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250620skk-fboy94/topliat_down/topliat_down.png",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/topliat_down/topliat_down.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250620skk-fboy94/topliat_down/topliat_down.json",
+      "atlas_uri": "GI/Others/e20250620skk-fboy94/topliat_down/topliat_down.atlas",
+      "texture_uris": [
+        "GI/Others/e20250620skk-fboy94/topliat_down/topliat_down.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/topliat_down/topliat_down.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250620skk-fboy94/topliat_down",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250620skk-fboy94/topliat_down"
+}

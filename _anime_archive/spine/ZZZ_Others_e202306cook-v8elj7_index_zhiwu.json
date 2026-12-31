@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e202306cook-v8elj7_index_zhiwu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_zhiwu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e202306cook-v8elj7/index_zhiwu/index_zhiwu.png",
+      "thumbnail_uri": "ZZZ/Others/e202306cook-v8elj7/index_zhiwu/index_zhiwu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e202306cook-v8elj7/index_zhiwu/index_zhiwu.json",
+      "atlas_uri": "ZZZ/Others/e202306cook-v8elj7/index_zhiwu/index_zhiwu.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e202306cook-v8elj7/index_zhiwu/index_zhiwu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.21",
+      "thumbnail_uri": "ZZZ/Others/e202306cook-v8elj7/index_zhiwu/index_zhiwu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e202306cook-v8elj7/index_zhiwu",
+    "Spine 版本": "4.0-from-4.1.21",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e202306cook-v8elj7/index_zhiwu"
+}

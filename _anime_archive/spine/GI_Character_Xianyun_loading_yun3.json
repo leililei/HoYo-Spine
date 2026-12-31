@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xianyun_loading_yun3",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_yun3"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/loading_yun3/loading_yun3.png",
+      "thumbnail_uri": "GI/Character/Xianyun/loading_yun3/loading_yun3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/loading_yun3/loading_yun3.json",
+      "atlas_uri": "GI/Character/Xianyun/loading_yun3/loading_yun3.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/loading_yun3/loading_yun3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/loading_yun3/loading_yun3.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/loading_yun3",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/loading_yun3"
+}

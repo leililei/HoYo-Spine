@@ -1,0 +1,33 @@
+{
+  "id": "SR_Preview_3.3_BG2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "BG2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/3.3/BG2/BG2.png",
+      "thumbnail_uri": "SR/Preview/3.3/BG2/BG2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/3.3/BG2/BG2.json",
+      "atlas_uri": "SR/Preview/3.3/BG2/BG2.atlas",
+      "texture_uris": [
+        "SR/Preview/3.3/BG2/BG2.png",
+        "SR/Preview/3.3/BG2/BG2_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "SR/Preview/3.3/BG2/BG2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/3.3/BG2",
+    "Spine 版本": "4.2.40",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/3.3/BG2"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Yoimiya_xiaochitan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xiaochitan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Yoimiya/xiaochitan/xiaochitan.png",
+      "thumbnail_uri": "GI/Character/Yoimiya/xiaochitan/xiaochitan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Yoimiya/xiaochitan/xiaochitan.json",
+      "atlas_uri": "GI/Character/Yoimiya/xiaochitan/xiaochitan.atlas",
+      "texture_uris": [
+        "GI/Character/Yoimiya/xiaochitan/xiaochitan.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Character/Yoimiya/xiaochitan/xiaochitan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Yoimiya/xiaochitan",
+    "Spine 版本": "3.8.99",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Yoimiya/xiaochitan"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230129-lantern-vqhoj8_loading_kuang_shan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_kuang_shan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230129-lantern-vqhoj8/loading_kuang_shan/loading_kuang_shan.png",
+      "thumbnail_uri": "GI/Others/e20230129-lantern-vqhoj8/loading_kuang_shan/loading_kuang_shan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230129-lantern-vqhoj8/loading_kuang_shan/loading_kuang_shan.json",
+      "atlas_uri": "GI/Others/e20230129-lantern-vqhoj8/loading_kuang_shan/loading_kuang_shan.atlas",
+      "texture_uris": [
+        "GI/Others/e20230129-lantern-vqhoj8/loading_kuang_shan/loading_kuang_shan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Others/e20230129-lantern-vqhoj8/loading_kuang_shan/loading_kuang_shan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230129-lantern-vqhoj8/loading_kuang_shan",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230129-lantern-vqhoj8/loading_kuang_shan"
+}

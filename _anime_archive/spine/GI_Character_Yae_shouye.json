@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Yae_shouye",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "shouye"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Yae/shouye/shouye.png",
+      "thumbnail_uri": "GI/Character/Yae/shouye/shouye.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Yae/shouye/shouye.json",
+      "atlas_uri": "GI/Character/Yae/shouye/shouye.atlas",
+      "texture_uris": [
+        "GI/Character/Yae/shouye/shouye.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Yae/shouye/shouye.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Yae/shouye",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Yae/shouye"
+}

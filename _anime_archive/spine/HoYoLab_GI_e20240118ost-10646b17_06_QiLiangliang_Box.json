@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_06_QiLiangliang_Box",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "06_QiLiangliang_Box"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/06_QiLiangliang_Box/06_QiLiangliang_Box.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/06_QiLiangliang_Box/06_QiLiangliang_Box.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/06_QiLiangliang_Box/06_QiLiangliang_Box.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/06_QiLiangliang_Box/06_QiLiangliang_Box.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/06_QiLiangliang_Box/06_QiLiangliang_Box.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/06_QiLiangliang_Box/06_QiLiangliang_Box.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/06_QiLiangliang_Box",
+    "Spine 版本": "4.1.24",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/06_QiLiangliang_Box"
+}

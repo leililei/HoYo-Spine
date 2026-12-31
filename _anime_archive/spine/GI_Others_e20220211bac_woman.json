@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220211bac_woman",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "woman"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220211bac/woman/woman.png",
+      "thumbnail_uri": "GI/Others/e20220211bac/woman/woman.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220211bac/woman/woman.json",
+      "atlas_uri": "GI/Others/e20220211bac/woman/woman.atlas",
+      "texture_uris": [
+        "GI/Others/e20220211bac/woman/woman.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220211bac/woman/woman.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220211bac/woman",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220211bac/woman"
+}

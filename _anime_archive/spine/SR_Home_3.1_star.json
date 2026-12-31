@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_3.1_star",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "star"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/3.1/star/star.png",
+      "thumbnail_uri": "SR/Home/3.1/star/star.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/3.1/star/star.json",
+      "atlas_uri": "SR/Home/3.1/star/star.atlas",
+      "texture_uris": [
+        "SR/Home/3.1/star/star.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.38",
+      "thumbnail_uri": "SR/Home/3.1/star/star.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/3.1/star",
+    "Spine 版本": "4.2.38",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/3.1/star"
+}

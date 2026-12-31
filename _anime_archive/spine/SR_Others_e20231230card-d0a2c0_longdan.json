@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20231230card-d0a2c0_longdan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "longdan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20231230card-d0a2c0/longdan/longdan.png",
+      "thumbnail_uri": "SR/Others/e20231230card-d0a2c0/longdan/longdan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20231230card-d0a2c0/longdan/longdan.json",
+      "atlas_uri": "SR/Others/e20231230card-d0a2c0/longdan/longdan.atlas",
+      "texture_uris": [
+        "SR/Others/e20231230card-d0a2c0/longdan/longdan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "SR/Others/e20231230card-d0a2c0/longdan/longdan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20231230card-d0a2c0/longdan",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20231230card-d0a2c0/longdan"
+}

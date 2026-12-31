@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Wriothesley_npcckd",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "npcckd"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Wriothesley/npcckd/npcckd.png",
+      "thumbnail_uri": "GI/Character/Wriothesley/npcckd/npcckd.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Wriothesley/npcckd/npcckd.json",
+      "atlas_uri": "GI/Character/Wriothesley/npcckd/npcckd.atlas",
+      "texture_uris": [
+        "GI/Character/Wriothesley/npcckd/npcckd.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Wriothesley/npcckd/npcckd.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Wriothesley/npcckd",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Wriothesley/npcckd"
+}

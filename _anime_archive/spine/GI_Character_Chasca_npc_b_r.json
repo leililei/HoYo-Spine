@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chasca_npc_b_r",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "npc_b_r"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chasca/npc_b_r/npc_b_r.png",
+      "thumbnail_uri": "GI/Character/Chasca/npc_b_r/npc_b_r.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chasca/npc_b_r/npc_b_r.json",
+      "atlas_uri": "GI/Character/Chasca/npc_b_r/npc_b_r.atlas",
+      "texture_uris": [
+        "GI/Character/Chasca/npc_b_r/npc_b_r.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Character/Chasca/npc_b_r/npc_b_r.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chasca/npc_b_r",
+    "Spine 版本": "4.2.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chasca/npc_b_r"
+}

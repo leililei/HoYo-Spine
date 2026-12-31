@@ -1,0 +1,33 @@
+{
+  "id": "SR_Preview_2.0_KV_yanhua2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "KV_yanhua2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/2.0/KV_yanhua2/KV_yanhua2.png",
+      "thumbnail_uri": "SR/Preview/2.0/KV_yanhua2/KV_yanhua2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/2.0/KV_yanhua2/KV_yanhua2.json",
+      "atlas_uri": "SR/Preview/2.0/KV_yanhua2/KV_yanhua2.atlas",
+      "texture_uris": [
+        "SR/Preview/2.0/KV_yanhua2/KV_yanhua2.png",
+        "SR/Preview/2.0/KV_yanhua2/KV_yanhua2_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "SR/Preview/2.0/KV_yanhua2/KV_yanhua2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/2.0/KV_yanhua2",
+    "Spine 版本": "4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/2.0/KV_yanhua2"
+}

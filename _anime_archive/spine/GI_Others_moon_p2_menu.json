@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_moon_p2_menu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p2_menu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/moon/p2_menu/p2_menu.png",
+      "thumbnail_uri": "GI/Others/moon/p2_menu/p2_menu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/moon/p2_menu/p2_menu.json",
+      "atlas_uri": "GI/Others/moon/p2_menu/p2_menu.atlas",
+      "texture_uris": [
+        "GI/Others/moon/p2_menu/p2_menu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Others/moon/p2_menu/p2_menu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/moon/p2_menu",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/moon/p2_menu"
+}

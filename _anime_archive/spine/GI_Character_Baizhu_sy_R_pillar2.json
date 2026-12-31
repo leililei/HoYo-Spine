@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Baizhu_sy_R_pillar2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "sy_R_pillar2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Baizhu/sy_R_pillar2/sy_R_pillar2.png",
+      "thumbnail_uri": "GI/Character/Baizhu/sy_R_pillar2/sy_R_pillar2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Baizhu/sy_R_pillar2/sy_R_pillar2.json",
+      "atlas_uri": "GI/Character/Baizhu/sy_R_pillar2/sy_R_pillar2.atlas",
+      "texture_uris": [
+        "GI/Character/Baizhu/sy_R_pillar2/sy_R_pillar2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.19",
+      "thumbnail_uri": "GI/Character/Baizhu/sy_R_pillar2/sy_R_pillar2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Baizhu/sy_R_pillar2",
+    "Spine 版本": "4.0-from-4.1.19",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Baizhu/sy_R_pillar2"
+}

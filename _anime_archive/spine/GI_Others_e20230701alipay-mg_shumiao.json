@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230701alipay-mg_shumiao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "shumiao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230701alipay-mg/shumiao/shumiao.png",
+      "thumbnail_uri": "GI/Others/e20230701alipay-mg/shumiao/shumiao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230701alipay-mg/shumiao/shumiao.json",
+      "atlas_uri": "GI/Others/e20230701alipay-mg/shumiao/shumiao.atlas",
+      "texture_uris": [
+        "GI/Others/e20230701alipay-mg/shumiao/shumiao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Others/e20230701alipay-mg/shumiao/shumiao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230701alipay-mg/shumiao",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230701alipay-mg/shumiao"
+}

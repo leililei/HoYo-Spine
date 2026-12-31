@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.0_intro_linni",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "intro_linni"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.0/intro_linni/intro_linni.png",
+      "thumbnail_uri": "GI/Preview/4.0/intro_linni/intro_linni.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.0/intro_linni/intro_linni.json",
+      "atlas_uri": "GI/Preview/4.0/intro_linni/intro_linni.atlas",
+      "texture_uris": [
+        "GI/Preview/4.0/intro_linni/intro_linni.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Preview/4.0/intro_linni/intro_linni.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.0/intro_linni",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.0/intro_linni"
+}

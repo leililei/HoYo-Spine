@@ -1,0 +1,33 @@
+{
+  "id": "GI_Preview_4.1_js_quan_clouds",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "js_quan_clouds"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.1/js_quan_clouds/js_quan_clouds.png",
+      "thumbnail_uri": "GI/Preview/4.1/js_quan_clouds/js_quan_clouds.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.1/js_quan_clouds/js_quan_clouds.json",
+      "atlas_uri": "GI/Preview/4.1/js_quan_clouds/js_quan_clouds.atlas",
+      "texture_uris": [
+        "GI/Preview/4.1/js_quan_clouds/js_quan_clouds.png",
+        "GI/Preview/4.1/js_quan_clouds/js_quan_clouds_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Preview/4.1/js_quan_clouds/js_quan_clouds.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.1/js_quan_clouds",
+    "Spine 版本": "4.1.17",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.1/js_quan_clouds"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20250426anniversary-ab5xre_spine_date_a1_xuanwuob",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "date_a1_xuanwuob"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/date_a1_xuanwuob/date_a1_xuanwuob.png",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/date_a1_xuanwuob/date_a1_xuanwuob.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20250426anniversary-ab5xre/spine/date_a1_xuanwuob/date_a1_xuanwuob.json",
+      "atlas_uri": "SR/Others/e20250426anniversary-ab5xre/spine/date_a1_xuanwuob/date_a1_xuanwuob.atlas",
+      "texture_uris": [
+        "SR/Others/e20250426anniversary-ab5xre/spine/date_a1_xuanwuob/date_a1_xuanwuob.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Others/e20250426anniversary-ab5xre/spine/date_a1_xuanwuob/date_a1_xuanwuob.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20250426anniversary-ab5xre/spine/date_a1_xuanwuob",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20250426anniversary-ab5xre/spine/date_a1_xuanwuob"
+}

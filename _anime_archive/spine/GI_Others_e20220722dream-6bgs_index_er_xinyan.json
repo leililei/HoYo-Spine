@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220722dream-6bgs_index_er_xinyan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_er_xinyan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220722dream-6bgs/index_er_xinyan/index_er_xinyan.png",
+      "thumbnail_uri": "GI/Others/e20220722dream-6bgs/index_er_xinyan/index_er_xinyan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220722dream-6bgs/index_er_xinyan/index_er_xinyan.json",
+      "atlas_uri": "GI/Others/e20220722dream-6bgs/index_er_xinyan/index_er_xinyan.atlas",
+      "texture_uris": [
+        "GI/Others/e20220722dream-6bgs/index_er_xinyan/index_er_xinyan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220722dream-6bgs/index_er_xinyan/index_er_xinyan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220722dream-6bgs/index_er_xinyan",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220722dream-6bgs/index_er_xinyan"
+}

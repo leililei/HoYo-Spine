@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_3.3_saifeier",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "saifeier"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/3.3/saifeier/saifeier.png",
+      "thumbnail_uri": "SR/Preview/3.3/saifeier/saifeier.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/3.3/saifeier/saifeier.json",
+      "atlas_uri": "SR/Preview/3.3/saifeier/saifeier.atlas",
+      "texture_uris": [
+        "SR/Preview/3.3/saifeier/saifeier.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "SR/Preview/3.3/saifeier/saifeier.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/3.3/saifeier",
+    "Spine 版本": "4.2.40",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/3.3/saifeier"
+}

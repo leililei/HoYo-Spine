@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Kinich_dan12324565",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "dan12324565"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Kinich/dan12324565/dan12324565.png",
+      "thumbnail_uri": "GI/Character/Kinich/dan12324565/dan12324565.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Kinich/dan12324565/dan12324565.json",
+      "atlas_uri": "GI/Character/Kinich/dan12324565/dan12324565.atlas",
+      "texture_uris": [
+        "GI/Character/Kinich/dan12324565/dan12324565.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Character/Kinich/dan12324565/dan12324565.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Kinich/dan12324565",
+    "Spine 版本": "4.2.36",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Kinich/dan12324565"
+}

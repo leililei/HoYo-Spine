@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Baizhu_yaofang",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yaofang"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Baizhu/yaofang/yaofang.png",
+      "thumbnail_uri": "GI/Character/Baizhu/yaofang/yaofang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Baizhu/yaofang/yaofang.json",
+      "atlas_uri": "GI/Character/Baizhu/yaofang/yaofang.atlas",
+      "texture_uris": [
+        "GI/Character/Baizhu/yaofang/yaofang.png",
+        "GI/Character/Baizhu/yaofang/yaofang_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.20",
+      "thumbnail_uri": "GI/Character/Baizhu/yaofang/yaofang.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Baizhu/yaofang",
+    "Spine 版本": "4.1.20",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Baizhu/yaofang"
+}

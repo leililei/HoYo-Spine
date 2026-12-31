@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Sigewinne_loading_tupaopao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_tupaopao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Sigewinne/loading_tupaopao/loading_tupaopao.png",
+      "thumbnail_uri": "GI/Character/Sigewinne/loading_tupaopao/loading_tupaopao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Sigewinne/loading_tupaopao/loading_tupaopao.json",
+      "atlas_uri": "GI/Character/Sigewinne/loading_tupaopao/loading_tupaopao.atlas",
+      "texture_uris": [
+        "GI/Character/Sigewinne/loading_tupaopao/loading_tupaopao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "GI/Character/Sigewinne/loading_tupaopao/loading_tupaopao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Sigewinne/loading_tupaopao",
+    "Spine 版本": "4.2.20",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Sigewinne/loading_tupaopao"
+}

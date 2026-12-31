@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Sigewinne_page_pass",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "page_pass"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Sigewinne/page_pass/page_pass.png",
+      "thumbnail_uri": "GI/Character/Sigewinne/page_pass/page_pass.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Sigewinne/page_pass/page_pass.json",
+      "atlas_uri": "GI/Character/Sigewinne/page_pass/page_pass.atlas",
+      "texture_uris": [
+        "GI/Character/Sigewinne/page_pass/page_pass.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "GI/Character/Sigewinne/page_pass/page_pass.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Sigewinne/page_pass",
+    "Spine 版本": "4.2.20",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Sigewinne/page_pass"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250620skk-fboy94_p3ani2_paopao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p3ani2_paopao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250620skk-fboy94/p3ani2_paopao/p3ani2_paopao.png",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/p3ani2_paopao/p3ani2_paopao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250620skk-fboy94/p3ani2_paopao/p3ani2_paopao.json",
+      "atlas_uri": "GI/Others/e20250620skk-fboy94/p3ani2_paopao/p3ani2_paopao.atlas",
+      "texture_uris": [
+        "GI/Others/e20250620skk-fboy94/p3ani2_paopao/p3ani2_paopao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/p3ani2_paopao/p3ani2_paopao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250620skk-fboy94/p3ani2_paopao",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250620skk-fboy94/p3ani2_paopao"
+}

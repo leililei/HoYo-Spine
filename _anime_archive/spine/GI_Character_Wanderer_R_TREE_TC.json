@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Wanderer_R_TREE_TC",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "R_TREE_TC"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Wanderer/R_TREE_TC/R_TREE_TC.png",
+      "thumbnail_uri": "GI/Character/Wanderer/R_TREE_TC/R_TREE_TC.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Wanderer/R_TREE_TC/R_TREE_TC.json",
+      "atlas_uri": "GI/Character/Wanderer/R_TREE_TC/R_TREE_TC.atlas",
+      "texture_uris": [
+        "GI/Character/Wanderer/R_TREE_TC/R_TREE_TC.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Character/Wanderer/R_TREE_TC/R_TREE_TC.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Wanderer/R_TREE_TC",
+    "Spine 版本": "4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Wanderer/R_TREE_TC"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240118brush-u4b6my_game_c_pq_shui",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_c_pq_shui"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240118brush-u4b6my/game_c_pq_shui/game_c_pq_shui.png",
+      "thumbnail_uri": "GI/Others/e20240118brush-u4b6my/game_c_pq_shui/game_c_pq_shui.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240118brush-u4b6my/game_c_pq_shui/game_c_pq_shui.json",
+      "atlas_uri": "GI/Others/e20240118brush-u4b6my/game_c_pq_shui/game_c_pq_shui.atlas",
+      "texture_uris": [
+        "GI/Others/e20240118brush-u4b6my/game_c_pq_shui/game_c_pq_shui.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Others/e20240118brush-u4b6my/game_c_pq_shui/game_c_pq_shui.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240118brush-u4b6my/game_c_pq_shui",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240118brush-u4b6my/game_c_pq_shui"
+}

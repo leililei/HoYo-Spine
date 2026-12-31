@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20260731reserve-y2xckt_szy1_feng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "szy1_feng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20260731reserve-y2xckt/szy1_feng/szy1_feng.png",
+      "thumbnail_uri": "GI/Others/e20260731reserve-y2xckt/szy1_feng/szy1_feng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20260731reserve-y2xckt/szy1_feng/szy1_feng.json",
+      "atlas_uri": "GI/Others/e20260731reserve-y2xckt/szy1_feng/szy1_feng.atlas",
+      "texture_uris": [
+        "GI/Others/e20260731reserve-y2xckt/szy1_feng/szy1_feng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20260731reserve-y2xckt/szy1_feng/szy1_feng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20260731reserve-y2xckt/szy1_feng",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20260731reserve-y2xckt/szy1_feng"
+}

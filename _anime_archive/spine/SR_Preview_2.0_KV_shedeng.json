@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_2.0_KV_shedeng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "KV_shedeng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/2.0/KV_shedeng/KV_shedeng.png",
+      "thumbnail_uri": "SR/Preview/2.0/KV_shedeng/KV_shedeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/2.0/KV_shedeng/KV_shedeng.json",
+      "atlas_uri": "SR/Preview/2.0/KV_shedeng/KV_shedeng.atlas",
+      "texture_uris": [
+        "SR/Preview/2.0/KV_shedeng/KV_shedeng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "SR/Preview/2.0/KV_shedeng/KV_shedeng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/2.0/KV_shedeng",
+    "Spine 版本": "4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/2.0/KV_shedeng"
+}

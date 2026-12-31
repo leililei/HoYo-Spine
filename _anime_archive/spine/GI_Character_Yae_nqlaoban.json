@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Yae_nqlaoban",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "nqlaoban"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Yae/nqlaoban/nqlaoban.png",
+      "thumbnail_uri": "GI/Character/Yae/nqlaoban/nqlaoban.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Yae/nqlaoban/nqlaoban.json",
+      "atlas_uri": "GI/Character/Yae/nqlaoban/nqlaoban.atlas",
+      "texture_uris": [
+        "GI/Character/Yae/nqlaoban/nqlaoban.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Yae/nqlaoban/nqlaoban.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Yae/nqlaoban",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Yae/nqlaoban"
+}

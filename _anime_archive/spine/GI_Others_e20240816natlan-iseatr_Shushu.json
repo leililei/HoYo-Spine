@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240816natlan-iseatr_Shushu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Shushu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240816natlan-iseatr/Shushu/Shushu.png",
+      "thumbnail_uri": "GI/Others/e20240816natlan-iseatr/Shushu/Shushu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240816natlan-iseatr/Shushu/Shushu.json",
+      "atlas_uri": "GI/Others/e20240816natlan-iseatr/Shushu/Shushu.atlas",
+      "texture_uris": [
+        "GI/Others/e20240816natlan-iseatr/Shushu/Shushu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Others/e20240816natlan-iseatr/Shushu/Shushu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240816natlan-iseatr/Shushu",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240816natlan-iseatr/Shushu"
+}

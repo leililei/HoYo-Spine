@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20260114invite-kst075_loading_line_quan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_line_quan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20260114invite-kst075/loading_line_quan/loading_line_quan.png",
+      "thumbnail_uri": "GI/Others/e20260114invite-kst075/loading_line_quan/loading_line_quan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20260114invite-kst075/loading_line_quan/loading_line_quan.json",
+      "atlas_uri": "GI/Others/e20260114invite-kst075/loading_line_quan/loading_line_quan.atlas",
+      "texture_uris": [
+        "GI/Others/e20260114invite-kst075/loading_line_quan/loading_line_quan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20260114invite-kst075/loading_line_quan/loading_line_quan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20260114invite-kst075/loading_line_quan",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20260114invite-kst075/loading_line_quan"
+}

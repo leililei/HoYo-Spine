@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20221221novel-mf6wnm_icon_tiangou",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "icon_tiangou"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20221221novel-mf6wnm/icon_tiangou/icon_tiangou.png",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/icon_tiangou/icon_tiangou.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20221221novel-mf6wnm/icon_tiangou/icon_tiangou.json",
+      "atlas_uri": "GI/Others/e20221221novel-mf6wnm/icon_tiangou/icon_tiangou.atlas",
+      "texture_uris": [
+        "GI/Others/e20221221novel-mf6wnm/icon_tiangou/icon_tiangou.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20221221novel-mf6wnm/icon_tiangou/icon_tiangou.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20221221novel-mf6wnm/icon_tiangou",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20221221novel-mf6wnm/icon_tiangou"
+}

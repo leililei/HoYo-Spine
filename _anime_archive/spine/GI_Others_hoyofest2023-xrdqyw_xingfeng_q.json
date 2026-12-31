@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_hoyofest2023-xrdqyw_xingfeng_q",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xingfeng_q"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/hoyofest2023-xrdqyw/xingfeng_q/xingfeng_q.png",
+      "thumbnail_uri": "GI/Others/hoyofest2023-xrdqyw/xingfeng_q/xingfeng_q.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/hoyofest2023-xrdqyw/xingfeng_q/xingfeng_q.json",
+      "atlas_uri": "GI/Others/hoyofest2023-xrdqyw/xingfeng_q/xingfeng_q.atlas",
+      "texture_uris": [
+        "GI/Others/hoyofest2023-xrdqyw/xingfeng_q/xingfeng_q.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Others/hoyofest2023-xrdqyw/xingfeng_q/xingfeng_q.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/hoyofest2023-xrdqyw/xingfeng_q",
+    "Spine 版本": "4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/hoyofest2023-xrdqyw/xingfeng_q"
+}

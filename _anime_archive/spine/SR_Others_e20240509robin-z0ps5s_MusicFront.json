@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240509robin-z0ps5s_MusicFront",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "MusicFront"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240509robin-z0ps5s/MusicFront/MusicFront.png",
+      "thumbnail_uri": "SR/Others/e20240509robin-z0ps5s/MusicFront/MusicFront.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240509robin-z0ps5s/MusicFront/MusicFront.json",
+      "atlas_uri": "SR/Others/e20240509robin-z0ps5s/MusicFront/MusicFront.atlas",
+      "texture_uris": [
+        "SR/Others/e20240509robin-z0ps5s/MusicFront/MusicFront.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "SR/Others/e20240509robin-z0ps5s/MusicFront/MusicFront.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240509robin-z0ps5s/MusicFront",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240509robin-z0ps5s/MusicFront"
+}

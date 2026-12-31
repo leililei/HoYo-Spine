@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_3.1_WanDi_web",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "WanDi_web"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/3.1/WanDi_web/WanDi_web.png",
+      "thumbnail_uri": "SR/Home/3.1/WanDi_web/WanDi_web.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/3.1/WanDi_web/WanDi_web.json",
+      "atlas_uri": "SR/Home/3.1/WanDi_web/WanDi_web.atlas",
+      "texture_uris": [
+        "SR/Home/3.1/WanDi_web/WanDi_web.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Home/3.1/WanDi_web/WanDi_web.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/3.1/WanDi_web",
+    "Spine 版本": "4.2.33",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/3.1/WanDi_web"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.8_skin_qll",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "skin_qll"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.8/skin_qll/skin_qll.png",
+      "thumbnail_uri": "GI/Preview/4.8/skin_qll/skin_qll.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.8/skin_qll/skin_qll.json",
+      "atlas_uri": "GI/Preview/4.8/skin_qll/skin_qll.atlas",
+      "texture_uris": [
+        "GI/Preview/4.8/skin_qll/skin_qll.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.32",
+      "thumbnail_uri": "GI/Preview/4.8/skin_qll/skin_qll.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.8/skin_qll",
+    "Spine 版本": "4.2.32",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.8/skin_qll"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ZZZ_Home_3.4_UISpineKafka",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "UISpineKafka"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Home/3.4/UISpineKafka/UISpineKafka.png",
+      "thumbnail_uri": "ZZZ/Home/3.4/UISpineKafka/UISpineKafka.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Home/3.4/UISpineKafka/UISpineKafka.json",
+      "atlas_uri": "ZZZ/Home/3.4/UISpineKafka/UISpineKafka.atlas",
+      "texture_uris": [
+        "ZZZ/Home/3.4/UISpineKafka/UISpineKafka.png",
+        "ZZZ/Home/3.4/UISpineKafka/UISpineKafka_2.png",
+        "ZZZ/Home/3.4/UISpineKafka/UISpineKafka_3.png",
+        "ZZZ/Home/3.4/UISpineKafka/UISpineKafka_4.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1-from-4.2-from-4.3.26",
+      "thumbnail_uri": "ZZZ/Home/3.4/UISpineKafka/UISpineKafka.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Home/3.4/UISpineKafka",
+    "Spine 版本": "4.1-from-4.2-from-4.3.26",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Home/3.4/UISpineKafka"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240709jade-10ch0z_StartButton",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "StartButton"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240709jade-10ch0z/StartButton/StartButton.png",
+      "thumbnail_uri": "SR/Others/e20240709jade-10ch0z/StartButton/StartButton.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240709jade-10ch0z/StartButton/StartButton.json",
+      "atlas_uri": "SR/Others/e20240709jade-10ch0z/StartButton/StartButton.atlas",
+      "texture_uris": [
+        "SR/Others/e20240709jade-10ch0z/StartButton/StartButton.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.31",
+      "thumbnail_uri": "SR/Others/e20240709jade-10ch0z/StartButton/StartButton.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240709jade-10ch0z/StartButton",
+    "Spine 版本": "4.2.31",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240709jade-10ch0z/StartButton"
+}

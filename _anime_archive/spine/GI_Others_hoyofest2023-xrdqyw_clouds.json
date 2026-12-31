@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_hoyofest2023-xrdqyw_clouds",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "clouds"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/hoyofest2023-xrdqyw/clouds/clouds.png",
+      "thumbnail_uri": "GI/Others/hoyofest2023-xrdqyw/clouds/clouds.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/hoyofest2023-xrdqyw/clouds/clouds.json",
+      "atlas_uri": "GI/Others/hoyofest2023-xrdqyw/clouds/clouds.atlas",
+      "texture_uris": [
+        "GI/Others/hoyofest2023-xrdqyw/clouds/clouds.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Others/hoyofest2023-xrdqyw/clouds/clouds.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/hoyofest2023-xrdqyw/clouds",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/hoyofest2023-xrdqyw/clouds"
+}

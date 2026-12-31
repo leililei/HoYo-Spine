@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_1.5_kv_zhiren",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_zhiren"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/1.5/kv_zhiren/kv_zhiren.png",
+      "thumbnail_uri": "SR/Preview/1.5/kv_zhiren/kv_zhiren.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/1.5/kv_zhiren/kv_zhiren.json",
+      "atlas_uri": "SR/Preview/1.5/kv_zhiren/kv_zhiren.atlas",
+      "texture_uris": [
+        "SR/Preview/1.5/kv_zhiren/kv_zhiren.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "SR/Preview/1.5/kv_zhiren/kv_zhiren.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/1.5/kv_zhiren",
+    "Spine 版本": "4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/1.5/kv_zhiren"
+}

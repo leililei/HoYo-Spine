@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Furina_c_haibao_r",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "c_haibao_r"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Furina/c_haibao_r/c_haibao_r.png",
+      "thumbnail_uri": "GI/Character/Furina/c_haibao_r/c_haibao_r.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Furina/c_haibao_r/c_haibao_r.json",
+      "atlas_uri": "GI/Character/Furina/c_haibao_r/c_haibao_r.atlas",
+      "texture_uris": [
+        "GI/Character/Furina/c_haibao_r/c_haibao_r.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Furina/c_haibao_r/c_haibao_r.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Furina/c_haibao_r",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Furina/c_haibao_r"
+}

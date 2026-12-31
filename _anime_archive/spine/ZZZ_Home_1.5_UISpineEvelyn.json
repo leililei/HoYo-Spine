@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Home_1.5_UISpineEvelyn",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "UISpineEvelyn"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Home/1.5/UISpineEvelyn/UISpineEvelyn.png",
+      "thumbnail_uri": "ZZZ/Home/1.5/UISpineEvelyn/UISpineEvelyn.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Home/1.5/UISpineEvelyn/UISpineEvelyn.json",
+      "atlas_uri": "ZZZ/Home/1.5/UISpineEvelyn/UISpineEvelyn.atlas",
+      "texture_uris": [
+        "ZZZ/Home/1.5/UISpineEvelyn/UISpineEvelyn.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.38",
+      "thumbnail_uri": "ZZZ/Home/1.5/UISpineEvelyn/UISpineEvelyn.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Home/1.5/UISpineEvelyn",
+    "Spine 版本": "4.2.38",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Home/1.5/UISpineEvelyn"
+}

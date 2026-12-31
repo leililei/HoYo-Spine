@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20240706-dripfest-hczagt_pc_nike",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "pc_nike"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20240706-dripfest-hczagt/pc_nike/pc_nike.png",
+      "thumbnail_uri": "ZZZ/Others/e20240706-dripfest-hczagt/pc_nike/pc_nike.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20240706-dripfest-hczagt/pc_nike/pc_nike.json",
+      "atlas_uri": "ZZZ/Others/e20240706-dripfest-hczagt/pc_nike/pc_nike.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20240706-dripfest-hczagt/pc_nike/pc_nike.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.32",
+      "thumbnail_uri": "ZZZ/Others/e20240706-dripfest-hczagt/pc_nike/pc_nike.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20240706-dripfest-hczagt/pc_nike",
+    "Spine 版本": "4.2.32",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20240706-dripfest-hczagt/pc_nike"
+}

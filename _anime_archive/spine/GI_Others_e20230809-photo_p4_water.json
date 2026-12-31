@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230809-photo_p4_water",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p4_water"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230809-photo/p4_water/p4_water.png",
+      "thumbnail_uri": "GI/Others/e20230809-photo/p4_water/p4_water.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230809-photo/p4_water/p4_water.json",
+      "atlas_uri": "GI/Others/e20230809-photo/p4_water/p4_water.atlas",
+      "texture_uris": [
+        "GI/Others/e20230809-photo/p4_water/p4_water.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "GI/Others/e20230809-photo/p4_water/p4_water.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230809-photo/p4_water",
+    "Spine 版本": "4.1.23",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230809-photo/p4_water"
+}

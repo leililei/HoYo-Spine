@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Mualani_hua1spine",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "hua1spine"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Mualani/hua1spine/hua1spine.png",
+      "thumbnail_uri": "GI/Character/Mualani/hua1spine/hua1spine.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Mualani/hua1spine/hua1spine.json",
+      "atlas_uri": "GI/Character/Mualani/hua1spine/hua1spine.atlas",
+      "texture_uris": [
+        "GI/Character/Mualani/hua1spine/hua1spine.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.35",
+      "thumbnail_uri": "GI/Character/Mualani/hua1spine/hua1spine.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Mualani/hua1spine",
+    "Spine 版本": "4.2.35",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Mualani/hua1spine"
+}

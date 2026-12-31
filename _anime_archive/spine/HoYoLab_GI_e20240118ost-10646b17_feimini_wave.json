@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_feimini_wave",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "feimini_wave"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/feimini_wave/feimini_wave.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/feimini_wave/feimini_wave.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/feimini_wave/feimini_wave.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/feimini_wave/feimini_wave.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/feimini_wave/feimini_wave.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/feimini_wave/feimini_wave.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/feimini_wave",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/feimini_wave"
+}

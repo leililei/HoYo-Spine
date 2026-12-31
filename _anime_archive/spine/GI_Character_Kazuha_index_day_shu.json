@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Kazuha_index_day_shu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_day_shu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Kazuha/index_day_shu/index_day_shu.png",
+      "thumbnail_uri": "GI/Character/Kazuha/index_day_shu/index_day_shu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Kazuha/index_day_shu/index_day_shu.json",
+      "atlas_uri": "GI/Character/Kazuha/index_day_shu/index_day_shu.atlas",
+      "texture_uris": [
+        "GI/Character/Kazuha/index_day_shu/index_day_shu.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Character/Kazuha/index_day_shu/index_day_shu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Kazuha/index_day_shu",
+    "Spine 版本": "3.8.99",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Kazuha/index_day_shu"
+}

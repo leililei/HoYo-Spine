@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_20230320ost-sea-vja90g_infu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "infu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/20230320ost-sea-vja90g/infu/infu.png",
+      "thumbnail_uri": "HoYoLab/BBS/20230320ost-sea-vja90g/infu/infu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/20230320ost-sea-vja90g/infu/infu.json",
+      "atlas_uri": "HoYoLab/BBS/20230320ost-sea-vja90g/infu/infu.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/20230320ost-sea-vja90g/infu/infu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "HoYoLab/BBS/20230320ost-sea-vja90g/infu/infu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/20230320ost-sea-vja90g/infu",
+    "Spine 版本": "4.1.17",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/20230320ost-sea-vja90g/infu"
+}

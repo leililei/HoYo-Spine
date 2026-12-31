@@ -1,0 +1,33 @@
+{
+  "id": "ZZZ_Home_3.2_UISpine_Pryce",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "UISpine_Pryce"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Home/3.2/UISpine_Pryce/UISpine_Pryce.png",
+      "thumbnail_uri": "ZZZ/Home/3.2/UISpine_Pryce/UISpine_Pryce.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Home/3.2/UISpine_Pryce/UISpine_Pryce.json",
+      "atlas_uri": "ZZZ/Home/3.2/UISpine_Pryce/UISpine_Pryce.atlas",
+      "texture_uris": [
+        "ZZZ/Home/3.2/UISpine_Pryce/UISpine_Pryce.png",
+        "ZZZ/Home/3.2/UISpine_Pryce/UISpine_Pryce_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1-from-4.2-from-4.3.23",
+      "thumbnail_uri": "ZZZ/Home/3.2/UISpine_Pryce/UISpine_Pryce.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Home/3.2/UISpine_Pryce",
+    "Spine 版本": "4.1-from-4.2-from-4.3.23",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Home/3.2/UISpine_Pryce"
+}

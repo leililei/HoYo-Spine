@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.3_denglong",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "denglong"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.3/denglong/denglong.png",
+      "thumbnail_uri": "GI/Preview/3.3/denglong/denglong.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.3/denglong/denglong.json",
+      "atlas_uri": "GI/Preview/3.3/denglong/denglong.atlas",
+      "texture_uris": [
+        "GI/Preview/3.3/denglong/denglong.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.64",
+      "thumbnail_uri": "GI/Preview/3.3/denglong/denglong.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.3/denglong",
+    "Spine 版本": "4.0.64",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.3/denglong"
+}

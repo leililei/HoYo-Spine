@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.4_yaoyao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yaoyao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.4/yaoyao/yaoyao.png",
+      "thumbnail_uri": "GI/Preview/3.4/yaoyao/yaoyao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.4/yaoyao/yaoyao.json",
+      "atlas_uri": "GI/Preview/3.4/yaoyao/yaoyao.atlas",
+      "texture_uris": [
+        "GI/Preview/3.4/yaoyao/yaoyao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/3.4/yaoyao/yaoyao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.4/yaoyao",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.4/yaoyao"
+}

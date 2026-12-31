@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xianyun_XianYun_QQ_Side",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "XianYun_QQ_Side"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/XianYun_QQ_Side/XianYun_QQ_Side.png",
+      "thumbnail_uri": "GI/Character/Xianyun/XianYun_QQ_Side/XianYun_QQ_Side.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/XianYun_QQ_Side/XianYun_QQ_Side.json",
+      "atlas_uri": "GI/Character/Xianyun/XianYun_QQ_Side/XianYun_QQ_Side.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/XianYun_QQ_Side/XianYun_QQ_Side.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/XianYun_QQ_Side/XianYun_QQ_Side.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/XianYun_QQ_Side",
+    "Spine 版本": "4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/XianYun_QQ_Side"
+}

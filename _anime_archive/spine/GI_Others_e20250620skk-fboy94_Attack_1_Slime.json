@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250620skk-fboy94_Attack_1_Slime",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Attack_1_Slime"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250620skk-fboy94/Attack_1_Slime/Attack_1_Slime.png",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/Attack_1_Slime/Attack_1_Slime.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250620skk-fboy94/Attack_1_Slime/Attack_1_Slime.json",
+      "atlas_uri": "GI/Others/e20250620skk-fboy94/Attack_1_Slime/Attack_1_Slime.atlas",
+      "texture_uris": [
+        "GI/Others/e20250620skk-fboy94/Attack_1_Slime/Attack_1_Slime.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/Attack_1_Slime/Attack_1_Slime.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250620skk-fboy94/Attack_1_Slime",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250620skk-fboy94/Attack_1_Slime"
+}

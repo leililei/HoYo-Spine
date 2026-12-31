@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Itto_zhongjing",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "zhongjing"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Itto/zhongjing/zhongjing.png",
+      "thumbnail_uri": "GI/Character/Itto/zhongjing/zhongjing.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Itto/zhongjing/zhongjing.json",
+      "atlas_uri": "GI/Character/Itto/zhongjing/zhongjing.atlas",
+      "texture_uris": [
+        "GI/Character/Itto/zhongjing/zhongjing.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Itto/zhongjing/zhongjing.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Itto/zhongjing",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Itto/zhongjing"
+}

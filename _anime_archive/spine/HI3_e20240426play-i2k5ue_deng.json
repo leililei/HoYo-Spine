@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20240426play-i2k5ue_deng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "deng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20240426play-i2k5ue/deng/deng.png",
+      "thumbnail_uri": "HI3/e20240426play-i2k5ue/deng/deng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20240426play-i2k5ue/deng/deng.json",
+      "atlas_uri": "HI3/e20240426play-i2k5ue/deng/deng.atlas",
+      "texture_uris": [
+        "HI3/e20240426play-i2k5ue/deng/deng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "HI3/e20240426play-i2k5ue/deng/deng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20240426play-i2k5ue/deng",
+    "Spine 版本": "4.1.24",
+    "类型": "e20240426play-i2k5ue"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20240426play-i2k5ue/deng"
+}

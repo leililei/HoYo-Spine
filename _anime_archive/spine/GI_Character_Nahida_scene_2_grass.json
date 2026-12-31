@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Nahida_scene_2_grass",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "scene_2_grass"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Nahida/scene_2_grass/scene_2_grass.png",
+      "thumbnail_uri": "GI/Character/Nahida/scene_2_grass/scene_2_grass.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Nahida/scene_2_grass/scene_2_grass.json",
+      "atlas_uri": "GI/Character/Nahida/scene_2_grass/scene_2_grass.atlas",
+      "texture_uris": [
+        "GI/Character/Nahida/scene_2_grass/scene_2_grass.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Nahida/scene_2_grass/scene_2_grass.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Nahida/scene_2_grass",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Nahida/scene_2_grass"
+}

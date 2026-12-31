@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240316discovery_jokul_slime_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "jokul_slime_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240316discovery/jokul_slime_a/jokul_slime_a.png",
+      "thumbnail_uri": "GI/Others/e20240316discovery/jokul_slime_a/jokul_slime_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240316discovery/jokul_slime_a/jokul_slime_a.json",
+      "atlas_uri": "GI/Others/e20240316discovery/jokul_slime_a/jokul_slime_a.atlas",
+      "texture_uris": [
+        "GI/Others/e20240316discovery/jokul_slime_a/jokul_slime_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.26-beta",
+      "thumbnail_uri": "GI/Others/e20240316discovery/jokul_slime_a/jokul_slime_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240316discovery/jokul_slime_a",
+    "Spine 版本": "4.2.26-beta",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240316discovery/jokul_slime_a"
+}

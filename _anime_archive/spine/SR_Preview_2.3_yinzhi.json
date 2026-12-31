@@ -1,0 +1,33 @@
+{
+  "id": "SR_Preview_2.3_yinzhi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yinzhi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/2.3/yinzhi/yinzhi.png",
+      "thumbnail_uri": "SR/Preview/2.3/yinzhi/yinzhi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/2.3/yinzhi/yinzhi.json",
+      "atlas_uri": "SR/Preview/2.3/yinzhi/yinzhi.atlas",
+      "texture_uris": [
+        "SR/Preview/2.3/yinzhi/yinzhi.png",
+        "SR/Preview/2.3/yinzhi/yinzhi_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.29",
+      "thumbnail_uri": "SR/Preview/2.3/yinzhi/yinzhi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/2.3/yinzhi",
+    "Spine 版本": "4.2.29",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/2.3/yinzhi"
+}

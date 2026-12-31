@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20251203ugc-0315w9_renwu_liwu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "renwu_liwu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20251203ugc-0315w9/renwu_liwu/renwu_liwu.png",
+      "thumbnail_uri": "GI/Others/e20251203ugc-0315w9/renwu_liwu/renwu_liwu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20251203ugc-0315w9/renwu_liwu/renwu_liwu.json",
+      "atlas_uri": "GI/Others/e20251203ugc-0315w9/renwu_liwu/renwu_liwu.atlas",
+      "texture_uris": [
+        "GI/Others/e20251203ugc-0315w9/renwu_liwu/renwu_liwu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20251203ugc-0315w9/renwu_liwu/renwu_liwu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20251203ugc-0315w9/renwu_liwu",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20251203ugc-0315w9/renwu_liwu"
+}

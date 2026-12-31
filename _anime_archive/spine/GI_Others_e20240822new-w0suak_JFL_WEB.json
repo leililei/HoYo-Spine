@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240822new-w0suak_JFL_WEB",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "JFL_WEB"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240822new-w0suak/JFL_WEB/JFL_WEB.png",
+      "thumbnail_uri": "GI/Others/e20240822new-w0suak/JFL_WEB/JFL_WEB.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240822new-w0suak/JFL_WEB/JFL_WEB.json",
+      "atlas_uri": "GI/Others/e20240822new-w0suak/JFL_WEB/JFL_WEB.atlas",
+      "texture_uris": [
+        "GI/Others/e20240822new-w0suak/JFL_WEB/JFL_WEB.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.35",
+      "thumbnail_uri": "GI/Others/e20240822new-w0suak/JFL_WEB/JFL_WEB.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240822new-w0suak/JFL_WEB",
+    "Spine 版本": "4.2.35",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240822new-w0suak/JFL_WEB"
+}

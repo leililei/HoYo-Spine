@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Kinich_neiyuan1spinewq",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "neiyuan1spinewq"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Kinich/neiyuan1spinewq/neiyuan1spinewq.png",
+      "thumbnail_uri": "GI/Character/Kinich/neiyuan1spinewq/neiyuan1spinewq.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Kinich/neiyuan1spinewq/neiyuan1spinewq.json",
+      "atlas_uri": "GI/Character/Kinich/neiyuan1spinewq/neiyuan1spinewq.atlas",
+      "texture_uris": [
+        "GI/Character/Kinich/neiyuan1spinewq/neiyuan1spinewq.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Character/Kinich/neiyuan1spinewq/neiyuan1spinewq.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Kinich/neiyuan1spinewq",
+    "Spine 版本": "4.2.36",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Kinich/neiyuan1spinewq"
+}

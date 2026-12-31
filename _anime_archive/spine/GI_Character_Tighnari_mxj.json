@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Tighnari_mxj",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "mxj"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Tighnari/mxj/mxj.png",
+      "thumbnail_uri": "GI/Character/Tighnari/mxj/mxj.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Tighnari/mxj/mxj.json",
+      "atlas_uri": "GI/Character/Tighnari/mxj/mxj.atlas",
+      "texture_uris": [
+        "GI/Character/Tighnari/mxj/mxj.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Tighnari/mxj/mxj.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Tighnari/mxj",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Tighnari/mxj"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_1.1_yinC",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yinC"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/1.1/yinC/yinC.png",
+      "thumbnail_uri": "SR/Preview/1.1/yinC/yinC.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/1.1/yinC/yinC.json",
+      "atlas_uri": "SR/Preview/1.1/yinC/yinC.atlas",
+      "texture_uris": [
+        "SR/Preview/1.1/yinC/yinC.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.20",
+      "thumbnail_uri": "SR/Preview/1.1/yinC/yinC.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/1.1/yinC",
+    "Spine 版本": "4.1.20",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/1.1/yinC"
+}

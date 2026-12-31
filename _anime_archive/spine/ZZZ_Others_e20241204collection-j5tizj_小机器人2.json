@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20241204collection-j5tizj_小机器人2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "小机器人2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2.png",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2.json",
+      "atlas_uri": "ZZZ/Others/e20241204collection-j5tizj/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20241204collection-j5tizj/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.37",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20241204collection-j5tizj/小机器人2",
+    "Spine 版本": "4.2.37",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20241204collection-j5tizj/%E5%B0%8F%E6%9C%BA%E5%99%A8%E4%BA%BA2"
+}

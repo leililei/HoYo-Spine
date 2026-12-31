@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Ayato_index_top",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_top"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Ayato/index_top/index_top.png",
+      "thumbnail_uri": "GI/Character/Ayato/index_top/index_top.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Ayato/index_top/index_top.json",
+      "atlas_uri": "GI/Character/Ayato/index_top/index_top.atlas",
+      "texture_uris": [
+        "GI/Character/Ayato/index_top/index_top.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Ayato/index_top/index_top.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Ayato/index_top",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Ayato/index_top"
+}

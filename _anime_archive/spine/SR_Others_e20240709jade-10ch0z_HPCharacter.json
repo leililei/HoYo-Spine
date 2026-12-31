@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240709jade-10ch0z_HPCharacter",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "HPCharacter"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240709jade-10ch0z/HPCharacter/HPCharacter.png",
+      "thumbnail_uri": "SR/Others/e20240709jade-10ch0z/HPCharacter/HPCharacter.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240709jade-10ch0z/HPCharacter/HPCharacter.json",
+      "atlas_uri": "SR/Others/e20240709jade-10ch0z/HPCharacter/HPCharacter.atlas",
+      "texture_uris": [
+        "SR/Others/e20240709jade-10ch0z/HPCharacter/HPCharacter.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.22",
+      "thumbnail_uri": "SR/Others/e20240709jade-10ch0z/HPCharacter/HPCharacter.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240709jade-10ch0z/HPCharacter",
+    "Spine 版本": "4.2.22",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240709jade-10ch0z/HPCharacter"
+}

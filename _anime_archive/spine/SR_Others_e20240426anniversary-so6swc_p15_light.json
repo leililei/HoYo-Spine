@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240426anniversary-so6swc_p15_light",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p15_light"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240426anniversary-so6swc/p15_light/p15_light.png",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/p15_light/p15_light.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240426anniversary-so6swc/p15_light/p15_light.json",
+      "atlas_uri": "SR/Others/e20240426anniversary-so6swc/p15_light/p15_light.atlas",
+      "texture_uris": [
+        "SR/Others/e20240426anniversary-so6swc/p15_light/p15_light.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/p15_light/p15_light.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240426anniversary-so6swc/p15_light",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240426anniversary-so6swc/p15_light"
+}

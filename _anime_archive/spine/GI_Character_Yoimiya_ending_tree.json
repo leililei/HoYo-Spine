@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Yoimiya_ending_tree",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ending_tree"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Yoimiya/ending_tree/ending_tree.png",
+      "thumbnail_uri": "GI/Character/Yoimiya/ending_tree/ending_tree.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Yoimiya/ending_tree/ending_tree.json",
+      "atlas_uri": "GI/Character/Yoimiya/ending_tree/ending_tree.atlas",
+      "texture_uris": [
+        "GI/Character/Yoimiya/ending_tree/ending_tree.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Character/Yoimiya/ending_tree/ending_tree.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Yoimiya/ending_tree",
+    "Spine 版本": "3.8.99",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Yoimiya/ending_tree"
+}

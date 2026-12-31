@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_2.8_index_mona",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "index_mona"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.8/index_mona/index_mona.png",
+      "thumbnail_uri": "GI/Preview/2.8/index_mona/index_mona.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.8/index_mona/index_mona.json",
+      "atlas_uri": "GI/Preview/2.8/index_mona/index_mona.atlas",
+      "texture_uris": [
+        "GI/Preview/2.8/index_mona/index_mona.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/2.8/index_mona/index_mona.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.8/index_mona",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.8/index_mona"
+}

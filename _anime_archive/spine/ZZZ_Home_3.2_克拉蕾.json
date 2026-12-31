@@ -1,0 +1,33 @@
+{
+  "id": "ZZZ_Home_3.2_克拉蕾",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "克拉蕾"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Home/3.2/%E5%85%8B%E6%8B%89%E8%95%BE/%E5%85%8B%E6%8B%89%E8%95%BE.png",
+      "thumbnail_uri": "ZZZ/Home/3.2/%E5%85%8B%E6%8B%89%E8%95%BE/%E5%85%8B%E6%8B%89%E8%95%BE.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Home/3.2/%E5%85%8B%E6%8B%89%E8%95%BE/%E5%85%8B%E6%8B%89%E8%95%BE.json",
+      "atlas_uri": "ZZZ/Home/3.2/%E5%85%8B%E6%8B%89%E8%95%BE/%E5%85%8B%E6%8B%89%E8%95%BE.atlas",
+      "texture_uris": [
+        "ZZZ/Home/3.2/%E5%85%8B%E6%8B%89%E8%95%BE/%E5%85%8B%E6%8B%89%E8%95%BE.png",
+        "ZZZ/Home/3.2/%E5%85%8B%E6%8B%89%E8%95%BE/%E5%85%8B%E6%8B%89%E8%95%BE_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2-from-4.3.23",
+      "thumbnail_uri": "ZZZ/Home/3.2/%E5%85%8B%E6%8B%89%E8%95%BE/%E5%85%8B%E6%8B%89%E8%95%BE.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Home/3.2/克拉蕾",
+    "Spine 版本": "4.2-from-4.3.23",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Home/3.2/%E5%85%8B%E6%8B%89%E8%95%BE"
+}

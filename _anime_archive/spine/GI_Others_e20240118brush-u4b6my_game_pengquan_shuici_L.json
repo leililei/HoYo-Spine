@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240118brush-u4b6my_game_pengquan_shuici_L",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_pengquan_shuici_L"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240118brush-u4b6my/game_pengquan_shuici_L/game_pengquan_shuici_L.png",
+      "thumbnail_uri": "GI/Others/e20240118brush-u4b6my/game_pengquan_shuici_L/game_pengquan_shuici_L.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240118brush-u4b6my/game_pengquan_shuici_L/game_pengquan_shuici_L.json",
+      "atlas_uri": "GI/Others/e20240118brush-u4b6my/game_pengquan_shuici_L/game_pengquan_shuici_L.atlas",
+      "texture_uris": [
+        "GI/Others/e20240118brush-u4b6my/game_pengquan_shuici_L/game_pengquan_shuici_L.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Others/e20240118brush-u4b6my/game_pengquan_shuici_L/game_pengquan_shuici_L.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240118brush-u4b6my/game_pengquan_shuici_L",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240118brush-u4b6my/game_pengquan_shuici_L"
+}

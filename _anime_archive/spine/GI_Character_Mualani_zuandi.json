@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Mualani_zuandi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "zuandi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Mualani/zuandi/zuandi.png",
+      "thumbnail_uri": "GI/Character/Mualani/zuandi/zuandi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Mualani/zuandi/zuandi.json",
+      "atlas_uri": "GI/Character/Mualani/zuandi/zuandi.atlas",
+      "texture_uris": [
+        "GI/Character/Mualani/zuandi/zuandi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.35",
+      "thumbnail_uri": "GI/Character/Mualani/zuandi/zuandi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Mualani/zuandi",
+    "Spine 版本": "4.2.35",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Mualani/zuandi"
+}

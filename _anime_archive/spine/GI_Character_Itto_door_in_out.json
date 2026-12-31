@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Itto_door_in_out",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "door_in_out"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Itto/door_in_out/door_in_out.png",
+      "thumbnail_uri": "GI/Character/Itto/door_in_out/door_in_out.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Itto/door_in_out/door_in_out.json",
+      "atlas_uri": "GI/Character/Itto/door_in_out/door_in_out.atlas",
+      "texture_uris": [
+        "GI/Character/Itto/door_in_out/door_in_out.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Itto/door_in_out/door_in_out.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Itto/door_in_out",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Itto/door_in_out"
+}

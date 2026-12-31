@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240509robin-z0ps5s_Background",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Background"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240509robin-z0ps5s/Background/Background.png",
+      "thumbnail_uri": "SR/Others/e20240509robin-z0ps5s/Background/Background.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240509robin-z0ps5s/Background/Background.json",
+      "atlas_uri": "SR/Others/e20240509robin-z0ps5s/Background/Background.atlas",
+      "texture_uris": [
+        "SR/Others/e20240509robin-z0ps5s/Background/Background.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "SR/Others/e20240509robin-z0ps5s/Background/Background.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240509robin-z0ps5s/Background",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240509robin-z0ps5s/Background"
+}

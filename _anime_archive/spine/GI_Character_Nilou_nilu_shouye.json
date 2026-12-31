@@ -1,0 +1,33 @@
+{
+  "id": "GI_Character_Nilou_nilu_shouye",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "nilu_shouye"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Nilou/nilu_shouye/nilu_shouye.png",
+      "thumbnail_uri": "GI/Character/Nilou/nilu_shouye/nilu_shouye.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Nilou/nilu_shouye/nilu_shouye.json",
+      "atlas_uri": "GI/Character/Nilou/nilu_shouye/nilu_shouye.atlas",
+      "texture_uris": [
+        "GI/Character/Nilou/nilu_shouye/nilu_shouye.png",
+        "GI/Character/Nilou/nilu_shouye/nilu_shouye_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Nilou/nilu_shouye/nilu_shouye.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Nilou/nilu_shouye",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Nilou/nilu_shouye"
+}

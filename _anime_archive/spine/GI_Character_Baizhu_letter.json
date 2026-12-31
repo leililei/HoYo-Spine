@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Baizhu_letter",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "letter"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Baizhu/letter/letter.png",
+      "thumbnail_uri": "GI/Character/Baizhu/letter/letter.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Baizhu/letter/letter.json",
+      "atlas_uri": "GI/Character/Baizhu/letter/letter.atlas",
+      "texture_uris": [
+        "GI/Character/Baizhu/letter/letter.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.20",
+      "thumbnail_uri": "GI/Character/Baizhu/letter/letter.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Baizhu/letter",
+    "Spine 版本": "4.1.20",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Baizhu/letter"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20241015lottery-9btk37_p1_paizi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p1_paizi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20241015lottery-9btk37/p1_paizi/p1_paizi.png",
+      "thumbnail_uri": "ZZZ/Others/e20241015lottery-9btk37/p1_paizi/p1_paizi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20241015lottery-9btk37/p1_paizi/p1_paizi.json",
+      "atlas_uri": "ZZZ/Others/e20241015lottery-9btk37/p1_paizi/p1_paizi.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20241015lottery-9btk37/p1_paizi/p1_paizi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "ZZZ/Others/e20241015lottery-9btk37/p1_paizi/p1_paizi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20241015lottery-9btk37/p1_paizi",
+    "Spine 版本": "4.2.36",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20241015lottery-9btk37/p1_paizi"
+}

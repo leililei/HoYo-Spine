@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Cyno_button",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "button"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Cyno/button/button.png",
+      "thumbnail_uri": "GI/Character/Cyno/button/button.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Cyno/button/button.json",
+      "atlas_uri": "GI/Character/Cyno/button/button.atlas",
+      "texture_uris": [
+        "GI/Character/Cyno/button/button.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Cyno/button/button.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Cyno/button",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Cyno/button"
+}

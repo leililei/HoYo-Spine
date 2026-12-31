@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Neuvillette_2-3",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "2-3"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Neuvillette/2-3/2-3.png",
+      "thumbnail_uri": "GI/Character/Neuvillette/2-3/2-3.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Neuvillette/2-3/2-3.json",
+      "atlas_uri": "GI/Character/Neuvillette/2-3/2-3.atlas",
+      "texture_uris": [
+        "GI/Character/Neuvillette/2-3/2-3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Character/Neuvillette/2-3/2-3.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Neuvillette/2-3",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Neuvillette/2-3"
+}

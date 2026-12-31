@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240506jigsaw-ih4e10_zhaopian",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "zhaopian"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240506jigsaw-ih4e10/zhaopian/zhaopian.png",
+      "thumbnail_uri": "GI/Others/e20240506jigsaw-ih4e10/zhaopian/zhaopian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240506jigsaw-ih4e10/zhaopian/zhaopian.json",
+      "atlas_uri": "GI/Others/e20240506jigsaw-ih4e10/zhaopian/zhaopian.atlas",
+      "texture_uris": [
+        "GI/Others/e20240506jigsaw-ih4e10/zhaopian/zhaopian.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1-from-4.2.02",
+      "thumbnail_uri": "GI/Others/e20240506jigsaw-ih4e10/zhaopian/zhaopian.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240506jigsaw-ih4e10/zhaopian",
+    "Spine 版本": "4.0-from-4.1-from-4.2.02",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240506jigsaw-ih4e10/zhaopian"
+}

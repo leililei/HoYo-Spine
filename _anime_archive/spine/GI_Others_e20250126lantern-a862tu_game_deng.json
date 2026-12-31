@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250126lantern-a862tu_game_deng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_deng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250126lantern-a862tu/game_deng/game_deng.png",
+      "thumbnail_uri": "GI/Others/e20250126lantern-a862tu/game_deng/game_deng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250126lantern-a862tu/game_deng/game_deng.json",
+      "atlas_uri": "GI/Others/e20250126lantern-a862tu/game_deng/game_deng.atlas",
+      "texture_uris": [
+        "GI/Others/e20250126lantern-a862tu/game_deng/game_deng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Others/e20250126lantern-a862tu/game_deng/game_deng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250126lantern-a862tu/game_deng",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250126lantern-a862tu/game_deng"
+}

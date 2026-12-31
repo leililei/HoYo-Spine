@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240506jigsaw-ih4e10_zlyz",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "zlyz"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240506jigsaw-ih4e10/zlyz/zlyz.png",
+      "thumbnail_uri": "GI/Others/e20240506jigsaw-ih4e10/zlyz/zlyz.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240506jigsaw-ih4e10/zlyz/zlyz.json",
+      "atlas_uri": "GI/Others/e20240506jigsaw-ih4e10/zlyz/zlyz.atlas",
+      "texture_uris": [
+        "GI/Others/e20240506jigsaw-ih4e10/zlyz/zlyz.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1-from-4.2.02",
+      "thumbnail_uri": "GI/Others/e20240506jigsaw-ih4e10/zlyz/zlyz.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240506jigsaw-ih4e10/zlyz",
+    "Spine 版本": "4.0-from-4.1-from-4.2.02",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240506jigsaw-ih4e10/zlyz"
+}

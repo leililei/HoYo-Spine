@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_20230417mimo-sea_p1_yun_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p1_yun_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/20230417mimo-sea/p1_yun_a/p1_yun_a.png",
+      "thumbnail_uri": "HoYoLab/BBS/20230417mimo-sea/p1_yun_a/p1_yun_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/20230417mimo-sea/p1_yun_a/p1_yun_a.json",
+      "atlas_uri": "HoYoLab/BBS/20230417mimo-sea/p1_yun_a/p1_yun_a.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/20230417mimo-sea/p1_yun_a/p1_yun_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.20",
+      "thumbnail_uri": "HoYoLab/BBS/20230417mimo-sea/p1_yun_a/p1_yun_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/20230417mimo-sea/p1_yun_a",
+    "Spine 版本": "4.0-from-4.1.20",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/20230417mimo-sea/p1_yun_a"
+}

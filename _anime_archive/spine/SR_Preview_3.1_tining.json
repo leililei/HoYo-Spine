@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_3.1_tining",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "tining"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/3.1/tining/tining.png",
+      "thumbnail_uri": "SR/Preview/3.1/tining/tining.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/3.1/tining/tining.json",
+      "atlas_uri": "SR/Preview/3.1/tining/tining.atlas",
+      "texture_uris": [
+        "SR/Preview/3.1/tining/tining.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.39",
+      "thumbnail_uri": "SR/Preview/3.1/tining/tining.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/3.1/tining",
+    "Spine 版本": "4.2.39",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/3.1/tining"
+}

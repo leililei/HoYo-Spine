@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_4.5_mob05_kv_top_mask",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "mob05_kv_top_mask"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/4.5/mob05_kv_top_mask/mob05_kv_top_mask.png",
+      "thumbnail_uri": "SR/Home/4.5/mob05_kv_top_mask/mob05_kv_top_mask.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/4.5/mob05_kv_top_mask/mob05_kv_top_mask.json",
+      "atlas_uri": "SR/Home/4.5/mob05_kv_top_mask/mob05_kv_top_mask.atlas",
+      "texture_uris": [
+        "SR/Home/4.5/mob05_kv_top_mask/mob05_kv_top_mask.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Home/4.5/mob05_kv_top_mask/mob05_kv_top_mask.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/4.5/mob05_kv_top_mask",
+    "Spine 版本": "4.2.43",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/4.5/mob05_kv_top_mask"
+}

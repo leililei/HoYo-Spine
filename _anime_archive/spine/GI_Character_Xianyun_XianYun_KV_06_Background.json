@@ -1,0 +1,34 @@
+{
+  "id": "GI_Character_Xianyun_XianYun_KV_06_Background",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "XianYun_KV_06_Background"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/XianYun_KV_06_Background/XianYun_KV_06_Background.png",
+      "thumbnail_uri": "GI/Character/Xianyun/XianYun_KV_06_Background/XianYun_KV_06_Background.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/XianYun_KV_06_Background/XianYun_KV_06_Background.json",
+      "atlas_uri": "GI/Character/Xianyun/XianYun_KV_06_Background/XianYun_KV_06_Background.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/XianYun_KV_06_Background/XianYun_KV_06_Background.png",
+        "GI/Character/Xianyun/XianYun_KV_06_Background/XianYun_KV_06_Background_2.png",
+        "GI/Character/Xianyun/XianYun_KV_06_Background/XianYun_KV_06_Background_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/XianYun_KV_06_Background/XianYun_KV_06_Background.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/XianYun_KV_06_Background",
+    "Spine 版本": "4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/XianYun_KV_06_Background"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20220817puzzle-qgrp_map_mengde_duduke",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "map_mengde_duduke"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_mengde_duduke/map_mengde_duduke.png",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_mengde_duduke/map_mengde_duduke.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_mengde_duduke/map_mengde_duduke.json",
+      "atlas_uri": "GI/Others/20220817puzzle-qgrp/map_mengde_duduke/map_mengde_duduke.atlas",
+      "texture_uris": [
+        "GI/Others/20220817puzzle-qgrp/map_mengde_duduke/map_mengde_duduke.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.64",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_mengde_duduke/map_mengde_duduke.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20220817puzzle-qgrp/map_mengde_duduke",
+    "Spine 版本": "4.0.64",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20220817puzzle-qgrp/map_mengde_duduke"
+}

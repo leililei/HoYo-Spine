@@ -1,0 +1,33 @@
+{
+  "id": "SR_Preview_4.6_jh03_46kv_boss",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "jh03_46kv_boss"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/4.6/jh03_46kv_boss/jh03_46kv_boss.png",
+      "thumbnail_uri": "SR/Preview/4.6/jh03_46kv_boss/jh03_46kv_boss.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/4.6/jh03_46kv_boss/jh03_46kv_boss.json",
+      "atlas_uri": "SR/Preview/4.6/jh03_46kv_boss/jh03_46kv_boss.atlas",
+      "texture_uris": [
+        "SR/Preview/4.6/jh03_46kv_boss/jh03_46kv_boss.png",
+        "SR/Preview/4.6/jh03_46kv_boss/jh03_46kv_boss_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Preview/4.6/jh03_46kv_boss/jh03_46kv_boss.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/4.6/jh03_46kv_boss",
+    "Spine 版本": "4.2.43",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/4.6/jh03_46kv_boss"
+}

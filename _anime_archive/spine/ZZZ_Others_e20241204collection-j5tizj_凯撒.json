@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20241204collection-j5tizj_凯撒",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "凯撒"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E5%87%AF%E6%92%92/%E5%87%AF%E6%92%92.png",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E5%87%AF%E6%92%92/%E5%87%AF%E6%92%92.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20241204collection-j5tizj/%E5%87%AF%E6%92%92/%E5%87%AF%E6%92%92.json",
+      "atlas_uri": "ZZZ/Others/e20241204collection-j5tizj/%E5%87%AF%E6%92%92/%E5%87%AF%E6%92%92.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20241204collection-j5tizj/%E5%87%AF%E6%92%92/%E5%87%AF%E6%92%92.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.37",
+      "thumbnail_uri": "ZZZ/Others/e20241204collection-j5tizj/%E5%87%AF%E6%92%92/%E5%87%AF%E6%92%92.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20241204collection-j5tizj/凯撒",
+    "Spine 版本": "4.2.37",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20241204collection-j5tizj/%E5%87%AF%E6%92%92"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Shenhe_xiulian_c_yuanjing",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xiulian_c_yuanjing"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Shenhe/xiulian_c_yuanjing/xiulian_c_yuanjing.png",
+      "thumbnail_uri": "GI/Character/Shenhe/xiulian_c_yuanjing/xiulian_c_yuanjing.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Shenhe/xiulian_c_yuanjing/xiulian_c_yuanjing.json",
+      "atlas_uri": "GI/Character/Shenhe/xiulian_c_yuanjing/xiulian_c_yuanjing.atlas",
+      "texture_uris": [
+        "GI/Character/Shenhe/xiulian_c_yuanjing/xiulian_c_yuanjing.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Shenhe/xiulian_c_yuanjing/xiulian_c_yuanjing.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Shenhe/xiulian_c_yuanjing",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Shenhe/xiulian_c_yuanjing"
+}

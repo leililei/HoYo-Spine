@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20241015lottery-9btk37_p1_fenggunca",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p1_fenggunca"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20241015lottery-9btk37/p1_fenggunca/p1_fenggunca.png",
+      "thumbnail_uri": "ZZZ/Others/e20241015lottery-9btk37/p1_fenggunca/p1_fenggunca.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20241015lottery-9btk37/p1_fenggunca/p1_fenggunca.json",
+      "atlas_uri": "ZZZ/Others/e20241015lottery-9btk37/p1_fenggunca/p1_fenggunca.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20241015lottery-9btk37/p1_fenggunca/p1_fenggunca.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "ZZZ/Others/e20241015lottery-9btk37/p1_fenggunca/p1_fenggunca.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20241015lottery-9btk37/p1_fenggunca",
+    "Spine 版本": "4.2.36",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20241015lottery-9btk37/p1_fenggunca"
+}

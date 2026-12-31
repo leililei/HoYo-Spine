@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_2.3_LiuYingLight",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "LiuYingLight"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/2.3/LiuYingLight/LiuYingLight.png",
+      "thumbnail_uri": "SR/Preview/2.3/LiuYingLight/LiuYingLight.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/2.3/LiuYingLight/LiuYingLight.json",
+      "atlas_uri": "SR/Preview/2.3/LiuYingLight/LiuYingLight.atlas",
+      "texture_uris": [
+        "SR/Preview/2.3/LiuYingLight/LiuYingLight.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.23",
+      "thumbnail_uri": "SR/Preview/2.3/LiuYingLight/LiuYingLight.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/2.3/LiuYingLight",
+    "Spine 版本": "4.2.23",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/2.3/LiuYingLight"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20231227filmfest-qw321w_sy_qiandang",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "sy_qiandang"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20231227filmfest-qw321w/sy_qiandang/sy_qiandang.png",
+      "thumbnail_uri": "GI/Others/e20231227filmfest-qw321w/sy_qiandang/sy_qiandang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20231227filmfest-qw321w/sy_qiandang/sy_qiandang.json",
+      "atlas_uri": "GI/Others/e20231227filmfest-qw321w/sy_qiandang/sy_qiandang.atlas",
+      "texture_uris": [
+        "GI/Others/e20231227filmfest-qw321w/sy_qiandang/sy_qiandang.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Others/e20231227filmfest-qw321w/sy_qiandang/sy_qiandang.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20231227filmfest-qw321w/sy_qiandang",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20231227filmfest-qw321w/sy_qiandang"
+}

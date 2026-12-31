@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20260731reserve-y2xckt_loading_logo_huan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_logo_huan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20260731reserve-y2xckt/loading_logo_huan/loading_logo_huan.png",
+      "thumbnail_uri": "GI/Others/e20260731reserve-y2xckt/loading_logo_huan/loading_logo_huan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20260731reserve-y2xckt/loading_logo_huan/loading_logo_huan.json",
+      "atlas_uri": "GI/Others/e20260731reserve-y2xckt/loading_logo_huan/loading_logo_huan.atlas",
+      "texture_uris": [
+        "GI/Others/e20260731reserve-y2xckt/loading_logo_huan/loading_logo_huan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20260731reserve-y2xckt/loading_logo_huan/loading_logo_huan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20260731reserve-y2xckt/loading_logo_huan",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20260731reserve-y2xckt/loading_logo_huan"
+}

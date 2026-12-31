@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20230625luocha-fki8ca_zhujuenv",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "zhujuenv"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20230625luocha-fki8ca/zhujuenv/zhujuenv.png",
+      "thumbnail_uri": "SR/Others/e20230625luocha-fki8ca/zhujuenv/zhujuenv.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20230625luocha-fki8ca/zhujuenv/zhujuenv.json",
+      "atlas_uri": "SR/Others/e20230625luocha-fki8ca/zhujuenv/zhujuenv.atlas",
+      "texture_uris": [
+        "SR/Others/e20230625luocha-fki8ca/zhujuenv/zhujuenv.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.21",
+      "thumbnail_uri": "SR/Others/e20230625luocha-fki8ca/zhujuenv/zhujuenv.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20230625luocha-fki8ca/zhujuenv",
+    "Spine 版本": "4.0-from-4.1.21",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20230625luocha-fki8ca/zhujuenv"
+}

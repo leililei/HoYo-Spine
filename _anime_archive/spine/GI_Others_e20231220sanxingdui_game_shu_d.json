@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20231220sanxingdui_game_shu_d",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_shu_d"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20231220sanxingdui/game_shu_d/game_shu_d.png",
+      "thumbnail_uri": "GI/Others/e20231220sanxingdui/game_shu_d/game_shu_d.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20231220sanxingdui/game_shu_d/game_shu_d.json",
+      "atlas_uri": "GI/Others/e20231220sanxingdui/game_shu_d/game_shu_d.atlas",
+      "texture_uris": [
+        "GI/Others/e20231220sanxingdui/game_shu_d/game_shu_d.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Others/e20231220sanxingdui/game_shu_d/game_shu_d.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20231220sanxingdui/game_shu_d",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20231220sanxingdui/game_shu_d"
+}

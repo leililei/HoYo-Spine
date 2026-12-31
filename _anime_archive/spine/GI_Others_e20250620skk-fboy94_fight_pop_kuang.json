@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250620skk-fboy94_fight_pop_kuang",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "fight_pop_kuang"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250620skk-fboy94/fight_pop_kuang/fight_pop_kuang.png",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/fight_pop_kuang/fight_pop_kuang.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250620skk-fboy94/fight_pop_kuang/fight_pop_kuang.json",
+      "atlas_uri": "GI/Others/e20250620skk-fboy94/fight_pop_kuang/fight_pop_kuang.atlas",
+      "texture_uris": [
+        "GI/Others/e20250620skk-fboy94/fight_pop_kuang/fight_pop_kuang.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "GI/Others/e20250620skk-fboy94/fight_pop_kuang/fight_pop_kuang.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250620skk-fboy94/fight_pop_kuang",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250620skk-fboy94/fight_pop_kuang"
+}

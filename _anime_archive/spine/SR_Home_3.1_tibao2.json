@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_3.1_tibao2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "tibao2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/3.1/tibao2/tibao2.png",
+      "thumbnail_uri": "SR/Home/3.1/tibao2/tibao2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/3.1/tibao2/tibao2.json",
+      "atlas_uri": "SR/Home/3.1/tibao2/tibao2.atlas",
+      "texture_uris": [
+        "SR/Home/3.1/tibao2/tibao2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.38",
+      "thumbnail_uri": "SR/Home/3.1/tibao2/tibao2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/3.1/tibao2",
+    "Spine 版本": "4.2.38",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/3.1/tibao2"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_4.1_hutao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "hutao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/4.1/hutao/hutao.png",
+      "thumbnail_uri": "GI/Home/4.1/hutao/hutao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/4.1/hutao/hutao.json",
+      "atlas_uri": "GI/Home/4.1/hutao/hutao.atlas",
+      "texture_uris": [
+        "GI/Home/4.1/hutao/hutao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Home/4.1/hutao/hutao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/4.1/hutao",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/4.1/hutao"
+}

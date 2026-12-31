@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Nilou_nilu_Q",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "nilu_Q"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Nilou/nilu_Q/nilu_Q.png",
+      "thumbnail_uri": "GI/Character/Nilou/nilu_Q/nilu_Q.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Nilou/nilu_Q/nilu_Q.json",
+      "atlas_uri": "GI/Character/Nilou/nilu_Q/nilu_Q.atlas",
+      "texture_uris": [
+        "GI/Character/Nilou/nilu_Q/nilu_Q.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Character/Nilou/nilu_Q/nilu_Q.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Nilou/nilu_Q",
+    "Spine 版本": "4.0.33",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Nilou/nilu_Q"
+}

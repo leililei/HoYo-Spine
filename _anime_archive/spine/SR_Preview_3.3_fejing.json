@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_3.3_fejing",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "fejing"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/3.3/fejing/fejing.png",
+      "thumbnail_uri": "SR/Preview/3.3/fejing/fejing.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/3.3/fejing/fejing.json",
+      "atlas_uri": "SR/Preview/3.3/fejing/fejing.atlas",
+      "texture_uris": [
+        "SR/Preview/3.3/fejing/fejing.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "SR/Preview/3.3/fejing/fejing.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/3.3/fejing",
+    "Spine 版本": "4.2.40",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/3.3/fejing"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230606fes-h5-aohrgd_liyue_ludeng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "liyue_ludeng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230606fes-h5-aohrgd/liyue_ludeng/liyue_ludeng.png",
+      "thumbnail_uri": "GI/Others/e20230606fes-h5-aohrgd/liyue_ludeng/liyue_ludeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230606fes-h5-aohrgd/liyue_ludeng/liyue_ludeng.json",
+      "atlas_uri": "GI/Others/e20230606fes-h5-aohrgd/liyue_ludeng/liyue_ludeng.atlas",
+      "texture_uris": [
+        "GI/Others/e20230606fes-h5-aohrgd/liyue_ludeng/liyue_ludeng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Others/e20230606fes-h5-aohrgd/liyue_ludeng/liyue_ludeng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230606fes-h5-aohrgd/liyue_ludeng",
+    "Spine 版本": "4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230606fes-h5-aohrgd/liyue_ludeng"
+}

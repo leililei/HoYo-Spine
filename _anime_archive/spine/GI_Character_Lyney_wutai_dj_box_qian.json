@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Lyney_wutai_dj_box_qian",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "wutai_dj_box_qian"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Lyney/wutai_dj_box_qian/wutai_dj_box_qian.png",
+      "thumbnail_uri": "GI/Character/Lyney/wutai_dj_box_qian/wutai_dj_box_qian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Lyney/wutai_dj_box_qian/wutai_dj_box_qian.json",
+      "atlas_uri": "GI/Character/Lyney/wutai_dj_box_qian/wutai_dj_box_qian.atlas",
+      "texture_uris": [
+        "GI/Character/Lyney/wutai_dj_box_qian/wutai_dj_box_qian.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Character/Lyney/wutai_dj_box_qian/wutai_dj_box_qian.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Lyney/wutai_dj_box_qian",
+    "Spine 版本": "4.1.17",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Lyney/wutai_dj_box_qian"
+}

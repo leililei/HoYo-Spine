@@ -1,0 +1,33 @@
+{
+  "id": "GI_Others_e20211101fish_loadingz_animation",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loadingz_animation"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20211101fish/loadingz_animation/loadingz_animation.png",
+      "thumbnail_uri": "GI/Others/e20211101fish/loadingz_animation/loadingz_animation.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20211101fish/loadingz_animation/loadingz_animation.json",
+      "atlas_uri": "GI/Others/e20211101fish/loadingz_animation/loadingz_animation.atlas",
+      "texture_uris": [
+        "GI/Others/e20211101fish/loadingz_animation/loadingz_animation.png",
+        "GI/Others/e20211101fish/loadingz_animation/loadingz_animation_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.16",
+      "thumbnail_uri": "GI/Others/e20211101fish/loadingz_animation/loadingz_animation.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20211101fish/loadingz_animation",
+    "Spine 版本": "4.0.16",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20211101fish/loadingz_animation"
+}

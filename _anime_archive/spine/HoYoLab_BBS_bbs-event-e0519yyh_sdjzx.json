@@ -1,0 +1,36 @@
+{
+  "id": "HoYoLab_BBS_bbs-event-e0519yyh_sdjzx",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "sdjzx"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/bbs-event-e0519yyh/sdjzx/sdjzx.png",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-e0519yyh/sdjzx/sdjzx.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/bbs-event-e0519yyh/sdjzx/sdjzx.json",
+      "atlas_uri": "HoYoLab/BBS/bbs-event-e0519yyh/sdjzx/sdjzx.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/bbs-event-e0519yyh/sdjzx/sdjzx.png",
+        "HoYoLab/BBS/bbs-event-e0519yyh/sdjzx/sdjzx_2.png",
+        "HoYoLab/BBS/bbs-event-e0519yyh/sdjzx/sdjzx_3.png",
+        "HoYoLab/BBS/bbs-event-e0519yyh/sdjzx/sdjzx_4.png",
+        "HoYoLab/BBS/bbs-event-e0519yyh/sdjzx/sdjzx_5.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-e0519yyh/sdjzx/sdjzx.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/bbs-event-e0519yyh/sdjzx",
+    "Spine 版本": "4.0.33",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/bbs-event-e0519yyh/sdjzx"
+}

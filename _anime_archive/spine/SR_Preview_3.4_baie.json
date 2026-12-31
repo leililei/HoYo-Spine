@@ -1,0 +1,35 @@
+{
+  "id": "SR_Preview_3.4_baie",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "baie"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/3.4/baie/baie.png",
+      "thumbnail_uri": "SR/Preview/3.4/baie/baie.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/3.4/baie/baie.json",
+      "atlas_uri": "SR/Preview/3.4/baie/baie.atlas",
+      "texture_uris": [
+        "SR/Preview/3.4/baie/baie.png",
+        "SR/Preview/3.4/baie/baie_2.png",
+        "SR/Preview/3.4/baie/baie_3.png",
+        "SR/Preview/3.4/baie/baie_4.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Preview/3.4/baie/baie.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/3.4/baie",
+    "Spine 版本": "4.2.43",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/3.4/baie"
+}

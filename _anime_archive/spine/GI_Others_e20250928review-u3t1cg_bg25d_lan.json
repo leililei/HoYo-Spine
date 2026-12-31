@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250928review-u3t1cg_bg25d_lan",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "bg25d_lan"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250928review-u3t1cg/bg25d_lan/bg25d_lan.png",
+      "thumbnail_uri": "GI/Others/e20250928review-u3t1cg/bg25d_lan/bg25d_lan.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250928review-u3t1cg/bg25d_lan/bg25d_lan.json",
+      "atlas_uri": "GI/Others/e20250928review-u3t1cg/bg25d_lan/bg25d_lan.atlas",
+      "texture_uris": [
+        "GI/Others/e20250928review-u3t1cg/bg25d_lan/bg25d_lan.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "GI/Others/e20250928review-u3t1cg/bg25d_lan/bg25d_lan.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250928review-u3t1cg/bg25d_lan",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250928review-u3t1cg/bg25d_lan"
+}

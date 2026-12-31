@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_aigameplay-xc87kl_DEFAULT_SPINE",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "DEFAULT_SPINE"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/aigameplay-xc87kl/DEFAULT_SPINE/DEFAULT_SPINE.png",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/DEFAULT_SPINE/DEFAULT_SPINE.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/aigameplay-xc87kl/DEFAULT_SPINE/DEFAULT_SPINE.json",
+      "atlas_uri": "SR/Others/aigameplay-xc87kl/DEFAULT_SPINE/DEFAULT_SPINE.atlas",
+      "texture_uris": [
+        "SR/Others/aigameplay-xc87kl/DEFAULT_SPINE/DEFAULT_SPINE.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.19",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/DEFAULT_SPINE/DEFAULT_SPINE.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/aigameplay-xc87kl/DEFAULT_SPINE",
+    "Spine 版本": "4.0.19",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/aigameplay-xc87kl/DEFAULT_SPINE"
+}

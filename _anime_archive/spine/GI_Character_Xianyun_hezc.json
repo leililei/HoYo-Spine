@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xianyun_hezc",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "hezc"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/hezc/hezc.png",
+      "thumbnail_uri": "GI/Character/Xianyun/hezc/hezc.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/hezc/hezc.json",
+      "atlas_uri": "GI/Character/Xianyun/hezc/hezc.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/hezc/hezc.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/hezc/hezc.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/hezc",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/hezc"
+}

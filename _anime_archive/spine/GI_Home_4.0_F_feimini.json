@@ -1,0 +1,33 @@
+{
+  "id": "GI_Home_4.0_F_feimini",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "F_feimini"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/4.0/F_feimini/F_feimini.png",
+      "thumbnail_uri": "GI/Home/4.0/F_feimini/F_feimini.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/4.0/F_feimini/F_feimini.json",
+      "atlas_uri": "GI/Home/4.0/F_feimini/F_feimini.atlas",
+      "texture_uris": [
+        "GI/Home/4.0/F_feimini/F_feimini.png",
+        "GI/Home/4.0/F_feimini/F_feimini_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Home/4.0/F_feimini/F_feimini.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/4.0/F_feimini",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/4.0/F_feimini"
+}

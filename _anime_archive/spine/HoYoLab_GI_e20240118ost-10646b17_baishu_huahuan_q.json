@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_baishu_huahuan_q",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "baishu_huahuan_q"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/baishu_huahuan_q/baishu_huahuan_q.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/baishu_huahuan_q/baishu_huahuan_q.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/baishu_huahuan_q/baishu_huahuan_q.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/baishu_huahuan_q/baishu_huahuan_q.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/baishu_huahuan_q/baishu_huahuan_q.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.2.09-beta",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/baishu_huahuan_q/baishu_huahuan_q.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/baishu_huahuan_q",
+    "Spine 版本": "4.0-from-4.2.09-beta",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/baishu_huahuan_q"
+}

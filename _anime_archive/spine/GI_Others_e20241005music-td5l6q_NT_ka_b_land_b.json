@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20241005music-td5l6q_NT_ka_b_land_b",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "NT_ka_b_land_b"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20241005music-td5l6q/NT_ka_b_land_b/NT_ka_b_land_b.png",
+      "thumbnail_uri": "GI/Others/e20241005music-td5l6q/NT_ka_b_land_b/NT_ka_b_land_b.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20241005music-td5l6q/NT_ka_b_land_b/NT_ka_b_land_b.json",
+      "atlas_uri": "GI/Others/e20241005music-td5l6q/NT_ka_b_land_b/NT_ka_b_land_b.atlas",
+      "texture_uris": [
+        "GI/Others/e20241005music-td5l6q/NT_ka_b_land_b/NT_ka_b_land_b.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Others/e20241005music-td5l6q/NT_ka_b_land_b/NT_ka_b_land_b.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20241005music-td5l6q/NT_ka_b_land_b",
+    "Spine 版本": "4.2.36",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20241005music-td5l6q/NT_ka_b_land_b"
+}

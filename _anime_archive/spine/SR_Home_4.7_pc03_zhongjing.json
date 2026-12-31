@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_4.7_pc03_zhongjing",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "pc03_zhongjing"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/4.7/pc03_zhongjing/pc03_zhongjing.png",
+      "thumbnail_uri": "SR/Home/4.7/pc03_zhongjing/pc03_zhongjing.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/4.7/pc03_zhongjing/pc03_zhongjing.json",
+      "atlas_uri": "SR/Home/4.7/pc03_zhongjing/pc03_zhongjing.atlas",
+      "texture_uris": [
+        "SR/Home/4.7/pc03_zhongjing/pc03_zhongjing.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Home/4.7/pc03_zhongjing/pc03_zhongjing.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/4.7/pc03_zhongjing",
+    "Spine 版本": "4.2.43",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/4.7/pc03_zhongjing"
+}

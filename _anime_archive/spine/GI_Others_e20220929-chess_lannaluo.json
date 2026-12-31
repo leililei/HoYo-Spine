@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220929-chess_lannaluo",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "lannaluo"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220929-chess/lannaluo/lannaluo.png",
+      "thumbnail_uri": "GI/Others/e20220929-chess/lannaluo/lannaluo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220929-chess/lannaluo/lannaluo.json",
+      "atlas_uri": "GI/Others/e20220929-chess/lannaluo/lannaluo.atlas",
+      "texture_uris": [
+        "GI/Others/e20220929-chess/lannaluo/lannaluo.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220929-chess/lannaluo/lannaluo.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220929-chess/lannaluo",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220929-chess/lannaluo"
+}

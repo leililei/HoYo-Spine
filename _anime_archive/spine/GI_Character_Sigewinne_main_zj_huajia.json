@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Sigewinne_main_zj_huajia",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "main_zj_huajia"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Sigewinne/main_zj_huajia/main_zj_huajia.png",
+      "thumbnail_uri": "GI/Character/Sigewinne/main_zj_huajia/main_zj_huajia.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Sigewinne/main_zj_huajia/main_zj_huajia.json",
+      "atlas_uri": "GI/Character/Sigewinne/main_zj_huajia/main_zj_huajia.atlas",
+      "texture_uris": [
+        "GI/Character/Sigewinne/main_zj_huajia/main_zj_huajia.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "GI/Character/Sigewinne/main_zj_huajia/main_zj_huajia.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Sigewinne/main_zj_huajia",
+    "Spine 版本": "4.2.20",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Sigewinne/main_zj_huajia"
+}

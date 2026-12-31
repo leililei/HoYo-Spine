@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_aigameplay-xc87kl_cardskill_fengbao",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "cardskill_fengbao"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/aigameplay-xc87kl/cardskill_fengbao/cardskill_fengbao.png",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/cardskill_fengbao/cardskill_fengbao.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/aigameplay-xc87kl/cardskill_fengbao/cardskill_fengbao.json",
+      "atlas_uri": "SR/Others/aigameplay-xc87kl/cardskill_fengbao/cardskill_fengbao.atlas",
+      "texture_uris": [
+        "SR/Others/aigameplay-xc87kl/cardskill_fengbao/cardskill_fengbao.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.43",
+      "thumbnail_uri": "SR/Others/aigameplay-xc87kl/cardskill_fengbao/cardskill_fengbao.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/aigameplay-xc87kl/cardskill_fengbao",
+    "Spine 版本": "4.2.43",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/aigameplay-xc87kl/cardskill_fengbao"
+}

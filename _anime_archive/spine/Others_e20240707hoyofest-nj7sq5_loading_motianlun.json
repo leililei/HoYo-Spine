@@ -1,0 +1,32 @@
+{
+  "id": "Others_e20240707hoyofest-nj7sq5_loading_motianlun",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_motianlun"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "Others/e20240707hoyofest-nj7sq5/loading_motianlun/loading_motianlun.png",
+      "thumbnail_uri": "Others/e20240707hoyofest-nj7sq5/loading_motianlun/loading_motianlun.png"
+    },
+    {
+      "type": "spine",
+      "uri": "Others/e20240707hoyofest-nj7sq5/loading_motianlun/loading_motianlun.json",
+      "atlas_uri": "Others/e20240707hoyofest-nj7sq5/loading_motianlun/loading_motianlun.atlas",
+      "texture_uris": [
+        "Others/e20240707hoyofest-nj7sq5/loading_motianlun/loading_motianlun.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.29",
+      "thumbnail_uri": "Others/e20240707hoyofest-nj7sq5/loading_motianlun/loading_motianlun.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "Others",
+    "路径": "Others/e20240707hoyofest-nj7sq5/loading_motianlun",
+    "Spine 版本": "4.2.29",
+    "类型": "e20240707hoyofest-nj7sq5"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/Others/e20240707hoyofest-nj7sq5/loading_motianlun"
+}

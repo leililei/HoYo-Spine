@@ -1,0 +1,33 @@
+{
+  "id": "ZZZ_Others_e20250117-star-x2u55q_YJY",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "YJY"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20250117-star-x2u55q/YJY/YJY.png",
+      "thumbnail_uri": "ZZZ/Others/e20250117-star-x2u55q/YJY/YJY.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20250117-star-x2u55q/YJY/YJY.json",
+      "atlas_uri": "ZZZ/Others/e20250117-star-x2u55q/YJY/YJY.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20250117-star-x2u55q/YJY/YJY.png",
+        "ZZZ/Others/e20250117-star-x2u55q/YJY/YJY_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.38",
+      "thumbnail_uri": "ZZZ/Others/e20250117-star-x2u55q/YJY/YJY.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20250117-star-x2u55q/YJY",
+    "Spine 版本": "4.2.38",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20250117-star-x2u55q/YJY"
+}

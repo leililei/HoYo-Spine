@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230511-school-4gaxpk_loading_paimeng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_paimeng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230511-school-4gaxpk/loading_paimeng/loading_paimeng.png",
+      "thumbnail_uri": "GI/Others/e20230511-school-4gaxpk/loading_paimeng/loading_paimeng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230511-school-4gaxpk/loading_paimeng/loading_paimeng.json",
+      "atlas_uri": "GI/Others/e20230511-school-4gaxpk/loading_paimeng/loading_paimeng.atlas",
+      "texture_uris": [
+        "GI/Others/e20230511-school-4gaxpk/loading_paimeng/loading_paimeng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.17",
+      "thumbnail_uri": "GI/Others/e20230511-school-4gaxpk/loading_paimeng/loading_paimeng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230511-school-4gaxpk/loading_paimeng",
+    "Spine 版本": "4.0-from-4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230511-school-4gaxpk/loading_paimeng"
+}

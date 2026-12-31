@@ -1,0 +1,33 @@
+{
+  "id": "SR_Preview_2.3_feicuia",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "feicuia"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/2.3/feicuia/feicuia.png",
+      "thumbnail_uri": "SR/Preview/2.3/feicuia/feicuia.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/2.3/feicuia/feicuia.json",
+      "atlas_uri": "SR/Preview/2.3/feicuia/feicuia.atlas",
+      "texture_uris": [
+        "SR/Preview/2.3/feicuia/feicuia.png",
+        "SR/Preview/2.3/feicuia/feicuia_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "SR/Preview/2.3/feicuia/feicuia.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/2.3/feicuia",
+    "Spine 版本": "4.2.20",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/2.3/feicuia"
+}

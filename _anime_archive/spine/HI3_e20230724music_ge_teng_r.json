@@ -1,0 +1,32 @@
+{
+  "id": "HI3_e20230724music_ge_teng_r",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "ge_teng_r"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HI3/e20230724music/ge_teng_r/ge_teng_r.png",
+      "thumbnail_uri": "HI3/e20230724music/ge_teng_r/ge_teng_r.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HI3/e20230724music/ge_teng_r/ge_teng_r.json",
+      "atlas_uri": "HI3/e20230724music/ge_teng_r/ge_teng_r.atlas",
+      "texture_uris": [
+        "HI3/e20230724music/ge_teng_r/ge_teng_r.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "HI3/e20230724music/ge_teng_r/ge_teng_r.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HI3",
+    "路径": "HI3/e20230724music/ge_teng_r",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "e20230724music"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HI3/e20230724music/ge_teng_r"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Mualani_fz1",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "fz1"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Mualani/fz1/fz1.png",
+      "thumbnail_uri": "GI/Character/Mualani/fz1/fz1.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Mualani/fz1/fz1.json",
+      "atlas_uri": "GI/Character/Mualani/fz1/fz1.atlas",
+      "texture_uris": [
+        "GI/Character/Mualani/fz1/fz1.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.35",
+      "thumbnail_uri": "GI/Character/Mualani/fz1/fz1.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Mualani/fz1",
+    "Spine 版本": "4.2.35",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Mualani/fz1"
+}

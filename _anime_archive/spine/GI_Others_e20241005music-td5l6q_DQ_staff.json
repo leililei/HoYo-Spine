@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20241005music-td5l6q_DQ_staff",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "DQ_staff"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20241005music-td5l6q/DQ_staff/DQ_staff.png",
+      "thumbnail_uri": "GI/Others/e20241005music-td5l6q/DQ_staff/DQ_staff.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20241005music-td5l6q/DQ_staff/DQ_staff.json",
+      "atlas_uri": "GI/Others/e20241005music-td5l6q/DQ_staff/DQ_staff.atlas",
+      "texture_uris": [
+        "GI/Others/e20241005music-td5l6q/DQ_staff/DQ_staff.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Others/e20241005music-td5l6q/DQ_staff/DQ_staff.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20241005music-td5l6q/DQ_staff",
+    "Spine 版本": "4.2.36",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20241005music-td5l6q/DQ_staff"
+}

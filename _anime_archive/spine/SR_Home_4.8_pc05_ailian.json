@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_4.8_pc05_ailian",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "pc05_ailian"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/4.8/pc05_ailian/pc05_ailian.png",
+      "thumbnail_uri": "SR/Home/4.8/pc05_ailian/pc05_ailian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/4.8/pc05_ailian/pc05_ailian.json",
+      "atlas_uri": "SR/Home/4.8/pc05_ailian/pc05_ailian.atlas",
+      "texture_uris": [
+        "SR/Home/4.8/pc05_ailian/pc05_ailian.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2-from-4.3.26",
+      "thumbnail_uri": "SR/Home/4.8/pc05_ailian/pc05_ailian.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/4.8/pc05_ailian",
+    "Spine 版本": "4.2-from-4.3.26",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/4.8/pc05_ailian"
+}

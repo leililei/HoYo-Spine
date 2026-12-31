@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.5_full_sandback",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "full_sandback"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.5/full_sandback/full_sandback.png",
+      "thumbnail_uri": "GI/Preview/3.5/full_sandback/full_sandback.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.5/full_sandback/full_sandback.json",
+      "atlas_uri": "GI/Preview/3.5/full_sandback/full_sandback.atlas",
+      "texture_uris": [
+        "GI/Preview/3.5/full_sandback/full_sandback.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Preview/3.5/full_sandback/full_sandback.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.5/full_sandback",
+    "Spine 版本": "4.1.17",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.5/full_sandback"
+}

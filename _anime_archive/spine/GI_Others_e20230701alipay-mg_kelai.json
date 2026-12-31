@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230701alipay-mg_kelai",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kelai"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230701alipay-mg/kelai/kelai.png",
+      "thumbnail_uri": "GI/Others/e20230701alipay-mg/kelai/kelai.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230701alipay-mg/kelai/kelai.json",
+      "atlas_uri": "GI/Others/e20230701alipay-mg/kelai/kelai.atlas",
+      "texture_uris": [
+        "GI/Others/e20230701alipay-mg/kelai/kelai.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.23",
+      "thumbnail_uri": "GI/Others/e20230701alipay-mg/kelai/kelai.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230701alipay-mg/kelai",
+    "Spine 版本": "4.0-from-4.1.23",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230701alipay-mg/kelai"
+}

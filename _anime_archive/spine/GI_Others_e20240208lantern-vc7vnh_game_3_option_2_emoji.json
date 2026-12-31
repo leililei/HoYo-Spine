@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240208lantern-vc7vnh_game_3_option_2_emoji",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_3_option_2_emoji"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240208lantern-vc7vnh/game_3_option_2_emoji/game_3_option_2_emoji.png",
+      "thumbnail_uri": "GI/Others/e20240208lantern-vc7vnh/game_3_option_2_emoji/game_3_option_2_emoji.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240208lantern-vc7vnh/game_3_option_2_emoji/game_3_option_2_emoji.json",
+      "atlas_uri": "GI/Others/e20240208lantern-vc7vnh/game_3_option_2_emoji/game_3_option_2_emoji.atlas",
+      "texture_uris": [
+        "GI/Others/e20240208lantern-vc7vnh/game_3_option_2_emoji/game_3_option_2_emoji.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Others/e20240208lantern-vc7vnh/game_3_option_2_emoji/game_3_option_2_emoji.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240208lantern-vc7vnh/game_3_option_2_emoji",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240208lantern-vc7vnh/game_3_option_2_emoji"
+}

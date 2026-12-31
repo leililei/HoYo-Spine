@@ -1,0 +1,32 @@
+{
+  "id": "SR_Puzzle_pz_stKK3ccUXV_演唱会_bg",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "演唱会_bg"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Puzzle/pz_stKK3ccUXV/%E6%BC%94%E5%94%B1%E4%BC%9A_bg/%E6%BC%94%E5%94%B1%E4%BC%9A_bg.png",
+      "thumbnail_uri": "SR/Puzzle/pz_stKK3ccUXV/%E6%BC%94%E5%94%B1%E4%BC%9A_bg/%E6%BC%94%E5%94%B1%E4%BC%9A_bg.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Puzzle/pz_stKK3ccUXV/%E6%BC%94%E5%94%B1%E4%BC%9A_bg/%E6%BC%94%E5%94%B1%E4%BC%9A_bg.json",
+      "atlas_uri": "SR/Puzzle/pz_stKK3ccUXV/%E6%BC%94%E5%94%B1%E4%BC%9A_bg/%E6%BC%94%E5%94%B1%E4%BC%9A_bg.atlas",
+      "texture_uris": [
+        "SR/Puzzle/pz_stKK3ccUXV/%E6%BC%94%E5%94%B1%E4%BC%9A_bg/%E6%BC%94%E5%94%B1%E4%BC%9A_bg.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "SR/Puzzle/pz_stKK3ccUXV/%E6%BC%94%E5%94%B1%E4%BC%9A_bg/%E6%BC%94%E5%94%B1%E4%BC%9A_bg.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Puzzle/pz_stKK3ccUXV/演唱会_bg",
+    "Spine 版本": "4.1.24",
+    "类型": "Puzzle"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Puzzle/pz_stKK3ccUXV/%E6%BC%94%E5%94%B1%E4%BC%9A_bg"
+}

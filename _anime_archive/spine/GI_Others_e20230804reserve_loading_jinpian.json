@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20230804reserve_loading_jinpian",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_jinpian"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20230804reserve/loading_jinpian/loading_jinpian.png",
+      "thumbnail_uri": "GI/Others/e20230804reserve/loading_jinpian/loading_jinpian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20230804reserve/loading_jinpian/loading_jinpian.json",
+      "atlas_uri": "GI/Others/e20230804reserve/loading_jinpian/loading_jinpian.atlas",
+      "texture_uris": [
+        "GI/Others/e20230804reserve/loading_jinpian/loading_jinpian.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Others/e20230804reserve/loading_jinpian/loading_jinpian.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20230804reserve/loading_jinpian",
+    "Spine 版本": "4.1.17",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20230804reserve/loading_jinpian"
+}

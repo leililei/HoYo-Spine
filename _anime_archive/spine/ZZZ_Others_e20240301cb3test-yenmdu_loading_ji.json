@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20240301cb3test-yenmdu_loading_ji",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_ji"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/loading_ji/loading_ji.png",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/loading_ji/loading_ji.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/loading_ji/loading_ji.json",
+      "atlas_uri": "ZZZ/Others/e20240301cb3test-yenmdu/loading_ji/loading_ji.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20240301cb3test-yenmdu/loading_ji/loading_ji.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/loading_ji/loading_ji.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20240301cb3test-yenmdu/loading_ji",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20240301cb3test-yenmdu/loading_ji"
+}

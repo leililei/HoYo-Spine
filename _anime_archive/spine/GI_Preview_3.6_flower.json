@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.6_flower",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "flower"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.6/flower/flower.png",
+      "thumbnail_uri": "GI/Preview/3.6/flower/flower.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.6/flower/flower.json",
+      "atlas_uri": "GI/Preview/3.6/flower/flower.atlas",
+      "texture_uris": [
+        "GI/Preview/3.6/flower/flower.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Preview/3.6/flower/flower.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.6/flower",
+    "Spine 版本": "4.1.17",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.6/flower"
+}

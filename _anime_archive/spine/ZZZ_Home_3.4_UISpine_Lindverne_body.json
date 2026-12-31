@@ -1,0 +1,34 @@
+{
+  "id": "ZZZ_Home_3.4_UISpine_Lindverne_body",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "UISpine_Lindverne_body"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Home/3.4/UISpine_Lindverne_body/UISpine_Lindverne_body.png",
+      "thumbnail_uri": "ZZZ/Home/3.4/UISpine_Lindverne_body/UISpine_Lindverne_body.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Home/3.4/UISpine_Lindverne_body/UISpine_Lindverne_body.json",
+      "atlas_uri": "ZZZ/Home/3.4/UISpine_Lindverne_body/UISpine_Lindverne_body.atlas",
+      "texture_uris": [
+        "ZZZ/Home/3.4/UISpine_Lindverne_body/UISpine_Lindverne_body.png",
+        "ZZZ/Home/3.4/UISpine_Lindverne_body/UISpine_Lindverne_body_2.png",
+        "ZZZ/Home/3.4/UISpine_Lindverne_body/UISpine_Lindverne_body_3.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1-from-4.2-from-4.3.26",
+      "thumbnail_uri": "ZZZ/Home/3.4/UISpine_Lindverne_body/UISpine_Lindverne_body.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Home/3.4/UISpine_Lindverne_body",
+    "Spine 版本": "4.1-from-4.2-from-4.3.26",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Home/3.4/UISpine_Lindverne_body"
+}

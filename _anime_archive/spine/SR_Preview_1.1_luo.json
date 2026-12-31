@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_1.1_luo",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "luo"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/1.1/luo/luo.png",
+      "thumbnail_uri": "SR/Preview/1.1/luo/luo.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/1.1/luo/luo.json",
+      "atlas_uri": "SR/Preview/1.1/luo/luo.atlas",
+      "texture_uris": [
+        "SR/Preview/1.1/luo/luo.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.20",
+      "thumbnail_uri": "SR/Preview/1.1/luo/luo.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/1.1/luo",
+    "Spine 版本": "4.1.20",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/1.1/luo"
+}

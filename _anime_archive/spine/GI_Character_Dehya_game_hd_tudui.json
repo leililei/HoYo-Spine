@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Dehya_game_hd_tudui",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_hd_tudui"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Dehya/game_hd_tudui/game_hd_tudui.png",
+      "thumbnail_uri": "GI/Character/Dehya/game_hd_tudui/game_hd_tudui.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Dehya/game_hd_tudui/game_hd_tudui.json",
+      "atlas_uri": "GI/Character/Dehya/game_hd_tudui/game_hd_tudui.atlas",
+      "texture_uris": [
+        "GI/Character/Dehya/game_hd_tudui/game_hd_tudui.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.19",
+      "thumbnail_uri": "GI/Character/Dehya/game_hd_tudui/game_hd_tudui.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Dehya/game_hd_tudui",
+    "Spine 版本": "4.0-from-4.1.19",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Dehya/game_hd_tudui"
+}

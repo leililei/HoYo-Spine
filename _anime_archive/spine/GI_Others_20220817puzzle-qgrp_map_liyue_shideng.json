@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_20220817puzzle-qgrp_map_liyue_shideng",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "map_liyue_shideng"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_liyue_shideng/map_liyue_shideng.png",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_liyue_shideng/map_liyue_shideng.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/20220817puzzle-qgrp/map_liyue_shideng/map_liyue_shideng.json",
+      "atlas_uri": "GI/Others/20220817puzzle-qgrp/map_liyue_shideng/map_liyue_shideng.atlas",
+      "texture_uris": [
+        "GI/Others/20220817puzzle-qgrp/map_liyue_shideng/map_liyue_shideng.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/20220817puzzle-qgrp/map_liyue_shideng/map_liyue_shideng.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/20220817puzzle-qgrp/map_liyue_shideng",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/20220817puzzle-qgrp/map_liyue_shideng"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_20230320ost-sea-vja90g_bird",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "bird"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/20230320ost-sea-vja90g/bird/bird.png",
+      "thumbnail_uri": "HoYoLab/BBS/20230320ost-sea-vja90g/bird/bird.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/20230320ost-sea-vja90g/bird/bird.json",
+      "atlas_uri": "HoYoLab/BBS/20230320ost-sea-vja90g/bird/bird.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/20230320ost-sea-vja90g/bird/bird.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "HoYoLab/BBS/20230320ost-sea-vja90g/bird/bird.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/20230320ost-sea-vja90g/bird",
+    "Spine 版本": "4.1.17",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/20230320ost-sea-vja90g/bird"
+}

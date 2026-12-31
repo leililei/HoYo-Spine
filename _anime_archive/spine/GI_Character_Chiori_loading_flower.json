@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Chiori_loading_flower",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_flower"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Chiori/loading_flower/loading_flower.png",
+      "thumbnail_uri": "GI/Character/Chiori/loading_flower/loading_flower.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Chiori/loading_flower/loading_flower.json",
+      "atlas_uri": "GI/Character/Chiori/loading_flower/loading_flower.atlas",
+      "texture_uris": [
+        "GI/Character/Chiori/loading_flower/loading_flower.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1-from-4.2.18-beta",
+      "thumbnail_uri": "GI/Character/Chiori/loading_flower/loading_flower.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Chiori/loading_flower",
+    "Spine 版本": "4.1-from-4.2.18-beta",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Chiori/loading_flower"
+}

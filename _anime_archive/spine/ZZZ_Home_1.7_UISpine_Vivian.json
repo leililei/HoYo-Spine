@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Home_1.7_UISpine_Vivian",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "UISpine_Vivian"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Home/1.7/UISpine_Vivian/UISpine_Vivian.png",
+      "thumbnail_uri": "ZZZ/Home/1.7/UISpine_Vivian/UISpine_Vivian.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Home/1.7/UISpine_Vivian/UISpine_Vivian.json",
+      "atlas_uri": "ZZZ/Home/1.7/UISpine_Vivian/UISpine_Vivian.atlas",
+      "texture_uris": [
+        "ZZZ/Home/1.7/UISpine_Vivian/UISpine_Vivian.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "ZZZ/Home/1.7/UISpine_Vivian/UISpine_Vivian.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Home/1.7/UISpine_Vivian",
+    "Spine 版本": "4.2.40",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Home/1.7/UISpine_Vivian"
+}

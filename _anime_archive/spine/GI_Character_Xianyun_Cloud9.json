@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Xianyun_Cloud9",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "Cloud9"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Xianyun/Cloud9/Cloud9.png",
+      "thumbnail_uri": "GI/Character/Xianyun/Cloud9/Cloud9.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Xianyun/Cloud9/Cloud9.json",
+      "atlas_uri": "GI/Character/Xianyun/Cloud9/Cloud9.atlas",
+      "texture_uris": [
+        "GI/Character/Xianyun/Cloud9/Cloud9.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Character/Xianyun/Cloud9/Cloud9.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Xianyun/Cloud9",
+    "Spine 版本": "4.1.24",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Xianyun/Cloud9"
+}

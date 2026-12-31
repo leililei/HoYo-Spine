@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Mualani_jnqxr",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "jnqxr"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Mualani/jnqxr/jnqxr.png",
+      "thumbnail_uri": "GI/Character/Mualani/jnqxr/jnqxr.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Mualani/jnqxr/jnqxr.json",
+      "atlas_uri": "GI/Character/Mualani/jnqxr/jnqxr.atlas",
+      "texture_uris": [
+        "GI/Character/Mualani/jnqxr/jnqxr.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.35",
+      "thumbnail_uri": "GI/Character/Mualani/jnqxr/jnqxr.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Mualani/jnqxr",
+    "Spine 版本": "4.2.35",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Mualani/jnqxr"
+}

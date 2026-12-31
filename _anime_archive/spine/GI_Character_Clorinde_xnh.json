@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Clorinde_xnh",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xnh"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Clorinde/xnh/xnh.png",
+      "thumbnail_uri": "GI/Character/Clorinde/xnh/xnh.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Clorinde/xnh/xnh.json",
+      "atlas_uri": "GI/Character/Clorinde/xnh/xnh.atlas",
+      "texture_uris": [
+        "GI/Character/Clorinde/xnh/xnh.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1-from-4.2.25",
+      "thumbnail_uri": "GI/Character/Clorinde/xnh/xnh.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Clorinde/xnh",
+    "Spine 版本": "4.0-from-4.1-from-4.2.25",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Clorinde/xnh"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240426anniversary-so6swc_p1_fish_lighta",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p1_fish_lighta"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240426anniversary-so6swc/p1_fish_lighta/p1_fish_lighta.png",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/p1_fish_lighta/p1_fish_lighta.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240426anniversary-so6swc/p1_fish_lighta/p1_fish_lighta.json",
+      "atlas_uri": "SR/Others/e20240426anniversary-so6swc/p1_fish_lighta/p1_fish_lighta.atlas",
+      "texture_uris": [
+        "SR/Others/e20240426anniversary-so6swc/p1_fish_lighta/p1_fish_lighta.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/p1_fish_lighta/p1_fish_lighta.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240426anniversary-so6swc/p1_fish_lighta",
+    "Spine 版本": "4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240426anniversary-so6swc/p1_fish_lighta"
+}

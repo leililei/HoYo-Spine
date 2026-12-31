@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_1.4_wuqi1",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "wuqi1"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/1.4/wuqi1/wuqi1.png",
+      "thumbnail_uri": "GI/Preview/1.4/wuqi1/wuqi1.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/1.4/wuqi1/wuqi1.json",
+      "atlas_uri": "GI/Preview/1.4/wuqi1/wuqi1.atlas",
+      "texture_uris": [
+        "GI/Preview/1.4/wuqi1/wuqi1.png"
+      ],
+      "format": "json",
+      "spine_version": "3.8.99",
+      "thumbnail_uri": "GI/Preview/1.4/wuqi1/wuqi1.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/1.4/wuqi1",
+    "Spine 版本": "3.8.99",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/1.4/wuqi1"
+}

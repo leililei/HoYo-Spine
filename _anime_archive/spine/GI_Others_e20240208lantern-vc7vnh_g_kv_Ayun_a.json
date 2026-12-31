@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240208lantern-vc7vnh_g_kv_Ayun_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "g_kv_Ayun_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240208lantern-vc7vnh/g_kv_Ayun_a/g_kv_Ayun_a.png",
+      "thumbnail_uri": "GI/Others/e20240208lantern-vc7vnh/g_kv_Ayun_a/g_kv_Ayun_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240208lantern-vc7vnh/g_kv_Ayun_a/g_kv_Ayun_a.json",
+      "atlas_uri": "GI/Others/e20240208lantern-vc7vnh/g_kv_Ayun_a/g_kv_Ayun_a.atlas",
+      "texture_uris": [
+        "GI/Others/e20240208lantern-vc7vnh/g_kv_Ayun_a/g_kv_Ayun_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.09-beta",
+      "thumbnail_uri": "GI/Others/e20240208lantern-vc7vnh/g_kv_Ayun_a/g_kv_Ayun_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240208lantern-vc7vnh/g_kv_Ayun_a",
+    "Spine 版本": "4.2.09-beta",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240208lantern-vc7vnh/g_kv_Ayun_a"
+}

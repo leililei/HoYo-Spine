@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20241204reflow-o7nnlf",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "e20241204reflow-o7nnlf"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20241204reflow-o7nnlf/xqr.png",
+      "thumbnail_uri": "SR/Others/e20241204reflow-o7nnlf/xqr.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20241204reflow-o7nnlf/xqr.json",
+      "atlas_uri": "SR/Others/e20241204reflow-o7nnlf/xqr.atlas",
+      "texture_uris": [
+        "SR/Others/e20241204reflow-o7nnlf/xqr.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Others/e20241204reflow-o7nnlf/xqr.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20241204reflow-o7nnlf",
+    "Spine 版本": "4.2.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20241204reflow-o7nnlf"
+}

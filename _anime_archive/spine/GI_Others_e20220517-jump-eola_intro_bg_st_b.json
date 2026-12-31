@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20220517-jump-eola_intro_bg_st_b",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "intro_bg_st_b"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20220517-jump-eola/intro_bg_st_b/intro_bg_st_b.png",
+      "thumbnail_uri": "GI/Others/e20220517-jump-eola/intro_bg_st_b/intro_bg_st_b.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20220517-jump-eola/intro_bg_st_b/intro_bg_st_b.json",
+      "atlas_uri": "GI/Others/e20220517-jump-eola/intro_bg_st_b/intro_bg_st_b.atlas",
+      "texture_uris": [
+        "GI/Others/e20220517-jump-eola/intro_bg_st_b/intro_bg_st_b.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Others/e20220517-jump-eola/intro_bg_st_b/intro_bg_st_b.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20220517-jump-eola/intro_bg_st_b",
+    "Spine 版本": "4.0.33",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20220517-jump-eola/intro_bg_st_b"
+}

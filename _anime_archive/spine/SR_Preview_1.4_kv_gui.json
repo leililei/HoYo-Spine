@@ -1,0 +1,32 @@
+{
+  "id": "SR_Preview_1.4_kv_gui",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "kv_gui"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/1.4/kv_gui/kv_gui.png",
+      "thumbnail_uri": "SR/Preview/1.4/kv_gui/kv_gui.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/1.4/kv_gui/kv_gui.json",
+      "atlas_uri": "SR/Preview/1.4/kv_gui/kv_gui.atlas",
+      "texture_uris": [
+        "SR/Preview/1.4/kv_gui/kv_gui.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.23",
+      "thumbnail_uri": "SR/Preview/1.4/kv_gui/kv_gui.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/1.4/kv_gui",
+    "Spine 版本": "4.1.23",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/1.4/kv_gui"
+}

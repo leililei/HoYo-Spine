@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.5_weapon_content",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "weapon_content"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.5/weapon_content/weapon_content.png",
+      "thumbnail_uri": "GI/Preview/4.5/weapon_content/weapon_content.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.5/weapon_content/weapon_content.json",
+      "atlas_uri": "GI/Preview/4.5/weapon_content/weapon_content.atlas",
+      "texture_uris": [
+        "GI/Preview/4.5/weapon_content/weapon_content.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.24",
+      "thumbnail_uri": "GI/Preview/4.5/weapon_content/weapon_content.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.5/weapon_content",
+    "Spine 版本": "4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.5/weapon_content"
+}

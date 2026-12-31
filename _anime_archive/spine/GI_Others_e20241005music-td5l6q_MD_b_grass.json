@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20241005music-td5l6q_MD_b_grass",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "MD_b_grass"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20241005music-td5l6q/MD_b_grass/MD_b_grass.png",
+      "thumbnail_uri": "GI/Others/e20241005music-td5l6q/MD_b_grass/MD_b_grass.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20241005music-td5l6q/MD_b_grass/MD_b_grass.json",
+      "atlas_uri": "GI/Others/e20241005music-td5l6q/MD_b_grass/MD_b_grass.atlas",
+      "texture_uris": [
+        "GI/Others/e20241005music-td5l6q/MD_b_grass/MD_b_grass.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.36",
+      "thumbnail_uri": "GI/Others/e20241005music-td5l6q/MD_b_grass/MD_b_grass.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20241005music-td5l6q/MD_b_grass",
+    "Spine 版本": "4.2.36",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20241005music-td5l6q/MD_b_grass"
+}

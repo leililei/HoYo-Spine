@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_bbs-event-20230908mimo_loading_pc_circle",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_pc_circle"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/bbs-event-20230908mimo/loading_pc_circle/loading_pc_circle.png",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-20230908mimo/loading_pc_circle/loading_pc_circle.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/bbs-event-20230908mimo/loading_pc_circle/loading_pc_circle.json",
+      "atlas_uri": "HoYoLab/BBS/bbs-event-20230908mimo/loading_pc_circle/loading_pc_circle.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/bbs-event-20230908mimo/loading_pc_circle/loading_pc_circle.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.2.09-beta",
+      "thumbnail_uri": "HoYoLab/BBS/bbs-event-20230908mimo/loading_pc_circle/loading_pc_circle.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/bbs-event-20230908mimo/loading_pc_circle",
+    "Spine 版本": "4.0-from-4.2.09-beta",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/bbs-event-20230908mimo/loading_pc_circle"
+}

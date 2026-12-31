@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.7_role_img_5",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "role_img_5"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.7/role_img_5/role_img_5.png",
+      "thumbnail_uri": "GI/Preview/4.7/role_img_5/role_img_5.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.7/role_img_5/role_img_5.json",
+      "atlas_uri": "GI/Preview/4.7/role_img_5/role_img_5.atlas",
+      "texture_uris": [
+        "GI/Preview/4.7/role_img_5/role_img_5.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1-from-4.2.20",
+      "thumbnail_uri": "GI/Preview/4.7/role_img_5/role_img_5.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.7/role_img_5",
+    "Spine 版本": "4.0-from-4.1-from-4.2.20",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.7/role_img_5"
+}

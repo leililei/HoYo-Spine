@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20240710perfume-f65h6y_card_add",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "card_add"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20240710perfume-f65h6y/card_add/card_add.png",
+      "thumbnail_uri": "GI/Others/e20240710perfume-f65h6y/card_add/card_add.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20240710perfume-f65h6y/card_add/card_add.json",
+      "atlas_uri": "GI/Others/e20240710perfume-f65h6y/card_add/card_add.atlas",
+      "texture_uris": [
+        "GI/Others/e20240710perfume-f65h6y/card_add/card_add.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.29",
+      "thumbnail_uri": "GI/Others/e20240710perfume-f65h6y/card_add/card_add.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20240710perfume-f65h6y/card_add",
+    "Spine 版本": "4.2.29",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20240710perfume-f65h6y/card_add"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_xianzhoucruise_game_zhuzi",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "game_zhuzi"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/xianzhoucruise/game_zhuzi/game_zhuzi.png",
+      "thumbnail_uri": "SR/Others/xianzhoucruise/game_zhuzi/game_zhuzi.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/xianzhoucruise/game_zhuzi/game_zhuzi.json",
+      "atlas_uri": "SR/Others/xianzhoucruise/game_zhuzi/game_zhuzi.atlas",
+      "texture_uris": [
+        "SR/Others/xianzhoucruise/game_zhuzi/game_zhuzi.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.21",
+      "thumbnail_uri": "SR/Others/xianzhoucruise/game_zhuzi/game_zhuzi.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/xianzhoucruise/game_zhuzi",
+    "Spine 版本": "4.0-from-4.1.21",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/xianzhoucruise/game_zhuzi"
+}

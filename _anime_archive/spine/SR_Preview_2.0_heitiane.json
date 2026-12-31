@@ -1,0 +1,33 @@
+{
+  "id": "SR_Preview_2.0_heitiane",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "heitiane"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Preview/2.0/heitiane/heitiane.png",
+      "thumbnail_uri": "SR/Preview/2.0/heitiane/heitiane.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Preview/2.0/heitiane/heitiane.json",
+      "atlas_uri": "SR/Preview/2.0/heitiane/heitiane.atlas",
+      "texture_uris": [
+        "SR/Preview/2.0/heitiane/heitiane.png",
+        "SR/Preview/2.0/heitiane/heitiane_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "SR/Preview/2.0/heitiane/heitiane.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Preview/2.0/heitiane",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Preview/2.0/heitiane"
+}

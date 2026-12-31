@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20250606-anniversary-iqr63r_mm_b",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "mm_b"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20250606-anniversary-iqr63r/mm_b/mm_b.png",
+      "thumbnail_uri": "ZZZ/Others/e20250606-anniversary-iqr63r/mm_b/mm_b.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20250606-anniversary-iqr63r/mm_b/mm_b.json",
+      "atlas_uri": "ZZZ/Others/e20250606-anniversary-iqr63r/mm_b/mm_b.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20250606-anniversary-iqr63r/mm_b/mm_b.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.42",
+      "thumbnail_uri": "ZZZ/Others/e20250606-anniversary-iqr63r/mm_b/mm_b.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20250606-anniversary-iqr63r/mm_b",
+    "Spine 版本": "4.2.42",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20250606-anniversary-iqr63r/mm_b"
+}

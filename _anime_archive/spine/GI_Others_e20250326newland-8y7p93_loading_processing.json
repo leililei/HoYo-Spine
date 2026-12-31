@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250326newland-8y7p93_loading_processing",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_processing"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250326newland-8y7p93/loading_processing/loading_processing.png",
+      "thumbnail_uri": "GI/Others/e20250326newland-8y7p93/loading_processing/loading_processing.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250326newland-8y7p93/loading_processing/loading_processing.json",
+      "atlas_uri": "GI/Others/e20250326newland-8y7p93/loading_processing/loading_processing.atlas",
+      "texture_uris": [
+        "GI/Others/e20250326newland-8y7p93/loading_processing/loading_processing.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "GI/Others/e20250326newland-8y7p93/loading_processing/loading_processing.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250326newland-8y7p93/loading_processing",
+    "Spine 版本": "4.2.40",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250326newland-8y7p93/loading_processing"
+}

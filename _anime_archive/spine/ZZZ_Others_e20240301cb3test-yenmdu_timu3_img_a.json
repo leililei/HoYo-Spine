@@ -1,0 +1,32 @@
+{
+  "id": "ZZZ_Others_e20240301cb3test-yenmdu_timu3_img_a",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "timu3_img_a"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/timu3_img_a/timu3_img_a.png",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/timu3_img_a/timu3_img_a.png"
+    },
+    {
+      "type": "spine",
+      "uri": "ZZZ/Others/e20240301cb3test-yenmdu/timu3_img_a/timu3_img_a.json",
+      "atlas_uri": "ZZZ/Others/e20240301cb3test-yenmdu/timu3_img_a/timu3_img_a.atlas",
+      "texture_uris": [
+        "ZZZ/Others/e20240301cb3test-yenmdu/timu3_img_a/timu3_img_a.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "ZZZ/Others/e20240301cb3test-yenmdu/timu3_img_a/timu3_img_a.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "ZZZ",
+    "路径": "ZZZ/Others/e20240301cb3test-yenmdu/timu3_img_a",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/ZZZ/Others/e20240301cb3test-yenmdu/timu3_img_a"
+}

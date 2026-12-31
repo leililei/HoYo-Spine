@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_4.5_loading_er",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_er"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/4.5/loading_er/loading_er.png",
+      "thumbnail_uri": "GI/Preview/4.5/loading_er/loading_er.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/4.5/loading_er/loading_er.json",
+      "atlas_uri": "GI/Preview/4.5/loading_er/loading_er.atlas",
+      "texture_uris": [
+        "GI/Preview/4.5/loading_er/loading_er.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "GI/Preview/4.5/loading_er/loading_er.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/4.5/loading_er",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/4.5/loading_er"
+}

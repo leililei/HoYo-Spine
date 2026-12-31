@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.6_full_cloads",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "full_cloads"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.6/full_cloads/full_cloads.png",
+      "thumbnail_uri": "GI/Preview/3.6/full_cloads/full_cloads.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.6/full_cloads/full_cloads.json",
+      "atlas_uri": "GI/Preview/3.6/full_cloads/full_cloads.atlas",
+      "texture_uris": [
+        "GI/Preview/3.6/full_cloads/full_cloads.png"
+      ],
+      "format": "json",
+      "spine_version": "4.1.17",
+      "thumbnail_uri": "GI/Preview/3.6/full_cloads/full_cloads.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.6/full_cloads",
+    "Spine 版本": "4.1.17",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.6/full_cloads"
+}

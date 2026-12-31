@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_5.0_wq_2",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "wq_2"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/5.0/wq_2/wq_2.png",
+      "thumbnail_uri": "GI/Preview/5.0/wq_2/wq_2.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/5.0/wq_2/wq_2.json",
+      "atlas_uri": "GI/Preview/5.0/wq_2/wq_2.atlas",
+      "texture_uris": [
+        "GI/Preview/5.0/wq_2/wq_2.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "GI/Preview/5.0/wq_2/wq_2.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/5.0/wq_2",
+    "Spine 版本": "4.2.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/5.0/wq_2"
+}

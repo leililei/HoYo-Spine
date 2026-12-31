@@ -1,0 +1,32 @@
+{
+  "id": "GI_Home_5.6_yifa",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "yifa"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Home/5.6/yifa/yifa.png",
+      "thumbnail_uri": "GI/Home/5.6/yifa/yifa.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Home/5.6/yifa/yifa.json",
+      "atlas_uri": "GI/Home/5.6/yifa/yifa.atlas",
+      "texture_uris": [
+        "GI/Home/5.6/yifa/yifa.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "GI/Home/5.6/yifa/yifa.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Home/5.6/yifa",
+    "Spine 版本": "4.2.40",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Home/5.6/yifa"
+}

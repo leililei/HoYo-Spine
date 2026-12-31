@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_xianzhoucruise_p3_hua",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p3_hua"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/xianzhoucruise/p3_hua/p3_hua.png",
+      "thumbnail_uri": "SR/Others/xianzhoucruise/p3_hua/p3_hua.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/xianzhoucruise/p3_hua/p3_hua.json",
+      "atlas_uri": "SR/Others/xianzhoucruise/p3_hua/p3_hua.atlas",
+      "texture_uris": [
+        "SR/Others/xianzhoucruise/p3_hua/p3_hua.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.22",
+      "thumbnail_uri": "SR/Others/xianzhoucruise/p3_hua/p3_hua.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/xianzhoucruise/p3_hua",
+    "Spine 版本": "4.0-from-4.1.22",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/xianzhoucruise/p3_hua"
+}

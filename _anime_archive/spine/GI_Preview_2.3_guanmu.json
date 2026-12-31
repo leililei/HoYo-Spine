@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_2.3_guanmu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "guanmu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/2.3/guanmu/guanmu.png",
+      "thumbnail_uri": "GI/Preview/2.3/guanmu/guanmu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/2.3/guanmu/guanmu.json",
+      "atlas_uri": "GI/Preview/2.3/guanmu/guanmu.atlas",
+      "texture_uris": [
+        "GI/Preview/2.3/guanmu/guanmu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.19",
+      "thumbnail_uri": "GI/Preview/2.3/guanmu/guanmu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/2.3/guanmu",
+    "Spine 版本": "4.0.19",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/2.3/guanmu"
+}

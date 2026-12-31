@@ -1,0 +1,32 @@
+{
+  "id": "GI_Preview_3.1_M_steps",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "M_steps"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Preview/3.1/M_steps/M_steps.png",
+      "thumbnail_uri": "GI/Preview/3.1/M_steps/M_steps.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Preview/3.1/M_steps/M_steps.json",
+      "atlas_uri": "GI/Preview/3.1/M_steps/M_steps.atlas",
+      "texture_uris": [
+        "GI/Preview/3.1/M_steps/M_steps.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "GI/Preview/3.1/M_steps/M_steps.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Preview/3.1/M_steps",
+    "Spine 版本": "4.0.33",
+    "类型": "Preview"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Preview/3.1/M_steps"
+}

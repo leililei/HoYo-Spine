@@ -1,0 +1,32 @@
+{
+  "id": "SR_Home_2.7_wangguiren",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "wangguiren"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Home/2.7/wangguiren/wangguiren.png",
+      "thumbnail_uri": "SR/Home/2.7/wangguiren/wangguiren.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Home/2.7/wangguiren/wangguiren.json",
+      "atlas_uri": "SR/Home/2.7/wangguiren/wangguiren.atlas",
+      "texture_uris": [
+        "SR/Home/2.7/wangguiren/wangguiren.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.33",
+      "thumbnail_uri": "SR/Home/2.7/wangguiren/wangguiren.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Home/2.7/wangguiren",
+    "Spine 版本": "4.2.33",
+    "类型": "Home"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Home/2.7/wangguiren"
+}

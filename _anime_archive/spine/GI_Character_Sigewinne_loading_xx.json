@@ -1,0 +1,32 @@
+{
+  "id": "GI_Character_Sigewinne_loading_xx",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "loading_xx"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Character/Sigewinne/loading_xx/loading_xx.png",
+      "thumbnail_uri": "GI/Character/Sigewinne/loading_xx/loading_xx.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Character/Sigewinne/loading_xx/loading_xx.json",
+      "atlas_uri": "GI/Character/Sigewinne/loading_xx/loading_xx.atlas",
+      "texture_uris": [
+        "GI/Character/Sigewinne/loading_xx/loading_xx.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.20",
+      "thumbnail_uri": "GI/Character/Sigewinne/loading_xx/loading_xx.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Character/Sigewinne/loading_xx",
+    "Spine 版本": "4.2.20",
+    "类型": "Character"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Character/Sigewinne/loading_xx"
+}

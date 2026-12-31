@@ -1,0 +1,32 @@
+{
+  "id": "SR_Others_e20240426anniversary-so6swc_p7_wuwu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "p7_wuwu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "SR/Others/e20240426anniversary-so6swc/p7_wuwu/p7_wuwu.png",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/p7_wuwu/p7_wuwu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "SR/Others/e20240426anniversary-so6swc/p7_wuwu/p7_wuwu.json",
+      "atlas_uri": "SR/Others/e20240426anniversary-so6swc/p7_wuwu/p7_wuwu.atlas",
+      "texture_uris": [
+        "SR/Others/e20240426anniversary-so6swc/p7_wuwu/p7_wuwu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1-from-4.2.65-beta",
+      "thumbnail_uri": "SR/Others/e20240426anniversary-so6swc/p7_wuwu/p7_wuwu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "SR",
+    "路径": "SR/Others/e20240426anniversary-so6swc/p7_wuwu",
+    "Spine 版本": "4.0-from-4.1-from-4.2.65-beta",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/SR/Others/e20240426anniversary-so6swc/p7_wuwu"
+}

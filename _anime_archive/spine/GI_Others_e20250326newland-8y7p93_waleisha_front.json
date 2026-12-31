@@ -1,0 +1,32 @@
+{
+  "id": "GI_Others_e20250326newland-8y7p93_waleisha_front",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "waleisha_front"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "GI/Others/e20250326newland-8y7p93/waleisha_front/waleisha_front.png",
+      "thumbnail_uri": "GI/Others/e20250326newland-8y7p93/waleisha_front/waleisha_front.png"
+    },
+    {
+      "type": "spine",
+      "uri": "GI/Others/e20250326newland-8y7p93/waleisha_front/waleisha_front.json",
+      "atlas_uri": "GI/Others/e20250326newland-8y7p93/waleisha_front/waleisha_front.atlas",
+      "texture_uris": [
+        "GI/Others/e20250326newland-8y7p93/waleisha_front/waleisha_front.png"
+      ],
+      "format": "json",
+      "spine_version": "4.2.40",
+      "thumbnail_uri": "GI/Others/e20250326newland-8y7p93/waleisha_front/waleisha_front.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "GI",
+    "路径": "GI/Others/e20250326newland-8y7p93/waleisha_front",
+    "Spine 版本": "4.2.40",
+    "类型": "Others"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/GI/Others/e20250326newland-8y7p93/waleisha_front"
+}

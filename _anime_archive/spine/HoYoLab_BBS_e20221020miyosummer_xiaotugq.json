@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_BBS_e20221020miyosummer_xiaotugq",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "xiaotugq"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/BBS/e20221020miyosummer/xiaotugq/xiaotugq.png",
+      "thumbnail_uri": "HoYoLab/BBS/e20221020miyosummer/xiaotugq/xiaotugq.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/BBS/e20221020miyosummer/xiaotugq/xiaotugq.json",
+      "atlas_uri": "HoYoLab/BBS/e20221020miyosummer/xiaotugq/xiaotugq.atlas",
+      "texture_uris": [
+        "HoYoLab/BBS/e20221020miyosummer/xiaotugq/xiaotugq.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0.33",
+      "thumbnail_uri": "HoYoLab/BBS/e20221020miyosummer/xiaotugq/xiaotugq.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/BBS/e20221020miyosummer/xiaotugq",
+    "Spine 版本": "4.0.33",
+    "类型": "BBS"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/BBS/e20221020miyosummer/xiaotugq"
+}

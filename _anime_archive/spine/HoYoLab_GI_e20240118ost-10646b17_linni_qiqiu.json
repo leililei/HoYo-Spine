@@ -1,0 +1,32 @@
+{
+  "id": "HoYoLab_GI_e20240118ost-10646b17_linni_qiqiu",
+  "links": [],
+  "name_i18n": {
+    "zh-CN": "linni_qiqiu"
+  },
+  "asset": [
+    {
+      "type": "image",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/linni_qiqiu/linni_qiqiu.png",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/linni_qiqiu/linni_qiqiu.png"
+    },
+    {
+      "type": "spine",
+      "uri": "HoYoLab/GI/e20240118ost-10646b17/linni_qiqiu/linni_qiqiu.json",
+      "atlas_uri": "HoYoLab/GI/e20240118ost-10646b17/linni_qiqiu/linni_qiqiu.atlas",
+      "texture_uris": [
+        "HoYoLab/GI/e20240118ost-10646b17/linni_qiqiu/linni_qiqiu.png"
+      ],
+      "format": "json",
+      "spine_version": "4.0-from-4.1.24",
+      "thumbnail_uri": "HoYoLab/GI/e20240118ost-10646b17/linni_qiqiu/linni_qiqiu.png"
+    }
+  ],
+  "attributes": {
+    "游戏": "HoYoLab",
+    "路径": "HoYoLab/GI/e20240118ost-10646b17/linni_qiqiu",
+    "Spine 版本": "4.0-from-4.1.24",
+    "类型": "GI"
+  },
+  "source_url": "https://github.com/leililei/HoYo-Spine/tree/main/HoYoLab/GI/e20240118ost-10646b17/linni_qiqiu"
+}
